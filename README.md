@@ -4,9 +4,21 @@
 
 ## 从哪里开始
 
+**[论文问题与主表](docs/本科112_研究贡献.md)**　教师分数要精确到哪条视频？固定 19,258 参数的学生，只换分数的接收片。本片分数相对同类换分在第 15、20 轮分别高 1.03、0.74 个 F1 点，五套划分均同向。到第 30 轮，两者都约为 75.86%。同档换分保留了大部分可见的排序收益。[按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
+
+**[训练、过拟合与重新分组复核](experiments/video_kd_pilot/training_audit_20261212/README.md)**　逐片蒸馏通常让学生更好地区分正负短片的先后，默认分类的提升很小。全帧筛查发现 7 对连续重叠，5 对在原四折跨边界。保守合并后，KD 相对硬标签 CE 的 AUC 平均高 0.41 点，10/12 个种子、4/5 套划分和 16/20 个折同向。macro-F1 平均高 0.18 点，6/12 个种子同向。两种训练都有概率过拟合。[教师分数与学生训练](experiments/video_kd_pilot/training_audit_20261212/MECHANISMS.md) · [前期 UCI HAR 的按人复核](experiments/video_kd_pilot/training_audit_20261212/UCI.md)
+
+### 旧三种子实验与 Pro 复核
+
+**[12 月 12 日本地复核与互补蒸馏](experiments/video_kd_pilot/confidence_tiers/review_dec12/LOCAL_REVIEW.md)**　固定第 30 轮，精确 KD 比硬标签训练的开发 AUC 高 1.65 点，macro-F1 高 0.49 点，后者区间跨零。新增 24 个学生后，低档精确相对高档精确的 AUC 差为 +0.86 点，去掉折 2 后为 −0.27 点。[逐折图](experiments/video_kd_pilot/confidence_tiers/review_dec12/hybrid_scores/fold_seed.png) · [Pro 审阅与复算](experiments/video_kd_pilot/confidence_tiers/review_dec12/README.md)
+
 给同一轻量学生依次保留真类、高低置信档、本片精确分数的对应，RLVS 开发 AUC 从 0.8543 升至 0.8647、0.8777。即使教师把一对暴力与非暴力片排反，精确配对学生也比全类交换学生更常把它们排对。这个结果在 RLVS 开发和内部留出同向，换到 OWF 和 Hockey 后方向改变。[本科论文的研究问题与贡献](docs/本科112_研究贡献.md) · [三种分配](experiments/video_kd_pilot/confidence_tiers/README.md) · [近三年文献与新实测](experiments/video_kd_pilot/confidence_tiers/transfer/README.md)
 
 **[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [由硬标签学生给同档片排难度的消融](experiments/video_kd_pilot/confidence_tiers/student_order/README.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
+
+## 独立的可穿戴传感器研究
+
+[多传感器教师的优势能否传给单传感器学生](studies/har_distillation_20261220/README.md) · USC-HAD 云端实验复核、等时长与同维度对照、与现有期刊线的区别。此项探索独立于本科 #112。
 
 ## 早期传感器研究与学习材料
 
@@ -16,7 +28,7 @@
 | 查看少标注时教师软概率能否超过硬伪标签 | [MotionSense 低标注验证](experiments/label_budget_kd/README.md) · [SelfHAR 精读](docs/少标注蒸馏_文献精读.md) |
 | 判断怎样缓解过拟合、什么样的蒸馏差距值得追 | [原论文精读与本地配对实验](docs/提示词1_过拟合与蒸馏效应.md) |
 | 检查增加 MotionSense 训练数据对两种手机场景的影响 | [五类联合训练与蒸馏对照](experiments/uci_motion_kd/README.md) |
-| 查看 #112 正式测试成绩、逐人误差与 CPU 延迟 | [UCI HAR 正式结果](experiments/uci_kd_thesis/正式测试结果.md) · [训练与复现入口](experiments/uci_kd_thesis/README.md) |
+| 查看前期 UCI 的测试成绩、逐人误差与 CPU 延迟 | [UCI HAR 正式结果](experiments/uci_kd_thesis/正式测试结果.md) · [训练与复现入口](experiments/uci_kd_thesis/README.md) |
 | 查阅早期 1D CNN 研究方案 | [传感器研究框架](docs/本科论文研究框架_1D_CNN与知识蒸馏.md) |
 | 阅读前期选题与学习笔记 | [早期选题记录](docs/选题决定与学习起点.md) |
 | 比较选题及单人实施条件 | [研究方向总览](docs/HAR_研究方向总览.md) |

@@ -1,0 +1,9 @@
+{
+  "method": "kd",
+  "fold": 0,
+  "seed": 20261121,
+  "epoch": 30,
+  "differing_tensors": [],
+  "all_30_curves_equal": true,
+  "reference": "pretrained_teacher\\fits\\0\\kd_20261121\\epoch_30.pt"
+}

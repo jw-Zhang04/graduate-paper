@@ -1,0 +1,21 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "os": "Windows-10-10.0.26300-SP0",
+  "pytorch": "2.7.1+cu126",
+  "checkpoint": "kd_f0_train_bn.pt",
+  "parameters": 19258,
+  "checkpoint_bytes": 84135,
+  "threads": 1,
+  "interop_threads": 1,
+  "batch": 1,
+  "precision": "FP32",
+  "input": "uint8 RGB 8x64x64, tensor in memory",
+  "timed": "model forward incl. normalization through logits",
+  "excluded": "file I/O, video decoding, frame sampling, resizing, tensor preparation, softmax",
+  "warmup": 100,
+  "distinct_clips": 220,
+  "repeats": 5,
+  "calls": 1100,
+  "median_ms": 0.85105,
+  "p95_ms": 1.3133599999999999
+}

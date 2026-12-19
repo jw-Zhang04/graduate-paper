@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本科 #112 · 轻量学生训练复核</title>
+<style>
+:root{color-scheme:light;--paper:#f6f7f5;--card:#fff;--ink:#1b2938;--soft:#586876;--line:#dbe1e2;--blue:#2362a4;--orange:#ad4c1d;--positive:#007168;--negative:#b14c29;--cue:#0c5456;--stripe:#eef2f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-size:15px;font-variant-numeric:tabular-nums;line-height:1.6}
+main{max-width:1100px;margin:auto;padding:32px 34px 42px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,3.6vw,38px);line-height:1.25;font-weight:680;letter-spacing:-.02em}
+h2{font-size:20px;line-height:1.45;font-weight:650}
+h3{font-size:16px;font-weight:600}
+header{border-top:3px solid var(--cue);padding-top:17px}
+.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:650;color:var(--cue);margin-bottom:7px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pick{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select,button{background:var(--card);color:var(--ink);font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:7px 12px;min-height:38px}
+select{max-width:100%}
+button:hover{background:var(--stripe)}
+button[aria-pressed=true]{color:var(--card);background:var(--cue);border-color:var(--cue)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.note{font-size:14px;color:var(--soft)}
+.headerNote{margin-top:10px;margin-bottom:19px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0}
+.epoch{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.epoch button{min-width:44px;font-size:14px;padding:4px 10px;line-height:1}
+.epoch span{margin-right:6px}
+.selectors{border-bottom:1px solid var(--line);padding-bottom:16px}
+.tag{font-size:14px;font-weight:500;color:var(--cue);letter-spacing:.02em}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--soft);font-size:13px;margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:24px;display:inline-block;border-top:2px solid var(--soft)}
+.legend .dashed{border-top-style:dashed}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:12px 0 0}
+.chart{min-width:0}
+.chart svg{display:block;width:100%;overflow:visible}
+.chartHead{display:flex;justify-content:space-between;align-items:baseline;gap:5px;flex-wrap:wrap}
+.big{font-size:25px;font-weight:640;letter-spacing:-.015em}
+.figlabel{font-size:13px;font-weight:400;color:var(--soft);padding-right:6px}
+.compare{background:var(--stripe);border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;flex-wrap:wrap}
+.compare strong{font-size:20px;margin-left:5px}
+.gap{border-top:1px solid var(--line);padding-top:9px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:14px}
+.gap span{color:var(--soft)}
+a{color:var(--cue);text-underline-offset:3px}
+.scroll{overflow-x:auto;padding:1px 2px 5px}
+table{border-collapse:separate;border-spacing:4px;width:100%;font-size:14px}
+th{font-weight:500;white-space:nowrap;color:var(--soft)}
+th:first-child{text-align:left;width:84px}
+td,th{padding:0}
+.heat{border:0;border-radius:4px;padding:4px 6px;min-height:32px;min-width:62px;width:100%;font-size:14px;font-weight:500;background:var(--stripe);font-variant-numeric:tabular-nums}
+.heat:hover,.heat[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:-2px;background:var(--tone,var(--stripe));color:var(--ink)}
+.heat[aria-pressed=true]{font-weight:750}
+tfoot button.heat,td:last-child button.heat{font-weight:650}
+tfoot th,tfoot td{padding-top:4px;border-top:1px solid var(--line)}
+#scope{font-weight:500;color:var(--cue)}
+#interval:not(:empty){margin:8px 2px 0}
+#reset{font-size:14px;min-height:34px;padding:5px 10px}
+#direction{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#direction span{font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+footer{padding:0 2px;display:grid;gap:8px}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+#gridNote{margin:6px 0 12px}
+.mini{font-size:13px;color:var(--soft)}
+@media(max-width:760px){main{padding:20px 13px 34px}section{padding:15px 13px}.charts{grid-template-columns:1fr;gap:20px}.pick{width:100%}.pick select{flex:auto}.legend{gap:10px}.big{font-size:22px}.gap{font-size:13px}button.heat{min-height:39px;padding-inline:4px}.compare{padding:9px 11px}.compare strong{font-size:18px}.epoch{gap:4px}.epoch button{min-width:34px;padding:4px 7px}.epoch span{font-size:13px}th:first-child{min-width:66px}h2{font-size:18px}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#141c24;--card:#1b2630;--ink:#edf2f3;--soft:#b4bfca;--line:#374859;--blue:#82b6f9;--orange:#f3a273;--positive:#46c2b4;--negative:#f88e77;--cue:#8ed8cc;--stripe:#263744}button[aria-pressed=true]:not(.heat){color:#122e2c}}
+@media print{main{padding:0}section{break-inside:avoid}#reset{display:none}.heat{print-color-adjust:exact}}
+</style></head>
+<body><main>
+<header>
+<div class="eyebrow">本科 #112　/　RLVS 视频识别　/　训练复核</div>
+<div class="row"><h1>轻量学生的训练与泛化</h1><div class="pick">
+<select id="dataset" aria-label="对比条件"></select><select id="metric" aria-label="评价指标">
+<option value="0">macro-F1</option><option value="1">交叉熵 NLL</option><option value="2">准确率</option><option value="3">排序 AUC</option>
+</select></div></div>
+<p id="context" class="note headerNote"></p>
+</header>
+<section aria-labelledby="curveTitle">
+<div class="row selectors">
+<div><h2 id="curveTitle">训练与验证曲线</h2><div id="scope" class="note"></div></div>
+<div class="epoch" id="epochs"></div>
+</div>
+<div class="legend"><span><i></i>折外验证</span><span><i class="dashed"></i>训练集</span><span id="unit"></span></div>
+<div class="charts">
+<div class="chart"><div class="chartHead"><h3 style="color:var(--blue)" id="method0"></h3><div><span class="figlabel">验证</span><span class="big" id="va0"></span></div></div>
+<div id="plot0"></div><p class="gap" id="gap0"></p></div>
+<div class="chart"><div class="chartHead"><h3 style="color:var(--orange)" id="method1"></h3><div><span class="figlabel">验证</span><span class="big" id="va1"></span></div></div>
+<div id="plot1"></div><p class="gap" id="gap1"></p></div>
+</div>
+<div class="compare" style="margin-top:20px" aria-live="polite">
+<div><span id="deltaLabel"></span><strong id="effect"></strong></div><p id="comparison" class="note"></p>
+</div>
+<p class="mini" id="interval" aria-live="polite"></p>
+</section>
+<section aria-labelledby="mapTitle">
+<div class="row"><h2 id="mapTitle">每个种子和划分的配对差</h2><button type="button" id="reset">查看总体</button></div>
+<p class="note" id="gridNote"><span id="gridText"></span><span id="gridTip" hidden>横向滑动可看其余划分和均值。</span></p>
+<div id="direction"></div>
+<div class="scroll"><table id="matrix" aria-label="折外配对差"></table></div>
+<p class="mini" id="gridTotal"></p>
+</section>
+<footer class="note">
+<p id="boundary"></p>
+<p>先算每个模型的指标，再对选中的折与种子等权平均。重复训练使用同一批样本。表中正向次数描述方向，不能代替配对区间。</p>
+<div class="links"><a href="README.md">训练核查</a><a href="MECHANISMS.md">教师提示与换分</a><a href="protocol.md">原设计</a><a href="protocol_addendum.md">补充设计</a><a href="REPRODUCE.md">复算说明</a></div>
+</footer>
+</main>
+<script>
+"use strict";
+const data=__AUDIT_DATA__;
+const el=id=>document.getElementById(id);
+const uniq=a=>[...new Set(a)];
+const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
+let set,epoch,seed=null,scheme=null,k=0,epochs,seeds,schemes;
+const labels=["macro-F1","交叉熵 NLL","准确率","排序 AUC"];
+const fmt=x=>k===1?x.toFixed(3):(100*x).toFixed(2)+"%";
+const delta=(x,long=true)=>{const y=k===1?x:100*x;const z=Math.abs(y).toFixed(k===1?4:Math.abs(y)<.01?3:2);return (Number(z)===0?"":y<0?"−":"+")+z+(long&&k!==1?" 点":"")};
+const better=x=>k===1?x< -1e-12:x>1e-12;
+function curve(point,arm,scope,sd,field){
+ const values=set.rows.filter(r=>r[3]===point&&r[4]===arm&&(scope===null||r[0]===scope)&&(sd===null||r[2]===sd)).map(r=>r[field]);
+ if(values.length===0) throw new Error("Empty selection");
+ return mean(values);
+}
+function effect(s,r){return curve(epoch,set.arms[1],s,r,6+2*k)-curve(epoch,set.arms[0],s,r,6+2*k)}
+function name(s,r){return (s===null?"全部划分":s)+(r===null?" · 全部种子":" · 种子 "+r)}
+function plot(i,series,lo,hi){
+ const host=el("plot"+i),w=Math.max(185,Math.floor(host.clientWidth)),h=w>350?220:198,
+ left=46,right=w-22,top=16,base=h-37,color=i?"var(--orange)":"var(--blue)";
+ const X=t=>left+(t-epochs[0])*(right-left)/(epochs[epochs.length-1]-epochs[0]);
+ const Y=v=>base-(v-lo)*(base-top)/(hi-lo);
+ let svg='<svg width="100%" height="'+h+'" viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+set.names[i]+' 的'+labels[k]+'，训练虚线与验证实线">';
+ for(let j=0;j<5;j++){
+ const v=lo+(hi-lo)*j/4,y=Y(v);
+ const label=k===1?v.toFixed(2):(v*100).toFixed(1);
+ svg+='<line x1="'+left+'" y1="'+y+'" x2="'+right+'" y2="'+y+'" stroke="var(--line)"/><text x="'+(left-8)+'" y="'+(y+4)+'" text-anchor="end" fill="var(--soft)" font-size="12">'+label+'</text>';
+ }
+ svg+='<line x1="'+X(epoch)+'" x2="'+X(epoch)+'" y1="'+(top-4)+'" y2="'+base+'" stroke="var(--soft)" stroke-width="1.3" opacity=".65"/>';
+ epochs.forEach((e,j)=>{svg+='<text x="'+X(e)+'" y="'+(base+21)+'" text-anchor="middle" fill="'+(e===epoch?'var(--ink)':'var(--soft)')+'" font-weight="'+(e===epoch?'700':'400')+'" font-size="12">'+e+'</text>'});
+ series.forEach((ys,idx)=>{
+ const points=ys.map((v,j)=>X(epochs[j])+","+Y(v)).join(" ");
+ svg+='<polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="'+(idx?2.5:2)+'" stroke-linejoin="round" '+(idx?'':'stroke-dasharray="6 5" opacity=".78"')+'/>';
+ ys.forEach((v,j)=>{const e=epochs[j];svg+='<circle cx="'+X(e)+'" cy="'+Y(v)+'" r="'+(e===epoch?4.7:3)+'" stroke="'+color+'" stroke-width="1.8" fill="'+(idx?color:"var(--card)")+'"><title>第 '+e+' 轮 · '+(idx?"验证":"训练")+' '+fmt(v)+'</title></circle>'});
+ });
+ host.innerHTML=svg+'</svg>';
+}
+function updateCharts(){
+ const scroll=el("matrix").parentElement;
+ el("gridTip").hidden=scroll.scrollWidth<=scroll.clientWidth+1;
+ const pos=epochs.indexOf(epoch);
+ const series=set.arms.map(arm=>[0,1].map(j=>epochs.map(e=>curve(e,arm,scheme,seed,5+2*k+j))));
+ const all=series.flat(2),mn=Math.min(...all),mx=Math.max(...all),pad=Math.max(.02,(mx-mn)*.12);
+ const lo=Math.max(0,mn-pad),hi=k===1?mx+pad:Math.min(1,mx+pad);
+ el("scope").textContent=name(scheme,seed)+"　·　第 "+epoch+" 轮";
+ el("unit").textContent=k===1?"NLL 越小越好，横轴为训练轮次":labels[k]+"（%）越高越好，横轴为训练轮次";
+ series.forEach((arr,i)=>{
+ const tr=arr[0][pos],va=arr[1][pos];
+ el("va"+i).textContent=fmt(va);
+ el("gap"+i).innerHTML="<span>训练 "+fmt(tr)+"</span><span>"+(k===1?"验证 − 训练 ":"训练 − 验证 ")+delta(k===1?va-tr:tr-va)+"</span>";
+ plot(i,arr,lo,hi);
+ });
+ const q=effect(scheme,seed);el("effect").textContent=delta(q);
+ const ci=seed===null&&scheme===null&&epoch===30?set.joint?.[k]:null;
+ const signed=x=>(x<0?"−":"+")+(100*Math.abs(x)).toFixed(3);
+ el("interval").textContent=ci?"同时重抽种子、改变素材组权重，探索性 95% 区间为 "+signed(ci[0])+" 至 "+signed(ci[1])+" 个百分点。":"";
+ const rr=seeds.filter(r=>seed===null||seed===r);
+ const n=rr.filter(r=>better(effect(scheme,r))).length;
+ el("comparison").textContent=seed===null?"按种子平均所选折后，"+set.names[1]+" 占优 "+n+" / "+rr.length+" 次":Math.abs(q)<1e-12?"该配对持平":better(q)?set.names[1]+" 较优":set.names[0]+" 较优";
+}
+function select(s,r){
+ scheme=s;seed=r;updateCharts();
+ el("matrix").querySelectorAll("button").forEach(btn=>btn.setAttribute("aria-pressed",btn.dataset.s===String(s)&&btn.dataset.r===String(r)));
+}
+function draw(){
+ k=Number(el("metric").value);
+ el("epochs").innerHTML="<span>训练轮次</span>";
+ epochs.forEach(e=>{
+ const b=document.createElement("button");b.textContent=e;b.type="button";b.setAttribute("aria-pressed",e===epoch);
+ b.onclick=()=>{epoch=e;draw();el("epochs").querySelector('[aria-pressed="true"]').focus({preventScroll:true})};el("epochs").appendChild(b);
+ });
+ const [left,right]=set.names;
+ const diffLabel="验证集 "+right+" − "+left;
+ el("deltaLabel").textContent=diffLabel;
+ el("gridText").textContent="第 "+epoch+" 轮 · "+diffLabel+(k===1?"，NLL 越低越好。":"，数值越高越好，单位为百分点。")+"选择表格中的数值可查看对应的曲线。";
+ el("direction").innerHTML='<span><i class="dot" style="background:var(--positive)"></i>'+right+' 较优</span><span><i class="dot" style="background:var(--negative)"></i>'+left+' 较优</span><span>同表内颜色越深，差值越大</span>';
+ const matrix=el("matrix");
+ matrix.innerHTML='<thead><tr><th scope="col">种子</th>'+schemes.map(s=>'<th scope="col">'+s+'</th>').join("")+'<th scope="col">均值</th></tr></thead>';
+ const body=matrix.createTBody(),foot=matrix.createTFoot();
+ const diffs=seeds.flatMap(r=>schemes.map(s=>effect(s,r)));
+ const max=Math.max(1e-9,...diffs.map(Math.abs));
+ [...seeds,null].forEach(r=>{
+ const row=(r===null?foot:body).insertRow();
+ row.innerHTML='<th scope="row">'+(r===null?"均值":r)+'</th>';
+ [...schemes,null].forEach(s=>{
+ const diff=effect(s,r),b=document.createElement("button");
+ b.className="heat";b.type="button";b.dataset.s=s;b.dataset.r=r;
+ const tone=Math.abs(diff)<1e-12?"var(--stripe)":"color-mix(in srgb, "+(better(diff)?"var(--positive)":"var(--negative)")+" "+(5+27*Math.sqrt(Math.abs(diff)/max))+"%, var(--card))";
+ b.style.setProperty("--tone",tone);b.style.backgroundColor=tone;
+ b.textContent=delta(diff,false);b.setAttribute("aria-label",name(s,r)+"，"+delta(diff));b.onclick=()=>select(s,r);
+ row.insertCell().append(b);
+ });
+ });
+ el("gridTotal").textContent="格内取同一划分下的四折均值。共 "+diffs.length+" 个划分与种子的组合，"+right+" 占优 "+diffs.filter(better).length+" 个。";
+ select(scheme,seed);
+}
+function change(){
+ set=data[Number(el("dataset").value)];
+ epochs=uniq(set.rows.map(r=>r[3])).sort((a,b)=>a-b);
+ seeds=uniq(set.rows.map(r=>r[2])).sort((a,b)=>a-b);
+ schemes=uniq(set.rows.map(r=>r[0])).sort();
+ epoch=epochs[epochs.length-1];seed=scheme=null;
+ set.names.forEach((name,i)=>{el("method"+i).textContent=name});
+ el("context").textContent=set.note+" 共 5 套四折划分，主结果取第 30 轮。";
+ el("boundary").textContent="RLVS 的 924 段开发视频按 54 个保守素材组划分。同一组内的视频在每次划分时都放在同一折。";
+ draw();
+}
+data.forEach((s,i)=>el("dataset").add(new Option(s.title,i)));
+el("dataset").onchange=change;el("metric").onchange=draw;
+el("reset").onclick=()=>select(null,null);
+change();
+new ResizeObserver(()=>updateCharts()).observe(el("plot0"));
+</script>
+</body></html>

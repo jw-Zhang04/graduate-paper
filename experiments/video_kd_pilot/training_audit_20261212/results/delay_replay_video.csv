@@ -1,0 +1,5 @@
+fit,original_seconds,replay_seconds,checkpoints,identical_tensors,identical_arrays
+fits/cross/A3/kd_12002_12003,1628.688,10.578,2,40,7
+fits/drop/I1/ce_12003_12003,404.593,8.484,2,40,7
+fits/mechanism/B0/shuffle_12002_12002,403.781,9.578,2,40,7
+fits/mechanism/I3/mean_12006_12006,1629.375,9.562,2,40,7

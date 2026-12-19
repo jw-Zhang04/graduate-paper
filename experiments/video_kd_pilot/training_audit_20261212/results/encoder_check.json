@@ -1,0 +1,13 @@
+{
+  "clips": 924,
+  "views": 2,
+  "exactly_equal_rows": 923,
+  "different_clips": [
+    "rlvs/V_996.mp4"
+  ],
+  "exact_after_restoring_tail_shape": 924,
+  "original_tail_size": 5,
+  "max_abs_difference": 0.015625,
+  "mean_abs_difference": 5.281002017909486e-07,
+  "min_view_cosine": 0.9999973177909851
+}

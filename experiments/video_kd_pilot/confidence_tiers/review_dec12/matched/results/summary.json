@@ -1,0 +1,36 @@
+{
+  "training_only": true,
+  "model_training_performed": false,
+  "validation_results_used": false,
+  "assignments": 8316,
+  "cells": 24,
+  "tolerance": 1e-05,
+  "shuffle": {
+    "crossing_tier": 4172,
+    "crossing_group": 8012,
+    "mae": 0.05899746460169671,
+    "rms": 0.08554521484987536,
+    "mean_cell_spearman_weighted_by_assignments": -0.006816876085704153,
+    "mean_cell_pearson_weighted_by_assignments": -0.0033534415015788687
+  },
+  "tier": {
+    "crossing_tier": 0,
+    "crossing_group": 7992,
+    "mae": 0.037624198931034365,
+    "rms": 0.06371666257785903,
+    "mean_cell_spearman_weighted_by_assignments": 0.7476210090395299,
+    "mean_cell_pearson_weighted_by_assignments": 0.4333106891368177
+  },
+  "matched": {
+    "crossing_tier": 4172,
+    "crossing_group": 7992,
+    "mae": 0.037625182597067215,
+    "rms": 0.06371609598497448,
+    "mean_cell_spearman_weighted_by_assignments": 0.4985048682451811,
+    "mean_cell_pearson_weighted_by_assignments": 0.4333249751882914
+  },
+  "max_cell_absolute_gap_mae": 5.435237229726997e-06,
+  "max_cell_absolute_gap_rms": 6.568648129104404e-06,
+  "mean_view_change_in_abs_shift": 0.027322651987125475,
+  "meaning": "Feasible donor assignment only. Student performance has not been measured."
+}

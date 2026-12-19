@@ -1,0 +1,13 @@
+current,reference,label,decisions,corrected,introduced
+low_exact,high_exact,0,1020,63,64
+low_exact,high_exact,1,1752,72,42
+low_exact,mean,0,1020,54,58
+low_exact,mean,1,1752,60,36
+high_exact,mean,0,1020,55,58
+high_exact,mean,1,1752,52,58
+kd,low_exact,0,1020,43,40
+kd,low_exact,1,1752,30,54
+kd,high_exact,0,1020,70,68
+kd,high_exact,1,1752,58,52
+kd,mean,0,1020,59,60
+kd,mean,1,1752,55,55

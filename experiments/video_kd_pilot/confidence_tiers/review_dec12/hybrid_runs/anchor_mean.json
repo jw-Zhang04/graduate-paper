@@ -1,0 +1,9 @@
+{
+  "method": "mean",
+  "fold": 0,
+  "seed": 20261121,
+  "epoch": 30,
+  "differing_tensors": [],
+  "all_30_curves_equal": true,
+  "reference": "confidence_tiers\\mean_target\\fits\\0\\mean_20261121\\epoch_30.pt"
+}

@@ -1,0 +1,8 @@
+fold,seed,method,train_clips,identical_tensors,identical_epochs,reference
+0,20261121,ce,704,20,30,epoch_threshold_review/fits/0/ce_20261121/epoch_30.pt
+0,20261121,ls,704,20,30,epoch_threshold_review/fits/0/ls_20261121/epoch_30.pt
+0,20261121,kd,704,20,30,pretrained_teacher/fits/0/kd_20261121/epoch_30.pt
+0,20261121,shuffle11231,704,20,30,pretrained_teacher/fits/0/shuffle11231_20261121/epoch_30.pt
+0,20261121,tier11231,704,20,30,confidence_tiers/fits/0/tier11231_20261121/epoch_30.pt
+2,20261122,low_exact,698,20,30,confidence_tiers/review_dec12/hybrid_runs/fits/2/low_exact_20261122/epoch_30.pt
+2,20261122,high_exact,698,20,30,confidence_tiers/review_dec12/hybrid_runs/fits/2/high_exact_20261122/epoch_30.pt

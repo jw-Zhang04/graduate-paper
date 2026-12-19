@@ -1,0 +1,20 @@
+{
+  "assignment_count": 2772,
+  "training_clips": 924,
+  "raw_flip_entries": 5544,
+  "min_true_probability": 0.6441718814265789,
+  "max_abs_difference_loo_and_inclusive_mean_by_clip_averaged_over_views": 0.0014278148634284146,
+  "n_clips_changing_tier": 231,
+  "frac_ss_for_tier_changers": 0.16873948013665913,
+  "n_for_half_ss": 69,
+  "n_for_80pct_ss": 257,
+  "first_46_clips_ss_share": 0.41033902312480386,
+  "first_92_clips_ss_share": 0.5616028926048037,
+  "view_weighting": "Equal raw and flip. The squared target contrast equals the expected squared contrast in one example's positive-class logit derivative at fixed student output. No estimate of influence on AUC or model parameters is implied.",
+  "aggregation": "Summed over training assignments, not equal outer-fold averages. Each original clip occurs in three outer training sets. Random arms average over maps after accumulating both numerator and denominator.",
+  "sampled_exposures": 249480,
+  "sampled_exposure_low_absolute_share": 0.899927251028519,
+  "sampled_exposure_low_squared_share": 0.9868558718844399,
+  "sampled_batchmean_low_absolute_share": 0.9000552136156993,
+  "sampled_batchmean_low_squared_share": 0.9870984440964236
+}

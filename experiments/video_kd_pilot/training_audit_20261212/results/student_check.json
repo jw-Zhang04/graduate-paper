@@ -1,0 +1,10 @@
+{
+  "clips": 924,
+  "student_frames_checked": 7392,
+  "groups": 80,
+  "min_frames": 55,
+  "max_frames": 4109,
+  "cross_fold_group_edges": 0,
+  "cache_pixel_mismatches": 0,
+  "archive_id_label_mismatches": 0
+}

@@ -1,0 +1,37 @@
+{
+  "status": "CPU target checks only",
+  "folds": [
+    {
+      "fold": 0,
+      "training_memberships": 704,
+      "low_exact_memberships": 352,
+      "high_exact_memberships": 352,
+      "max_abs_probability_identity_error": 2.220446049250313e-16,
+      "float32_target_margins_verified": true
+    },
+    {
+      "fold": 1,
+      "training_memberships": 705,
+      "low_exact_memberships": 352,
+      "high_exact_memberships": 353,
+      "max_abs_probability_identity_error": 2.220446049250313e-16,
+      "float32_target_margins_verified": true
+    },
+    {
+      "fold": 2,
+      "training_memberships": 698,
+      "low_exact_memberships": 349,
+      "high_exact_memberships": 349,
+      "max_abs_probability_identity_error": 2.220446049250313e-16,
+      "float32_target_margins_verified": true
+    },
+    {
+      "fold": 3,
+      "training_memberships": 665,
+      "low_exact_memberships": 332,
+      "high_exact_memberships": 333,
+      "max_abs_probability_identity_error": 2.220446049250313e-16,
+      "float32_target_margins_verified": true
+    }
+  ]
+}

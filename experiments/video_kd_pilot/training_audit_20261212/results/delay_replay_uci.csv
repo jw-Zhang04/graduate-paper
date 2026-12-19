@@ -1,0 +1,4 @@
+fit,checkpoints,identical_tensors,identical_arrays
+uci_A/0_rotate_12002,5,30,7
+uci_A/2_rotate_12002,5,30,7
+uci_rotated_kd_A/4_rot20_12001,5,30,7

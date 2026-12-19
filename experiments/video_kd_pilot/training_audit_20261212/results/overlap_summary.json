@@ -1,0 +1,11 @@
+{
+  "frames_per_clip": 24,
+  "clips": 924,
+  "pairs": 37,
+  "strict_pairs": 7,
+  "multi_frame": 20,
+  "median_seconds": 5.0,
+  "min_seconds": 3.0,
+  "max_seconds": 136.96666666666667,
+  "over_ten_seconds": 2
+}
