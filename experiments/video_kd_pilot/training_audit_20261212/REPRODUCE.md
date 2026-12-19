@@ -1,6 +1,6 @@
 # 本地复现与材料索引
 
-[论文主要发现](../../../docs/本科112_研究贡献.md) · [训练与验证曲线](training-report.html) · [本轮已计分模型](results/verified_models.csv)
+[论文主要发现](../../../docs/本科112_研究贡献.md) · [训练与验证曲线](training-report.html) · [原复核清单](results/verified_models.csv) · [同类均值与新供体复核](ASSIGNMENT.md)
 
 在仓库根目录使用 PowerShell。实验依赖仓库已有的训练代码、原三种子存档、本地 RLVS 与 UCI HAR 归档、学生帧缓存和冻结教师权重。新实验只从 RLVS 的 924 条开发清单和 UCI 官方训练人员中取样。新权重、逐批输出、校验用的额外解码帧留在本目录的 local 下，无需将它们纳入 Git。results 保存清单、已完成训练记录、分数、验证分差和对照统计。训练成本较高，查看报告和做固定预测统计不需要重训。
 
@@ -25,7 +25,7 @@ $env:PYTHONUTF8 = '1'
 
 ## 只复查结果
 
-直接打开 training-report.html 即可查阅第 5、10、15、20、30 轮结果。复算论文的配对表与学习曲线只需现有成绩。下列命令重写派生表，最后两条分别核对清单与验证集分数。不会改动训练权重。
+直接打开 training-report.html 即可查阅第 5、10、15、20、30 轮结果。涉及同类均值和本片与同类换分的比较均使用 12 个种子，同档换分等早期实验使用前 6 个。下列命令重写派生表，最后两条分别核对原清单与验证集分数。不会改动训练权重。
 
 ~~~powershell
 & $py -B "$a/control_table.py"
@@ -36,6 +36,29 @@ $env:PYTHONUTF8 = '1'
 ~~~
 
 每个 predictions_阶段.npz 用“划分字母＋折号”作前缀。rows 对应 partitions.csv 的从零起算行号，runs 对应 runs_阶段.csv 的行号，margins 为这些模型在各指定轮次、各评价片上的正类 logit 减负类 logit。epochs 标明保存的轮数。正分差判正类，平局判负类。NLL 由分差直接计算。所有固定预测区间均不包含更换训练语料、换来源的变动。
+
+## 12 月 20 日的同类均值与新供体
+
+在上面设置变量后，仅复算[四种监督的配对结果](ASSIGNMENT.md)可直接运行以下一行。用仓库内的清单、供体表、训练记录和折外预测即可，无需 GPU、原视频或本地学生权重。
+
+~~~powershell
+& $py -B "$a/assignment_results.py"
+~~~
+
+脚本核对新增两批记录与折外计分，复用 primary 的 kd 和 mechanism 的前六种子 shuffle、mean。输出在 results/corrected 下。assignment_verification.csv 只计新增模型，assignment_means.csv 是均值，assignment_effects.csv 是配对差和方向计数，assignment_seeds.csv 保留种子级差值。first、second 分别是种子 12001–12006、12007–12012，all 为合并。mid 是每对学生第 15、20 轮的等权平均，mid_minus_30 用该均值减第 30 轮。F1、AUC 和准确率的原值乘 100 得到百分点，NLL 保留原单位，方向计数按更低为优。
+
+assignment_errors.csv 是看过主表后补算的第 30 轮 NLL 差。按同档均值 B 到本片精确分数 E 的方向，both_wrong、both_right 为共同错判、共同正确，rescue 为纠错，lost 为新增错误。n 和两列 sure_wrong 是次数，后者按错误类别的概率至少 90% 计数。delta 为每个种子的 20 个模型配对先各自除以本折验证片数、再等权平均的损失差。按状态跨种子平均再加总，可还原 E − B 的 NLL 差。
+
+如需重新训练，先按下方流程完成修正分组、教师分数、pro_targets、primary 与 mechanism。在相同训练环境下运行
+
+~~~powershell
+& $py -B "$a/assignment.py" classmean
+& $py -B "$a/assignment.py" fresh
+& $py -B "$a/assignment_results.py"
+& $py -B "$a/build_report.py"
+~~~
+
+classmean 为全部 12 个种子的同类其他片均值。fresh 为后六种子的同档其他片均值（mean）和重新抽取的同类换分（redraw，统计时记为 shuffle）。fresh_donors.csv.gz 的 row 和 donor 均指向修正清单从零起算的行号。每个学生都用原帧和第 15 轮权重重算第 16 轮第一批损失，见 checks_classmean.csv、checks_fresh.csv。
 
 ## 从原始开发数据到新分组
 
@@ -90,6 +113,9 @@ $env:PYTHONUTF8 = '1'
 & $py -B "$a/directions.py" --core
 & $py -B "$a/directions.py"
 
+& $py -B "$a/assignment.py" classmean
+& $py -B "$a/assignment.py" fresh
+& $py -B "$a/assignment_results.py"
 & $py -B "$a/build_report.py"
 & $py -B "$a/validate.py"
 & $py -B "$a/verify_archive.py"
@@ -121,7 +147,7 @@ $env:PYTHONUTF8 = '1'
 * primary 为同种子 CE、KD 全配对。折内教师只看训练数据，BN 仅按训练片与其镜像逐层重估。原始与重估后的 BN 分数分列。训练指标在未增强的标准输入上计算。
 * inner 是训练折内再次整组分出的选轮、校准和阈值对照。外折训练与内层训练片数不同，选择规则有转移误差。阈值变化与正温度校准分别报告。正比例缩放分差不改变默认类别或排序。
 * tail 保持顺序、全部样本和步数，重分最后两个批次。尾批达到 16 段的折沿用原结果。drop 为头部 0.2 dropout。precision 仅关闭训练自动混合精度，旧校准和评估仍用 BF16，卷积允许 TF32。strict 在修正 F 关闭 TF32 和自动混合精度，连同校准、评分一并用 FP32。
-* mechanism 含硬化教师、同类换分、同档换分、同档其他片均值和教师训练内逐组留一。hard 仍用混合损失和 T=2，温度项的教师目标固定为真类独热。均值不含本片，因此与本片分数有微弱负向关系。loo 会改变教师拟合样本和错误率，无法单独识别教师饱和的因果效应。
+* mechanism 含硬化教师、同类换分、同档换分、同档其他片均值和教师训练内逐组留一。hard 仍用混合损失和 T=2，温度项的教师目标固定为真类独热。均值不含本片，因此相对组均值有幅度很小的反向偏差。loo 会改变教师拟合样本和错误率，无法单独识别教师饱和的因果效应。
 * cross 在 A 交叉 4 个初值与 4 个批次/镜像随机流，主实验中已有对角线的 16 对复用。hybrid 是低档精确和高档精确。pro 是 25/75 与匹配幅度对照。新监督实验按学生种子轮换三个供体映射，跨种子变化也包括映射变化。原 P2 仍完整交叉三张映射。
 * batch_checks.py 从训练中途的权重、原帧、教师原始分差和换分索引独立恢复第 16 轮首批，复算所有主线监督方式在 120 个配对条件上的损失。
 * random 在 F 对训练标签作一次固定打乱，训练分数针对打乱标签，验证针对原标签。

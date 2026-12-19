@@ -4,7 +4,7 @@
 
 ## 从哪里开始
 
-**[论文问题与主表](docs/本科112_研究贡献.md)**　教师分数要精确到哪条视频？固定 19,258 参数的学生，只换分数的接收片。本片分数相对同类换分在第 15、20 轮分别高 1.03、0.74 个 F1 点，五套划分均同向。到第 30 轮，两者都约为 75.86%。同档换分保留了大部分可见的排序收益。[按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
+**[论文问题与主表](docs/本科112_研究贡献.md)**　轻量学生需要知道教师给每条视频的精确分数吗？在 12 个配对种子上，同类均值细分为高低两档后，第 30 轮 macro-F1 从 75.95% 升至 76.26%。恢复本片精确值后为 76.16%，AUC 只再高 0.01 个百分点，学生对共同错判的视频更自信。[两批种子的结果与损失分解](experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · [按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
 
 **[训练、过拟合与重新分组复核](experiments/video_kd_pilot/training_audit_20261212/README.md)**　逐片蒸馏通常让学生更好地区分正负短片的先后，默认分类的提升很小。全帧筛查发现 7 对连续重叠，5 对在原四折跨边界。保守合并后，KD 相对硬标签 CE 的 AUC 平均高 0.41 点，10/12 个种子、4/5 套划分和 16/20 个折同向。macro-F1 平均高 0.18 点，6/12 个种子同向。两种训练都有概率过拟合。[教师分数与学生训练](experiments/video_kd_pilot/training_audit_20261212/MECHANISMS.md) · [前期 UCI HAR 的按人复核](experiments/video_kd_pilot/training_audit_20261212/UCI.md)
 

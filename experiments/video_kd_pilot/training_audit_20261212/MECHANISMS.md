@@ -1,8 +1,8 @@
 # 教师提示的对应关系、置信度和学生更新
 
-[主结果](README.md) · [Pro 原反馈与 CPU 复算](../confidence_tiers/review_dec12/LOCAL_REVIEW.md) · [补充设计](protocol_addendum.md) · [复现](REPRODUCE.md)
+[主结果](README.md) · [12 个种子的同类均值与新供体复核](ASSIGNMENT.md) · [Pro 原反馈与 CPU 复算](../confidence_tiers/review_dec12/LOCAL_REVIEW.md) · [补充设计](protocol_addendum.md) · [复现](REPRODUCE.md)
 
-## 教师分数要精确到哪一条视频？
+## 前六个种子中，教师分数要精确到哪一条视频？
 
 **第 15、20 轮，本片分数比同类换分更有利于分类。到预定的第 30 轮，同类换分组追上来了。** 取修正后的 54 个素材组，五套划分各四折、12001–12006 六个新种子。每种方法有 120 个学生。比较中所有学生接收相同的硬标签，两种视图的教师分数成对转移，分配表保留每类的整套分数。训练按原顺序抽取视图，某一批实际看到的数值分布仍可不同。三种方法只改变分数发给哪一片。
 
@@ -24,7 +24,7 @@
 
 所有差值由未舍入分数计算。第 30 轮 macro-F1 为论文主比较，五个检查点都列出。第 15、20 轮的现象来自查看轨迹后的归纳，不用它们替换主结果，也不据此推荐提前停训。比较两个检查点时先在同一划分、折、种子上求配对差，再对这些改变求平均。划分与种子的方向计数不能相加。
 
-[逐轮探索](training-report.html) · [逐方法均值](results/corrected/six_seed_means.csv) · [种子、划分和外折方向](results/corrected/directions.csv) · [15 至 30 轮变化](results/corrected/six_seed_changes.csv) · [固定轮次对比](results/corrected/intervals_mechanism.csv)
+[逐轮探索（本片对同类换分已扩展至 12 个种子）](training-report.html) · [前六种子逐方法均值](results/corrected/six_seed_means.csv) · [种子、划分和外折方向](results/corrected/directions.csv) · [15 至 30 轮变化](results/corrected/six_seed_changes.csv) · [固定轮次对比](results/corrected/intervals_mechanism.csv)
 
 ## 同一批学生换训练目标，结果如何
 

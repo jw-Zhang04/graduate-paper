@@ -103,7 +103,7 @@ footer{padding:0 2px;display:grid;gap:8px}
 <footer class="note">
 <p id="boundary"></p>
 <p>先算每个模型的指标，再对选中的折与种子等权平均。重复训练使用同一批样本。表中正向次数描述方向，不能代替配对区间。</p>
-<div class="links"><a href="README.md">训练核查</a><a href="MECHANISMS.md">教师提示与换分</a><a href="protocol.md">原设计</a><a href="protocol_addendum.md">补充设计</a><a href="REPRODUCE.md">复算说明</a></div>
+<div class="links"><a href="ASSIGNMENT.md">前后六个种子的复核</a><a href="README.md">训练核查</a><a href="MECHANISMS.md">教师提示与换分</a><a href="protocol.md">原设计</a><a href="protocol_addendum.md">补充设计</a><a href="REPRODUCE.md">复算说明</a></div>
 </footer>
 </main>
 <script>

@@ -1,0 +1,3 @@
+archive,stage,models,checkpoints,validation_predictions,max_abs_error,max_loss_error
+corrected,classmean,240,1200,277200,4.483080573436382e-12,8.579848365108944e-08
+corrected,fresh,240,1200,277200,4.458211577684779e-12,1.012075475648189e-07
