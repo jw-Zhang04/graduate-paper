@@ -1,0 +1,11 @@
+source,field,new_windows,previous_windows,identical
+dev,motion,1020,1746,0
+dev,audio,1020,1746,0
+expanded_part,motion,1020,2796,0
+expanded_part,audio,1020,2796,0
+wave1,motion,1020,1500,0
+wave1,audio,1020,1500,0
+oldtest,motion,1020,1536,0
+oldtest,audio,1020,1536,0
+transfer,motion,1020,1257,0
+transfer,audio,1020,1257,0

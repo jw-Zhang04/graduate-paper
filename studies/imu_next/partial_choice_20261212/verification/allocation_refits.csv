@@ -1,0 +1,6 @@
+trees,centers,unit,rotation,seed,training,checked,mismatches
+128,1,native,0,101,970,1552,0
+8,1,native,0,101,970,1552,0
+128,1,common_g,1,121,970,1552,0
+128,0,common_g,2,140,582,1552,0
+8,0,native,1,120,582,1552,0

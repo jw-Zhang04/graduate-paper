@@ -1,0 +1,166 @@
+model,class_id,label,people,records,f1,mean_tp,mean_predicted
+leaf1,0,Cycling + Exercise,12,20,56.76617211,33.06666667,56.46666667
+leaf1,1,Lying + Sleeping,31,73,78.99008234,192.2666667,267.8333333
+leaf1,2,Lying + Surfing In Internet,4,5,12.2257243,1.633333333,11.86666667
+leaf1,3,,0,0,0,0,3.733333333
+leaf1,4,Running + Exercise,1,1,0,0,3.566666667
+leaf1,5,Sitting + In Car,9,20,48.4568712,33.36666667,77.76666667
+leaf1,6,Sitting + In Meeting,6,9,46.08563797,14.96666667,37.9
+leaf1,7,Sitting + Surfing In Internet,11,24,24.62093646,12.93333333,32.86666667
+leaf1,8,Sitting + Watch TV,11,25,61.02552245,38.46666667,51.06666667
+leaf1,9,Standing + Inside,3,6,24.36666667,3,6.633333333
+leaf1,10,,0,0,0,0,0.7666666667
+leaf1,11,Walking + Indoor,2,4,1.360410831,0.1333333333,7.566666667
+leaf1,12,Walking + Outside,5,5,30.01209368,4.6,15.23333333
+leaf1,13,Walking + Shopping,2,3,0,0,0.1
+leaf1,14,Walking + Talking,8,16,42.6423157,22.93333333,59.63333333
+leaf5,0,Cycling + Exercise,12,20,54.25218651,29.63333333,49.2
+leaf5,1,Lying + Sleeping,31,73,81.38899256,185.9,237.8333333
+leaf5,2,Lying + Surfing In Internet,4,5,12.54129277,2.4,23.46666667
+leaf5,3,,0,0,0,0,15.3
+leaf5,4,Running + Exercise,1,1,0,0,8
+leaf5,5,Sitting + In Car,9,20,49.12513196,31.03333333,66.33333333
+leaf5,6,Sitting + In Meeting,6,9,37.90217227,11.93333333,36.03333333
+leaf5,7,Sitting + Surfing In Internet,11,24,22.85940494,13.06666667,42.16666667
+leaf5,8,Sitting + Watch TV,11,25,57.7997118,36.86666667,52.53333333
+leaf5,9,Standing + Inside,3,6,22.51588393,3,8.733333333
+leaf5,10,,0,0,0,0,5.3
+leaf5,11,Walking + Indoor,2,4,16.35479393,2.666666667,20.56666667
+leaf5,12,Walking + Outside,5,5,32.75285318,5.833333333,20.56666667
+leaf5,13,Walking + Shopping,2,3,0,0,6.8
+leaf5,14,Walking + Talking,8,16,43.18937358,19.03333333,40.16666667
+leaf20,0,Cycling + Exercise,12,20,50.8656655,24.13333333,34.83333333
+leaf20,1,Lying + Sleeping,31,73,76.40744914,165.8666667,215.1333333
+leaf20,2,Lying + Surfing In Internet,4,5,10.691719,4.6,70.63333333
+leaf20,3,,0,0,0,0,12.83333333
+leaf20,4,Running + Exercise,1,1,0,0,22.23333333
+leaf20,5,Sitting + In Car,9,20,37.43858514,20.96666667,51.7
+leaf20,6,Sitting + In Meeting,6,9,32.33711084,11.06666667,41.56666667
+leaf20,7,Sitting + Surfing In Internet,11,24,13.61103196,6.5,22.96666667
+leaf20,8,Sitting + Watch TV,11,25,46.38404294,26.96666667,41.2
+leaf20,9,Standing + Inside,3,6,22.28902362,3,8.966666667
+leaf20,10,,0,0,0,0,16.53333333
+leaf20,11,Walking + Indoor,2,4,25.1403542,5.766666667,33.7
+leaf20,12,Walking + Outside,5,5,30.28119193,5.466666667,21.03333333
+leaf20,13,Walking + Shopping,2,3,0.2666666667,0.03333333333,19.4
+leaf20,14,Walking + Talking,8,16,50.53897792,17.26666667,20.26666667
+linear,0,Cycling + Exercise,12,20,33.33333333,14,24
+linear,1,Lying + Sleeping,31,73,63.45177665,125,175
+linear,2,Lying + Surfing In Internet,4,5,2.325581395,1,71
+linear,3,,0,0,0,0,20
+linear,4,Running + Exercise,1,1,0,0,21
+linear,5,Sitting + In Car,9,20,22.91666667,11,36
+linear,6,Sitting + In Meeting,6,9,32.25806452,10,35
+linear,7,Sitting + Surfing In Internet,11,24,14.28571429,9,54
+linear,8,Sitting + Watch TV,11,25,44.62809917,27,46
+linear,9,Standing + Inside,3,6,14.63414634,3,23
+linear,10,,0,0,0,0,26
+linear,11,Walking + Indoor,2,4,15,3,28
+linear,12,Walking + Outside,5,5,0,0,21
+linear,13,Walking + Shopping,2,3,0,0,18
+linear,14,Walking + Talking,8,16,36.14457831,15,35
+single,0,Cycling + Exercise,12,20,46.73314263,26.73333333,54.4
+single,1,Lying + Sleeping,31,73,77.2408215,191.0666667,275.7
+single,2,Lying + Surfing In Internet,4,5,10.32424639,1.2,7.933333333
+single,3,,0,0,0,0,3.033333333
+single,4,Running + Exercise,1,1,0,0,4.866666667
+single,5,Sitting + In Car,9,20,41.1767486,29,81.23333333
+single,6,Sitting + In Meeting,6,9,33.33879934,11.33333333,41.13333333
+single,7,Sitting + Surfing In Internet,11,24,18.54468606,9.866666667,32.8
+single,8,Sitting + Watch TV,11,25,46.2481599,28.66666667,48.53333333
+single,9,Standing + Inside,3,6,9.354256854,1.033333333,3.7
+single,10,,0,0,0,0,1.366666667
+single,11,Walking + Indoor,2,4,7.42905912,0.6333333333,4.766666667
+single,12,Walking + Outside,5,5,23.18895941,4.1,19.46666667
+single,13,Walking + Shopping,2,3,0,0,1.8
+single,14,Walking + Talking,8,16,42.12660689,21.2,52.26666667
+spread,0,Cycling + Exercise,12,20,55.46890728,32.73333333,57.96666667
+spread,1,Lying + Sleeping,31,73,78.03485434,198.6666667,290.2
+spread,2,Lying + Surfing In Internet,4,5,7.271872036,0.8,6.933333333
+spread,3,,0,0,0,0,0.8333333333
+spread,4,Running + Exercise,1,1,0,0,3.4
+spread,5,Sitting + In Car,9,20,46.31026221,35.9,95.03333333
+spread,6,Sitting + In Meeting,6,9,36.53111702,12.6,41.9
+spread,7,Sitting + Surfing In Internet,11,24,15.91280498,7.533333333,22.36666667
+spread,8,Sitting + Watch TV,11,25,47.09185306,27.13333333,39.96666667
+spread,9,Standing + Inside,3,6,25.83164372,3,5.3
+spread,10,,0,0,0,0,0.3
+spread,11,Walking + Indoor,2,4,2.011845854,0.1666666667,3.866666667
+spread,12,Walking + Outside,5,5,22.37543269,3.233333333,13.26666667
+spread,13,Walking + Shopping,2,3,0,0,0.6
+spread,14,Walking + Talking,8,16,45.1777942,22.36666667,51.06666667
+shuffle,0,Cycling + Exercise,12,20,24.50484531,12.4,40.76666667
+shuffle,1,Lying + Sleeping,31,73,49.89436942,131.9,309.5333333
+shuffle,2,Lying + Surfing In Internet,4,5,4.246316979,0.5333333333,12.16666667
+shuffle,3,,0,0,0,0,5.266666667
+shuffle,4,Running + Exercise,1,1,0,0,6.533333333
+shuffle,5,Sitting + In Car,9,20,19.75529142,10.96666667,49.93333333
+shuffle,6,Sitting + In Meeting,6,9,20.03698357,7.166666667,44.33333333
+shuffle,7,Sitting + Surfing In Internet,11,24,17.86064791,10.96666667,51
+shuffle,8,Sitting + Watch TV,11,25,26.6316378,16.63333333,50.2
+shuffle,9,Standing + Inside,3,6,6.324980073,0.7333333333,4.533333333
+shuffle,10,,0,0,0,0,1.666666667
+shuffle,11,Walking + Indoor,2,4,8.888726089,0.7666666667,3.8
+shuffle,12,Walking + Outside,5,5,10.98106901,1.833333333,17.93333333
+shuffle,13,Walking + Shopping,2,3,0,0,0.9666666667
+shuffle,14,Walking + Talking,8,16,11.35144995,4.7,34.36666667
+majority,0,Cycling + Exercise,12,20,0,0,0
+majority,1,Lying + Sleeping,31,73,51.4084507,219,633
+majority,2,Lying + Surfing In Internet,4,5,0,0,0
+majority,3,,0,0,0,0,0
+majority,4,Running + Exercise,1,1,0,0,0
+majority,5,Sitting + In Car,9,20,0,0,0
+majority,6,Sitting + In Meeting,6,9,0,0,0
+majority,7,Sitting + Surfing In Internet,11,24,0,0,0
+majority,8,Sitting + Watch TV,11,25,0,0,0
+majority,9,Standing + Inside,3,6,0,0,0
+majority,10,,0,0,0,0,0
+majority,11,Walking + Indoor,2,4,0,0,0
+majority,12,Walking + Outside,5,5,0,0,0
+majority,13,Walking + Shopping,2,3,0,0,0
+majority,14,Walking + Talking,8,16,0,0,0
+native,0,Cycling + Exercise,12,20,57.41649577,35.56666667,63.9
+native,1,Lying + Sleeping,31,73,79.63020849,193.5333333,267.1
+native,2,Lying + Surfing In Internet,4,5,8.240931399,1.1,11.76666667
+native,3,,0,0,0,0,3.533333333
+native,4,Running + Exercise,1,1,0,0,2.3
+native,5,Sitting + In Car,9,20,53.2961558,37.1,79.2
+native,6,Sitting + In Meeting,6,9,46.93670074,14.93333333,36.56666667
+native,7,Sitting + Surfing In Internet,11,24,24.74843076,13.4,36.06666667
+native,8,Sitting + Watch TV,11,25,60.81440948,38.1,50.26666667
+native,9,Standing + Inside,3,6,24.79281443,3,6.233333333
+native,10,,0,0,0,0,0.1
+native,11,Walking + Indoor,2,4,1.230503796,0.1333333333,8.133333333
+native,12,Walking + Outside,5,5,23.1898589,3.166666667,12.13333333
+native,13,Walking + Shopping,2,3,0,0,0.2
+native,14,Walking + Talking,8,16,43.72632286,22.63333333,55.5
+no_lat,0,Cycling + Exercise,12,20,56.71180663,32.9,56
+no_lat,1,Lying + Sleeping,31,73,78.62988047,191.9,269.1333333
+no_lat,2,Lying + Surfing In Internet,4,5,12.45882462,1.633333333,11.26666667
+no_lat,3,,0,0,0,0,4
+no_lat,4,Running + Exercise,1,1,0,0,3
+no_lat,5,Sitting + In Car,9,20,46.87235994,32.7,79.53333333
+no_lat,6,Sitting + In Meeting,6,9,45.19033446,14.36666667,36.56666667
+no_lat,7,Sitting + Surfing In Internet,11,24,23.61900181,12.33333333,32.1
+no_lat,8,Sitting + Watch TV,11,25,60.68967722,38.76666667,52.73333333
+no_lat,9,Standing + Inside,3,6,24.33333333,3,6.666666667
+no_lat,10,,0,0,0,0,0.5666666667
+no_lat,11,Walking + Indoor,2,4,2.341738184,0.2333333333,7.5
+no_lat,12,Walking + Outside,5,5,30.78841654,4.7,15.3
+no_lat,13,Walking + Shopping,2,3,0,0,0
+no_lat,14,Walking + Talking,8,16,44.04358967,23.46666667,58.63333333
+tuned,0,Cycling + Exercise,12,20,54.25218651,29.63333333,49.2
+tuned,1,Lying + Sleeping,31,73,81.38899256,185.9,237.8333333
+tuned,2,Lying + Surfing In Internet,4,5,12.54129277,2.4,23.46666667
+tuned,3,,0,0,0,0,15.3
+tuned,4,Running + Exercise,1,1,0,0,8
+tuned,5,Sitting + In Car,9,20,49.12513196,31.03333333,66.33333333
+tuned,6,Sitting + In Meeting,6,9,37.90217227,11.93333333,36.03333333
+tuned,7,Sitting + Surfing In Internet,11,24,22.85940494,13.06666667,42.16666667
+tuned,8,Sitting + Watch TV,11,25,57.7997118,36.86666667,52.53333333
+tuned,9,Standing + Inside,3,6,22.51588393,3,8.733333333
+tuned,10,,0,0,0,0,5.3
+tuned,11,Walking + Indoor,2,4,16.35479393,2.666666667,20.56666667
+tuned,12,Walking + Outside,5,5,32.75285318,5.833333333,20.56666667
+tuned,13,Walking + Shopping,2,3,0,0,6.8
+tuned,14,Walking + Talking,8,16,43.18937358,19.03333333,40.16666667

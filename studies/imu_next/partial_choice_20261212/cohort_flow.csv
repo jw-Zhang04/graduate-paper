@@ -1,0 +1,16 @@
+stage,platform,people,groups,classes,recordings
+candidate,all,51,211,15,1232
+candidate,android,20,87,15,507
+candidate,iphone,31,124,15,725
+quality,all,51,208,15,1125
+quality,android,20,84,15,409
+quality,iphone,31,124,15,716
+retained,all,50,194,15,1094
+retained,android,19,70,14,378
+retained,iphone,31,124,15,716
+dev,all,50,194,15,582
+dev,android,19,70,14,210
+dev,iphone,31,124,15,372
+locked,all,50,194,15,512
+locked,android,19,70,14,168
+locked,iphone,31,124,15,344

@@ -1,0 +1,4 @@
+comparison,people,mean_acc,median_acc,improved,declined,tied
+known_minus_held,44,13.1965758,4.555555556,27,7,10
+tuned_known_minus_held,44,15.15701246,6.746031746,28,5,11
+more_data,44,-0.8829149246,0,16,19,9

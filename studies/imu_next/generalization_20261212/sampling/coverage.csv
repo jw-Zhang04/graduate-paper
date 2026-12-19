@@ -1,0 +1,17 @@
+sample,method,groups,one,two,three,mean_sources
+extra,single,5820,5820,0,0,1
+extra,two,5820,0,5820,0,2
+extra,spread,5820,0,0,5820,3
+extra,random,5820,640,3867,1313,2.115635739
+usc,single,4950,4950,0,0,1
+usc,two,4950,0,4950,0,2
+usc,spread,4950,0,0,4950,3
+usc,random,4950,514,3330,1106,2.11959596
+utd,single,6480,6480,0,0,1
+utd,two,6480,0,6480,0,2
+utd,spread,6480,0,0,6480,3
+utd,random,6480,655,4394,1431,2.119753086
+center,single,6480,6480,0,0,1
+center,two,6480,0,6480,0,2
+center,spread,6480,0,0,6480,3
+center,random,6480,655,4394,1431,2.119753086

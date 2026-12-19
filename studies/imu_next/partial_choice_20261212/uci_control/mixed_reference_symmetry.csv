@@ -1,0 +1,9 @@
+group,labels,trees,panels,swapped_entries,paired_deltas,max_abs_sum_pp
+train,real,8,778,995840,320,0.000000000
+train,real,128,778,995840,320,0.000000000
+train,permuted,8,778,995840,320,0.000000000
+train,permuted,128,778,995840,320,0.000000000
+test,real,8,303,387840,320,0.000000000
+test,real,128,303,387840,320,0.000000000
+test,permuted,8,303,387840,320,0.000000000
+test,permuted,128,303,387840,320,0.000000000

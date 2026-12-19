@@ -1,0 +1,7 @@
+truth,contrast,recordings,decisions,initial_errors,repaired,harmed,net_other_posture,net_rest,delta_recall,p_pos,p_tie,p_neg
+sit,motion_direction,36,4320,3541,3053,247,685,2121,64.95370370370371,11,0,1
+sit,center_own,36,4320,2415,726,85,392,249,14.837962962962964,11,1,0
+sit,rms_own,36,4320,692,27,6,-2,23,0.4861111111111111,2,10,0
+stand,motion_direction,42,5040,2893,2426,285,761,1380,42.48015873015873,11,0,3
+stand,center_own,42,5040,2458,718,41,234,443,13.432539682539682,12,2,0
+stand,rms_own,42,5040,606,145,5,3,137,2.7777777777777777,6,8,0

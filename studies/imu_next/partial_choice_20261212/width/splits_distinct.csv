@@ -1,0 +1,7 @@
+mode,width,queries,overlap,flag,located,wrong,missed,false_positive,unique_record,unique_row
+record,84,1998,0,0,0,0,0,0,0,0
+record,168,1998,0,5,0,5,0,5,0,0
+record,257,1998,0,0,0,0,0,0,0,0
+row,84,1998,0,0,0,0,0,0,0,0
+row,168,1998,1998,1996,1996,3,38,0,1996,1985
+row,257,1998,1998,1998,1998,0,0,0,1998,1987

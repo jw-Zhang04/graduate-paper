@@ -1,0 +1,5 @@
+width,direction,rotation,side,query_record,query_slot,reference_record,reference_slot,same_person,query_platform,reference_platform,votes,channels,query_frames,reference_frames,equal_first_frame
+84,0,2,A,581,0,58,0,0,android,android,2,10_min 12_min,0 0,0 0,1
+84,1,2,B,581,0,58,0,0,android,android,2,10_min 12_min,0 0,0 0,1
+168,0,0,B,58,0,581,0,0,android,android,2,10_min 12_min,0 0,0 0,1
+168,1,2,B,581,0,58,0,0,android,android,3,8_min 10_min 12_min,0 0 0,0 0 0,1

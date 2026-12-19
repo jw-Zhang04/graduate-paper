@@ -1,0 +1,91 @@
+width,view,label,dev_records,absent,mean_windows,minimum,maximum
+84,row_auto,Cycling + Exercise,51,0,153,153,153
+84,row_auto,Lying + Sleeping,117,0,350.75,350,351
+84,row_auto,Lying + Surfing In Internet,21,0,63,63,63
+84,row_auto,Lying + Watching TV,15,0,45,45,45
+84,row_auto,Running + Exercise,21,0,63,63,63
+84,row_auto,Sitting + In Car,60,0,180,180,180
+84,row_auto,Sitting + In Meeting,57,0,171,171,171
+84,row_auto,Sitting + Surfing In Internet,54,0,162,162,162
+84,row_auto,Sitting + Watch TV,54,0,162,162,162
+84,row_auto,Standing + Inside,12,0,36,36,36
+84,row_auto,Standing + Outside,12,0,36,36,36
+84,row_auto,Walking + Indoor,12,0,36,36,36
+84,row_auto,Walking + Outside,39,0,117,117,117
+84,row_auto,Walking + Shopping,6,0,18,18,18
+84,row_auto,Walking + Talking,51,0,153,153,153
+84,row_clean,Cycling + Exercise,51,1,16.425,0,36
+84,row_clean,Lying + Sleeping,117,0,39,15,66
+84,row_clean,Lying + Surfing In Internet,21,5,6.975,0,15
+84,row_clean,Lying + Watching TV,15,9,3.6,0,9
+84,row_clean,Running + Exercise,21,6,6.45,0,18
+84,row_clean,Sitting + In Car,60,0,19.5,6,39
+84,row_clean,Sitting + In Meeting,57,2,19.35,0,33
+84,row_clean,Sitting + Surfing In Internet,54,0,18.225,6,33
+84,row_clean,Sitting + Watch TV,54,0,17.4,3,39
+84,row_clean,Standing + Inside,12,10,3.825,0,9
+84,row_clean,Standing + Outside,12,13,3.225,0,12
+84,row_clean,Walking + Indoor,12,8,3.675,0,9
+84,row_clean,Walking + Outside,39,0,12.9,6,30
+84,row_clean,Walking + Shopping,6,24,1.5,0,9
+84,row_clean,Walking + Talking,51,0,17.4,3,30
+168,row_auto,Cycling + Exercise,51,1,16.425,0,36
+168,row_auto,Lying + Sleeping,117,0,42.35,19,68
+168,row_auto,Lying + Surfing In Internet,21,2,7.475,0,15
+168,row_auto,Lying + Watching TV,15,2,4.875,0,11
+168,row_auto,Running + Exercise,21,6,6.45,0,18
+168,row_auto,Sitting + In Car,60,0,19.925,6,39
+168,row_auto,Sitting + In Meeting,57,0,20.55,1,35
+168,row_auto,Sitting + Surfing In Internet,54,0,19.6,8,36
+168,row_auto,Sitting + Watch TV,54,0,17.4,3,39
+168,row_auto,Standing + Inside,12,10,3.825,0,9
+168,row_auto,Standing + Outside,12,13,3.225,0,12
+168,row_auto,Walking + Indoor,12,3,4.2,0,10
+168,row_auto,Walking + Outside,39,0,12.9,6,30
+168,row_auto,Walking + Shopping,6,24,1.5,0,9
+168,row_auto,Walking + Talking,51,0,17.4,3,30
+168,row_clean,Cycling + Exercise,51,1,16.425,0,36
+168,row_clean,Lying + Sleeping,117,0,39,15,66
+168,row_clean,Lying + Surfing In Internet,21,5,6.975,0,15
+168,row_clean,Lying + Watching TV,15,9,3.6,0,9
+168,row_clean,Running + Exercise,21,6,6.45,0,18
+168,row_clean,Sitting + In Car,60,0,19.5,6,39
+168,row_clean,Sitting + In Meeting,57,2,19.35,0,33
+168,row_clean,Sitting + Surfing In Internet,54,0,18.225,6,33
+168,row_clean,Sitting + Watch TV,54,0,17.4,3,39
+168,row_clean,Standing + Inside,12,10,3.825,0,9
+168,row_clean,Standing + Outside,12,13,3.225,0,12
+168,row_clean,Walking + Indoor,12,8,3.675,0,9
+168,row_clean,Walking + Outside,39,0,12.9,6,30
+168,row_clean,Walking + Shopping,6,24,1.5,0,9
+168,row_clean,Walking + Talking,51,0,17.4,3,30
+257,row_auto,Cycling + Exercise,51,1,16.425,0,36
+257,row_auto,Lying + Sleeping,117,0,39,15,66
+257,row_auto,Lying + Surfing In Internet,21,5,6.975,0,15
+257,row_auto,Lying + Watching TV,15,9,3.6,0,9
+257,row_auto,Running + Exercise,21,6,6.45,0,18
+257,row_auto,Sitting + In Car,60,0,19.5,6,39
+257,row_auto,Sitting + In Meeting,57,2,19.35,0,33
+257,row_auto,Sitting + Surfing In Internet,54,0,18.225,6,33
+257,row_auto,Sitting + Watch TV,54,0,17.4,3,39
+257,row_auto,Standing + Inside,12,10,3.825,0,9
+257,row_auto,Standing + Outside,12,13,3.225,0,12
+257,row_auto,Walking + Indoor,12,8,3.675,0,9
+257,row_auto,Walking + Outside,39,0,12.9,6,30
+257,row_auto,Walking + Shopping,6,24,1.5,0,9
+257,row_auto,Walking + Talking,51,0,17.4,3,30
+257,row_clean,Cycling + Exercise,51,1,16.425,0,36
+257,row_clean,Lying + Sleeping,117,0,39,15,66
+257,row_clean,Lying + Surfing In Internet,21,5,6.975,0,15
+257,row_clean,Lying + Watching TV,15,9,3.6,0,9
+257,row_clean,Running + Exercise,21,6,6.45,0,18
+257,row_clean,Sitting + In Car,60,0,19.5,6,39
+257,row_clean,Sitting + In Meeting,57,2,19.35,0,33
+257,row_clean,Sitting + Surfing In Internet,54,0,18.225,6,33
+257,row_clean,Sitting + Watch TV,54,0,17.4,3,39
+257,row_clean,Standing + Inside,12,10,3.825,0,9
+257,row_clean,Standing + Outside,12,13,3.225,0,12
+257,row_clean,Walking + Indoor,12,8,3.675,0,9
+257,row_clean,Walking + Outside,39,0,12.9,6,30
+257,row_clean,Walking + Shopping,6,24,1.5,0,9
+257,row_clean,Walking + Talking,51,0,17.4,3,30

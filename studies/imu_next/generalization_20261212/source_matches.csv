@@ -1,0 +1,13 @@
+previous,field,previous_windows,new_windows,identical
+dev,motion,1746,1500,0
+dev,audio,1746,1500,0
+dev,joint,1746,1500,0
+archive,motion,2796,1500,0
+archive,audio,2796,1500,0
+archive,joint,2796,1500,0
+locked,motion,1536,1500,0
+locked,audio,1536,1500,0
+locked,joint,1536,1500,0
+old_transfer,motion,1257,1500,0
+old_transfer,audio,1257,1500,0
+old_transfer,joint,1257,1500,0

@@ -1,0 +1,5 @@
+source,rows,compared,max_error
+allocation.csv,12,128,4.64175586856e-10
+allocation_endpoints.csv,8,72,4.21781720661e-10
+allocation_people.csv,600,600,3.33334249092e-09
+allocation_splits.csv,312,936,4.99697838663e-10

@@ -1,0 +1,5 @@
+rotation,direction,condition,unit,seed,predictions,mismatch
+0,0,0,0,101,1940,0
+1,0,1,1,112,1940,0
+2,1,0,1,128,1940,0
+0,1,1,0,140,1940,0

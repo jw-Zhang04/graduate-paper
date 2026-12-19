@@ -1,0 +1,5 @@
+comparison,people,mean_acc,median_acc,improved,declined,tied
+capacity,49,-4.709053218,-1.111111111,15,27,7
+diversity,49,2.854893816,2.444444444,34,8,7
+more_data,49,-1.027597892,7.105427358e-15,24,19,6
+labels,49,16.41105773,18.71794872,39,8,2

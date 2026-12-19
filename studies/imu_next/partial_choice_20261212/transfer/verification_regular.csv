@@ -1,0 +1,10 @@
+panel,seed,branch,training_records,training_classes,common_people,windows,mismatches,training_macro_f1_error
+-1,2101,common_g,582,15,49,1257,0,0
+-1,2140,native,582,15,49,1257,0,0
+-1,2140,shuffle,582,15,49,1257,0,0
+0,2101,shuffle,495,15,0,201,0,0
+1,2101,common_g,423,14,0,294,0,0
+1,2140,shuffle,423,14,0,294,0,0
+2,2101,native,450,15,0,309,0,0
+3,2140,common_g,441,15,0,273,0,0
+4,2101,shuffle,519,15,0,180,0,0

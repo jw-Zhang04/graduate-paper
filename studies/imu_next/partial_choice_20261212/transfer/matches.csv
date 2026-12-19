@@ -1,0 +1,9 @@
+part,field,training_or_old,fresh,exact_matches
+dev,native,1746,1257,0
+dev,common_g,1746,1257,0
+dev,rms,1746,1257,0
+dev,audio,1746,1257,0
+locked,native,1536,1257,0
+locked,common_g,1536,1257,0
+locked,rms,1536,1257,0
+locked,audio,1536,1257,0

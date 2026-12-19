@@ -1,0 +1,8 @@
+training,outer,selected,macro_f1,first6,last6
+usc,0,leaf1,75.42414737,leaf1,leaf1
+usc,1,leaf1,75.19500094,leaf5,leaf1
+usc,2,leaf1,72.37550376,leaf1,leaf1
+usc,3,leaf1,75.47095053,leaf1,leaf1
+usc,4,leaf1,73.6527805,leaf1,leaf1
+usc,5,leaf5,72.99425455,leaf5,leaf1
+usc,6,leaf5,74.04676441,leaf5,leaf5

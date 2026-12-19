@@ -1,0 +1,11 @@
+platform_a,platform_b,position_a,position_b,same_person,votes,identical_first,shared_first_votes,size
+android,android,0,0,False,2,True,2,598
+android,android,0,0,False,3,True,3,222
+android,android,0,0,False,4,True,4,77
+android,android,0,0,False,5,True,5,13
+android,android,0,0,False,6,True,6,5
+android,android,0,0,True,2,True,2,168
+android,android,0,0,True,3,True,3,67
+android,android,0,0,True,4,True,4,35
+android,android,0,0,True,5,True,5,12
+android,android,0,0,True,6,True,6,1

@@ -1,0 +1,11 @@
+left,right,metric,change,lo,hi,positive_draws,zero_draws,negative_draws,positive_seeds,negative_seeds
+A0,A299,macro_f1,0,0,0,0,2000,0,0,0
+A0,A299,accuracy,0,0,0,0,2000,0,0,0
+B0,B299,macro_f1,0,0,0,0,2000,0,0,0
+B0,B299,accuracy,0,0,0,0,2000,0,0,0
+D,A299,macro_f1,0,-0.7223891547,0,5,1937,58,0,0
+D,A299,accuracy,0,-0.637037037,0,7,1937,56,0,0
+D,B0,macro_f1,0,-0.7223891547,0,5,1937,58,0,0
+D,B0,accuracy,0,-0.637037037,0,7,1937,56,0,0
+raw,center,macro_f1,3.533842609,-2.781092389,9.841881346,1707,0,293,30,0
+raw,center,accuracy,2.212962963,-3.757731481,8.202916667,1525,0,475,30,0

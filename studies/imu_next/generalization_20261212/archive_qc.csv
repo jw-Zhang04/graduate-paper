@@ -1,0 +1,9 @@
+platform,qc,records
+android,clock,6
+android,gap,10
+android,ok,312
+android,short_acc,33
+android,short_audio,51
+iphone,gap,2
+iphone,ok,620
+iphone,short_audio,2

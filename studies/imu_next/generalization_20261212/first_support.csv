@@ -1,0 +1,82 @@
+class_id,label,fold,qc,records
+0,Cycling + Exercise,0,ok,3
+0,Cycling + Exercise,1,ok,11
+0,Cycling + Exercise,2,ok,20
+0,Cycling + Exercise,3,short_audio,6
+0,Cycling + Exercise,4,ok,5
+1,Lying + Sleeping,0,ok,29
+1,Lying + Sleeping,0,short_acc,1
+1,Lying + Sleeping,1,ok,27
+1,Lying + Sleeping,2,ok,41
+1,Lying + Sleeping,3,ok,35
+1,Lying + Sleeping,3,short_audio,2
+1,Lying + Sleeping,4,ok,22
+1,Lying + Sleeping,4,short_audio,1
+2,Lying + Surfing In Internet,0,ok,5
+2,Lying + Surfing In Internet,0,short_acc,3
+2,Lying + Surfing In Internet,1,ok,7
+2,Lying + Surfing In Internet,1,short_audio,1
+2,Lying + Surfing In Internet,2,ok,2
+2,Lying + Surfing In Internet,3,ok,1
+2,Lying + Surfing In Internet,3,short_audio,1
+2,Lying + Surfing In Internet,4,ok,2
+3,Lying + Watching TV,1,ok,1
+3,Lying + Watching TV,3,ok,4
+3,Lying + Watching TV,3,short_audio,1
+3,Lying + Watching TV,4,gap,1
+3,Lying + Watching TV,4,ok,1
+4,Running + Exercise,2,ok,4
+4,Running + Exercise,3,ok,2
+5,Sitting + In Car,0,ok,13
+5,Sitting + In Car,0,short_acc,1
+5,Sitting + In Car,1,ok,16
+5,Sitting + In Car,2,ok,12
+5,Sitting + In Car,3,ok,3
+5,Sitting + In Car,4,ok,10
+6,Sitting + In Meeting,0,ok,6
+6,Sitting + In Meeting,1,ok,3
+6,Sitting + In Meeting,2,ok,2
+6,Sitting + In Meeting,3,ok,6
+6,Sitting + In Meeting,4,ok,3
+7,Sitting + Surfing In Internet,0,ok,9
+7,Sitting + Surfing In Internet,0,short_acc,3
+7,Sitting + Surfing In Internet,0,short_audio,1
+7,Sitting + Surfing In Internet,1,ok,14
+7,Sitting + Surfing In Internet,2,ok,14
+7,Sitting + Surfing In Internet,2,short_audio,1
+7,Sitting + Surfing In Internet,3,ok,13
+7,Sitting + Surfing In Internet,3,short_audio,3
+7,Sitting + Surfing In Internet,4,ok,9
+7,Sitting + Surfing In Internet,4,short_acc,1
+7,Sitting + Surfing In Internet,4,short_audio,3
+8,Sitting + Watch TV,0,ok,6
+8,Sitting + Watch TV,1,ok,5
+8,Sitting + Watch TV,2,ok,19
+8,Sitting + Watch TV,3,ok,17
+8,Sitting + Watch TV,3,short_audio,2
+8,Sitting + Watch TV,4,ok,9
+9,Standing + Inside,0,ok,3
+9,Standing + Inside,0,short_acc,2
+9,Standing + Inside,2,ok,4
+9,Standing + Inside,4,ok,3
+10,Standing + Outside,0,short_acc,2
+11,Walking + Indoor,1,ok,3
+11,Walking + Indoor,2,ok,5
+12,Walking + Outside,0,ok,3
+12,Walking + Outside,0,short_acc,5
+12,Walking + Outside,1,ok,15
+12,Walking + Outside,2,ok,3
+12,Walking + Outside,3,ok,3
+12,Walking + Outside,4,ok,4
+12,Walking + Outside,4,short_audio,6
+13,Walking + Shopping,0,ok,1
+13,Walking + Shopping,1,ok,2
+13,Walking + Shopping,3,ok,1
+13,Walking + Shopping,3,short_audio,2
+14,Walking + Talking,0,ok,7
+14,Walking + Talking,0,short_acc,5
+14,Walking + Talking,1,ok,8
+14,Walking + Talking,2,ok,17
+14,Walking + Talking,2,short_audio,2
+14,Walking + Talking,3,ok,6
+14,Walking + Talking,4,ok,1

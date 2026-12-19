@@ -1,0 +1,10 @@
+comparison,people,mean_acc,median_acc,improved,declined,tied
+capacity,44,-2.38718962,-0.06172839506,8,22,14
+diversity,44,2.984073937,0,21,15,8
+training_labels,44,21.72459821,24.75,36,4,4
+movement_scale,44,0.8726404067,0,18,12,14
+no_latitude,44,-0.1309627522,0,13,16,15
+all_vs_spread,44,2.801042602,0.6481481481,25,8,11
+fixed_leaf5,44,-2.38718962,-0.06172839506,8,22,14
+fixed_leaf20,44,-11.6698685,-4.090909091,2,33,9
+simple_linear,44,-20.38506653,-18.77777778,4,30,10

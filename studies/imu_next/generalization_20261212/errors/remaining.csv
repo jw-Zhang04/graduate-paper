@@ -1,0 +1,65 @@
+rule,label,people,rows,bouts
+original,Cycling + Exercise,24,4679,475
+original,Lying + Sleeping,42,66737,3696
+original,Lying + Surfing In Internet,13,2009,204
+original,Lying + Watching TV,13,1886,94
+original,Running + Exercise,26,1154,98
+original,Sitting + In Car,28,4607,331
+original,Sitting + In Meeting,38,3381,209
+original,Sitting + Surfing In Internet,29,12449,1175
+original,Sitting + Watch TV,27,7884,740
+original,Standing + Inside,13,880,111
+original,Standing + Outside,14,582,57
+original,Walking + Indoor,15,664,145
+original,Walking + Outside,30,2876,354
+original,Walking + Shopping,14,627,63
+original,Walking + Talking,30,3773,653
+original,ALL,57,114188,8405
+other_bouts,Cycling + Exercise,12,1160,243
+other_bouts,Lying + Sleeping,19,16810,3129
+other_bouts,Lying + Surfing In Internet,6,294,91
+other_bouts,Lying + Watching TV,6,74,23
+other_bouts,Running + Exercise,7,72,24
+other_bouts,Sitting + In Car,17,190,70
+other_bouts,Sitting + In Meeting,14,115,47
+other_bouts,Sitting + Surfing In Internet,17,4886,858
+other_bouts,Sitting + Watch TV,15,2136,475
+other_bouts,Standing + Inside,5,139,39
+other_bouts,Standing + Outside,6,49,16
+other_bouts,Walking + Indoor,9,190,56
+other_bouts,Walking + Outside,17,510,137
+other_bouts,Walking + Shopping,4,83,22
+other_bouts,Walking + Talking,17,1182,384
+other_bouts,ALL,43,27890,5614
+time_only,Cycling + Exercise,16,1439,184
+time_only,Lying + Sleeping,41,51987,2706
+time_only,Lying + Surfing In Internet,7,368,43
+time_only,Lying + Watching TV,4,757,13
+time_only,Running + Exercise,5,79,10
+time_only,Sitting + In Car,15,1050,89
+time_only,Sitting + In Meeting,13,506,27
+time_only,Sitting + Surfing In Internet,16,7019,693
+time_only,Sitting + Watch TV,15,3646,365
+time_only,Standing + Inside,2,21,3
+time_only,Standing + Outside,1,12,1
+time_only,Walking + Indoor,2,33,7
+time_only,Walking + Outside,11,362,64
+time_only,Walking + Shopping,3,9,3
+time_only,Walking + Talking,12,762,210
+time_only,ALL,49,68050,4418
+both,Cycling + Exercise,3,702,139
+both,Lying + Sleeping,14,14320,2467
+both,Lying + Surfing In Internet,3,65,22
+both,Lying + Watching TV,1,3,1
+both,Running + Exercise,0,0,0
+both,Sitting + In Car,2,35,8
+both,Sitting + In Meeting,0,0,0
+both,Sitting + Surfing In Internet,11,3746,591
+both,Sitting + Watch TV,5,1490,287
+both,Standing + Inside,1,12,1
+both,Standing + Outside,0,0,0
+both,Walking + Indoor,1,10,4
+both,Walking + Outside,4,180,34
+both,Walking + Shopping,0,0,0
+both,Walking + Talking,6,545,186
+both,ALL,22,21108,3740

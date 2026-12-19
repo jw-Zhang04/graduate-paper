@@ -1,0 +1,10 @@
+analysis,contrast,people,point,simultaneous_low,simultaneous_high,people_positive,people_zero,people_negative,seed_positive,seed_zero,seed_negative
+score_only,seen,30,8.6276482452,1.7946865348,15.4606099555,19,3,8,40,0,0
+score_only,new_pair,30,-0.7962962963,-7.6292580067,6.0366654141,6,16,8,13,0,27
+score_only,seen_minus_new,30,9.4239445415,2.5909828311,16.2569062518,19,2,9,40,0,0
+refit,seen,30,8.4986774333,2.0118427421,14.9855121244,19,3,8,40,0,0
+refit,new_pair,30,-1.0263888889,-7.5132235800,5.4604458023,4,19,7,11,0,29
+refit,seen_minus_new,30,9.5250663222,3.0382316310,16.0119010133,19,2,9,40,0,0
+refit_minus_score_only,seen,30,-0.1289708119,-1.1057666275,0.8478250036,14,4,12,19,0,21
+refit_minus_score_only,new_pair,30,-0.2300925926,-1.2068884082,0.7467032230,5,19,6,17,0,23
+refit_minus_score_only,seen_minus_new,30,0.1011217807,-0.8756740349,1.0779175962,14,3,13,20,0,20

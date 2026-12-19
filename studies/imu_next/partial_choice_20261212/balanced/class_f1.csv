@@ -1,0 +1,421 @@
+regime,policy,label,always_trainable,people,windows,f1
+known,trees128/all/A0,Cycling + Exercise,1,17,138,50.0866017
+known,trees128/all/A0,Lying + Sleeping,1,39,324,75.11249764
+known,trees128/all/A0,Lying + Surfing In Internet,1,7,57,35.81768989
+known,trees128/all/A0,Lying + Watching TV,1,5,42,6.764968532
+known,trees128/all/A0,Running + Exercise,1,7,57,69.69580127
+known,trees128/all/A0,Sitting + In Car,1,20,144,45.47581828
+known,trees128/all/A0,Sitting + In Meeting,1,19,147,62.2209153
+known,trees128/all/A0,Sitting + Surfing In Internet,1,18,138,26.11132493
+known,trees128/all/A0,Sitting + Watch TV,1,18,150,48.505842
+known,trees128/all/A0,Standing + Inside,1,4,36,16.78786422
+known,trees128/all/A0,Standing + Outside,1,4,24,24.34734692
+known,trees128/all/A0,Walking + Indoor,1,4,27,13.46828548
+known,trees128/all/A0,Walking + Outside,1,13,102,33.28269424
+known,trees128/all/A0,Walking + Shopping,1,2,15,22.23863581
+known,trees128/all/A0,Walking + Talking,1,17,135,33.03931836
+known,trees128/all/A36,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/A36,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/A36,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/A36,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/A36,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/A36,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/A36,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/A36,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/A36,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/A36,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/A36,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/A36,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/A36,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/A36,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/A36,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/A52,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/A52,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/A52,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/A52,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/A52,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/A52,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/A52,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/A52,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/A52,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/A52,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/A52,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/A52,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/A52,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/A52,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/A52,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/A83,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/A83,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/A83,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/A83,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/A83,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/A83,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/A83,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/A83,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/A83,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/A83,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/A83,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/A83,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/A83,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/A83,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/A83,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/A84,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/A84,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/A84,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/A84,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/A84,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/A84,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/A84,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/A84,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/A84,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/A84,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/A84,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/A84,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/A84,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/A84,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/A84,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/B0,Cycling + Exercise,1,17,138,50.0866017
+known,trees128/all/B0,Lying + Sleeping,1,39,324,75.11249764
+known,trees128/all/B0,Lying + Surfing In Internet,1,7,57,35.81768989
+known,trees128/all/B0,Lying + Watching TV,1,5,42,6.764968532
+known,trees128/all/B0,Running + Exercise,1,7,57,69.69580127
+known,trees128/all/B0,Sitting + In Car,1,20,144,45.47581828
+known,trees128/all/B0,Sitting + In Meeting,1,19,147,62.2209153
+known,trees128/all/B0,Sitting + Surfing In Internet,1,18,138,26.11132493
+known,trees128/all/B0,Sitting + Watch TV,1,18,150,48.505842
+known,trees128/all/B0,Standing + Inside,1,4,36,16.78786422
+known,trees128/all/B0,Standing + Outside,1,4,24,24.34734692
+known,trees128/all/B0,Walking + Indoor,1,4,27,13.46828548
+known,trees128/all/B0,Walking + Outside,1,13,102,33.28269424
+known,trees128/all/B0,Walking + Shopping,1,2,15,22.23863581
+known,trees128/all/B0,Walking + Talking,1,17,135,33.03931836
+known,trees128/all/B36,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/B36,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/B36,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/B36,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/B36,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/B36,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/B36,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/B36,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/B36,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/B36,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/B36,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/B36,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/B36,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/B36,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/B36,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/B52,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/B52,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/B52,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/B52,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/B52,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/B52,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/B52,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/B52,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/B52,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/B52,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/B52,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/B52,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/B52,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/B52,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/B52,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/B83,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/B83,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/B83,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/B83,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/B83,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/B83,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/B83,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/B83,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/B83,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/B83,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/B83,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/B83,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/B83,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/B83,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/B83,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/B84,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/all/B84,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/all/B84,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/all/B84,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/all/B84,Running + Exercise,1,7,57,69.81827907
+known,trees128/all/B84,Sitting + In Car,1,20,144,45.23975934
+known,trees128/all/B84,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/all/B84,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/all/B84,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/all/B84,Standing + Inside,1,4,36,13.01980677
+known,trees128/all/B84,Standing + Outside,1,4,24,22.85322192
+known,trees128/all/B84,Walking + Indoor,1,4,27,13.76565188
+known,trees128/all/B84,Walking + Outside,1,13,102,31.5671976
+known,trees128/all/B84,Walking + Shopping,1,2,15,13.90598125
+known,trees128/all/B84,Walking + Talking,1,17,135,34.7518834
+known,trees128/all/D,Cycling + Exercise,1,17,138,50.0866017
+known,trees128/all/D,Lying + Sleeping,1,39,324,75.11249764
+known,trees128/all/D,Lying + Surfing In Internet,1,7,57,35.81768989
+known,trees128/all/D,Lying + Watching TV,1,5,42,6.764968532
+known,trees128/all/D,Running + Exercise,1,7,57,69.69580127
+known,trees128/all/D,Sitting + In Car,1,20,144,45.47581828
+known,trees128/all/D,Sitting + In Meeting,1,19,147,62.2209153
+known,trees128/all/D,Sitting + Surfing In Internet,1,18,138,26.11132493
+known,trees128/all/D,Sitting + Watch TV,1,18,150,48.505842
+known,trees128/all/D,Standing + Inside,1,4,36,16.78786422
+known,trees128/all/D,Standing + Outside,1,4,24,24.34734692
+known,trees128/all/D,Walking + Indoor,1,4,27,13.46828548
+known,trees128/all/D,Walking + Outside,1,13,102,33.28269424
+known,trees128/all/D,Walking + Shopping,1,2,15,22.23863581
+known,trees128/all/D,Walking + Talking,1,17,135,33.03931836
+known,trees128/fixed/native,Cycling + Exercise,1,17,138,51.37690759
+known,trees128/fixed/native,Lying + Sleeping,1,39,324,75.14282386
+known,trees128/fixed/native,Lying + Surfing In Internet,1,7,57,38.50845678
+known,trees128/fixed/native,Lying + Watching TV,1,5,42,5.92261294
+known,trees128/fixed/native,Running + Exercise,1,7,57,69.81827907
+known,trees128/fixed/native,Sitting + In Car,1,20,144,45.23975934
+known,trees128/fixed/native,Sitting + In Meeting,1,19,147,61.78101919
+known,trees128/fixed/native,Sitting + Surfing In Internet,1,18,138,27.9314429
+known,trees128/fixed/native,Sitting + Watch TV,1,18,150,48.06911733
+known,trees128/fixed/native,Standing + Inside,1,4,36,13.01980677
+known,trees128/fixed/native,Standing + Outside,1,4,24,22.85322192
+known,trees128/fixed/native,Walking + Indoor,1,4,27,13.76565188
+known,trees128/fixed/native,Walking + Outside,1,13,102,31.5671976
+known,trees128/fixed/native,Walking + Shopping,1,2,15,13.90598125
+known,trees128/fixed/native,Walking + Talking,1,17,135,34.7518834
+known,trees128/fixed/common_g,Cycling + Exercise,1,17,138,50.0866017
+known,trees128/fixed/common_g,Lying + Sleeping,1,39,324,75.11249764
+known,trees128/fixed/common_g,Lying + Surfing In Internet,1,7,57,35.81768989
+known,trees128/fixed/common_g,Lying + Watching TV,1,5,42,6.764968532
+known,trees128/fixed/common_g,Running + Exercise,1,7,57,69.69580127
+known,trees128/fixed/common_g,Sitting + In Car,1,20,144,45.47581828
+known,trees128/fixed/common_g,Sitting + In Meeting,1,19,147,62.2209153
+known,trees128/fixed/common_g,Sitting + Surfing In Internet,1,18,138,26.11132493
+known,trees128/fixed/common_g,Sitting + Watch TV,1,18,150,48.505842
+known,trees128/fixed/common_g,Standing + Inside,1,4,36,16.78786422
+known,trees128/fixed/common_g,Standing + Outside,1,4,24,24.34734692
+known,trees128/fixed/common_g,Walking + Indoor,1,4,27,13.46828548
+known,trees128/fixed/common_g,Walking + Outside,1,13,102,33.28269424
+known,trees128/fixed/common_g,Walking + Shopping,1,2,15,22.23863581
+known,trees128/fixed/common_g,Walking + Talking,1,17,135,33.03931836
+known,trees128/fixed/rms,Cycling + Exercise,1,17,138,49.81458335
+known,trees128/fixed/rms,Lying + Sleeping,1,39,324,75.69259112
+known,trees128/fixed/rms,Lying + Surfing In Internet,1,7,57,35.69396581
+known,trees128/fixed/rms,Lying + Watching TV,1,5,42,4.748383534
+known,trees128/fixed/rms,Running + Exercise,1,7,57,71.16596605
+known,trees128/fixed/rms,Sitting + In Car,1,20,144,45.67272508
+known,trees128/fixed/rms,Sitting + In Meeting,1,19,147,62.43157179
+known,trees128/fixed/rms,Sitting + Surfing In Internet,1,18,138,25.8088366
+known,trees128/fixed/rms,Sitting + Watch TV,1,18,150,45.52663449
+known,trees128/fixed/rms,Standing + Inside,1,4,36,17.74915311
+known,trees128/fixed/rms,Standing + Outside,1,4,24,24.0629775
+known,trees128/fixed/rms,Walking + Indoor,1,4,27,10.4147894
+known,trees128/fixed/rms,Walking + Outside,1,13,102,33.34141535
+known,trees128/fixed/rms,Walking + Shopping,1,2,15,22.44787855
+known,trees128/fixed/rms,Walking + Talking,1,17,135,33.55228598
+unseen,trees128/all/A0,Cycling + Exercise,1,17,138,41.03679422
+unseen,trees128/all/A0,Lying + Sleeping,1,39,324,68.09365455
+unseen,trees128/all/A0,Lying + Surfing In Internet,1,7,57,4.737263199
+unseen,trees128/all/A0,Lying + Watching TV,1,5,42,5.311277621
+unseen,trees128/all/A0,Running + Exercise,1,7,57,0.4113676491
+unseen,trees128/all/A0,Sitting + In Car,1,20,144,37.71478271
+unseen,trees128/all/A0,Sitting + In Meeting,1,19,147,46.04702444
+unseen,trees128/all/A0,Sitting + Surfing In Internet,1,18,138,6.013843293
+unseen,trees128/all/A0,Sitting + Watch TV,1,18,150,25.51934487
+unseen,trees128/all/A0,Standing + Inside,1,4,36,6.973501756
+unseen,trees128/all/A0,Standing + Outside,1,4,24,1.030915667
+unseen,trees128/all/A0,Walking + Indoor,1,4,27,0
+unseen,trees128/all/A0,Walking + Outside,1,13,102,28.47012758
+unseen,trees128/all/A0,Walking + Shopping,1,2,15,0
+unseen,trees128/all/A0,Walking + Talking,1,17,135,17.68950446
+unseen,trees128/all/A36,Cycling + Exercise,1,17,138,42.27009961
+unseen,trees128/all/A36,Lying + Sleeping,1,39,324,68.03521742
+unseen,trees128/all/A36,Lying + Surfing In Internet,1,7,57,2.947620715
+unseen,trees128/all/A36,Lying + Watching TV,1,5,42,3.149124566
+unseen,trees128/all/A36,Running + Exercise,1,7,57,0.2975083314
+unseen,trees128/all/A36,Sitting + In Car,1,20,144,33.82915858
+unseen,trees128/all/A36,Sitting + In Meeting,1,19,147,46.53925401
+unseen,trees128/all/A36,Sitting + Surfing In Internet,1,18,138,7.534184141
+unseen,trees128/all/A36,Sitting + Watch TV,1,18,150,24.821698
+unseen,trees128/all/A36,Standing + Inside,1,4,36,4.690944612
+unseen,trees128/all/A36,Standing + Outside,1,4,24,0.1612903226
+unseen,trees128/all/A36,Walking + Indoor,1,4,27,0
+unseen,trees128/all/A36,Walking + Outside,1,13,102,27.77105856
+unseen,trees128/all/A36,Walking + Shopping,1,2,15,0
+unseen,trees128/all/A36,Walking + Talking,1,17,135,18.82501865
+unseen,trees128/all/A52,Cycling + Exercise,1,17,138,42.27009961
+unseen,trees128/all/A52,Lying + Sleeping,1,39,324,68.03521742
+unseen,trees128/all/A52,Lying + Surfing In Internet,1,7,57,2.947620715
+unseen,trees128/all/A52,Lying + Watching TV,1,5,42,3.149124566
+unseen,trees128/all/A52,Running + Exercise,1,7,57,0.2975083314
+unseen,trees128/all/A52,Sitting + In Car,1,20,144,33.82915858
+unseen,trees128/all/A52,Sitting + In Meeting,1,19,147,46.53925401
+unseen,trees128/all/A52,Sitting + Surfing In Internet,1,18,138,7.534184141
+unseen,trees128/all/A52,Sitting + Watch TV,1,18,150,24.821698
+unseen,trees128/all/A52,Standing + Inside,1,4,36,4.690944612
+unseen,trees128/all/A52,Standing + Outside,1,4,24,0.1612903226
+unseen,trees128/all/A52,Walking + Indoor,1,4,27,0
+unseen,trees128/all/A52,Walking + Outside,1,13,102,27.77105856
+unseen,trees128/all/A52,Walking + Shopping,1,2,15,0
+unseen,trees128/all/A52,Walking + Talking,1,17,135,18.82501865
+unseen,trees128/all/A83,Cycling + Exercise,1,17,138,42.27009961
+unseen,trees128/all/A83,Lying + Sleeping,1,39,324,68.03521742
+unseen,trees128/all/A83,Lying + Surfing In Internet,1,7,57,2.947620715
+unseen,trees128/all/A83,Lying + Watching TV,1,5,42,3.149124566
+unseen,trees128/all/A83,Running + Exercise,1,7,57,0.2975083314
+unseen,trees128/all/A83,Sitting + In Car,1,20,144,33.82915858
+unseen,trees128/all/A83,Sitting + In Meeting,1,19,147,46.53925401
+unseen,trees128/all/A83,Sitting + Surfing In Internet,1,18,138,7.534184141
+unseen,trees128/all/A83,Sitting + Watch TV,1,18,150,24.821698
+unseen,trees128/all/A83,Standing + Inside,1,4,36,4.690944612
+unseen,trees128/all/A83,Standing + Outside,1,4,24,0.1612903226
+unseen,trees128/all/A83,Walking + Indoor,1,4,27,0
+unseen,trees128/all/A83,Walking + Outside,1,13,102,27.77105856
+unseen,trees128/all/A83,Walking + Shopping,1,2,15,0
+unseen,trees128/all/A83,Walking + Talking,1,17,135,18.82501865
+unseen,trees128/all/A84,Cycling + Exercise,1,17,138,42.27009961
+unseen,trees128/all/A84,Lying + Sleeping,1,39,324,68.03521742
+unseen,trees128/all/A84,Lying + Surfing In Internet,1,7,57,2.947620715
+unseen,trees128/all/A84,Lying + Watching TV,1,5,42,3.149124566
+unseen,trees128/all/A84,Running + Exercise,1,7,57,0.2975083314
+unseen,trees128/all/A84,Sitting + In Car,1,20,144,33.82915858
+unseen,trees128/all/A84,Sitting + In Meeting,1,19,147,46.53925401
+unseen,trees128/all/A84,Sitting + Surfing In Internet,1,18,138,7.534184141
+unseen,trees128/all/A84,Sitting + Watch TV,1,18,150,24.821698
+unseen,trees128/all/A84,Standing + Inside,1,4,36,4.690944612
+unseen,trees128/all/A84,Standing + Outside,1,4,24,0.1612903226
+unseen,trees128/all/A84,Walking + Indoor,1,4,27,0
+unseen,trees128/all/A84,Walking + Outside,1,13,102,27.77105856
+unseen,trees128/all/A84,Walking + Shopping,1,2,15,0
+unseen,trees128/all/A84,Walking + Talking,1,17,135,18.82501865
+unseen,trees128/all/B0,Cycling + Exercise,1,17,138,41.55255256
+unseen,trees128/all/B0,Lying + Sleeping,1,39,324,67.98552688
+unseen,trees128/all/B0,Lying + Surfing In Internet,1,7,57,4.862432023
+unseen,trees128/all/B0,Lying + Watching TV,1,5,42,5.243241032
+unseen,trees128/all/B0,Running + Exercise,1,7,57,0.1503844414
+unseen,trees128/all/B0,Sitting + In Car,1,20,144,35.60049637
+unseen,trees128/all/B0,Sitting + In Meeting,1,19,147,45.2522256
+unseen,trees128/all/B0,Sitting + Surfing In Internet,1,18,138,6.434331639
+unseen,trees128/all/B0,Sitting + Watch TV,1,18,150,25.49263475
+unseen,trees128/all/B0,Standing + Inside,1,4,36,4.665169741
+unseen,trees128/all/B0,Standing + Outside,1,4,24,0.1666666667
+unseen,trees128/all/B0,Walking + Indoor,1,4,27,0
+unseen,trees128/all/B0,Walking + Outside,1,13,102,29.08962691
+unseen,trees128/all/B0,Walking + Shopping,1,2,15,0
+unseen,trees128/all/B0,Walking + Talking,1,17,135,18.81141295
+unseen,trees128/all/B36,Cycling + Exercise,1,17,138,42.15924739
+unseen,trees128/all/B36,Lying + Sleeping,1,39,324,68.18519919
+unseen,trees128/all/B36,Lying + Surfing In Internet,1,7,57,4.785331531
+unseen,trees128/all/B36,Lying + Watching TV,1,5,42,5.412309485
+unseen,trees128/all/B36,Running + Exercise,1,7,57,0.1515499426
+unseen,trees128/all/B36,Sitting + In Car,1,20,144,35.59557213
+unseen,trees128/all/B36,Sitting + In Meeting,1,19,147,44.54377575
+unseen,trees128/all/B36,Sitting + Surfing In Internet,1,18,138,7.496517313
+unseen,trees128/all/B36,Sitting + Watch TV,1,18,150,25.85271106
+unseen,trees128/all/B36,Standing + Inside,1,4,36,4.665169741
+unseen,trees128/all/B36,Standing + Outside,1,4,24,0.1666666667
+unseen,trees128/all/B36,Walking + Indoor,1,4,27,0
+unseen,trees128/all/B36,Walking + Outside,1,13,102,28.90575003
+unseen,trees128/all/B36,Walking + Shopping,1,2,15,0
+unseen,trees128/all/B36,Walking + Talking,1,17,135,19.06960716
+unseen,trees128/all/B52,Cycling + Exercise,1,17,138,42.15924739
+unseen,trees128/all/B52,Lying + Sleeping,1,39,324,68.18519919
+unseen,trees128/all/B52,Lying + Surfing In Internet,1,7,57,4.785331531
+unseen,trees128/all/B52,Lying + Watching TV,1,5,42,5.412309485
+unseen,trees128/all/B52,Running + Exercise,1,7,57,0.1515499426
+unseen,trees128/all/B52,Sitting + In Car,1,20,144,35.59557213
+unseen,trees128/all/B52,Sitting + In Meeting,1,19,147,44.54377575
+unseen,trees128/all/B52,Sitting + Surfing In Internet,1,18,138,7.496517313
+unseen,trees128/all/B52,Sitting + Watch TV,1,18,150,25.85271106
+unseen,trees128/all/B52,Standing + Inside,1,4,36,4.665169741
+unseen,trees128/all/B52,Standing + Outside,1,4,24,0.1666666667
+unseen,trees128/all/B52,Walking + Indoor,1,4,27,0
+unseen,trees128/all/B52,Walking + Outside,1,13,102,28.90575003
+unseen,trees128/all/B52,Walking + Shopping,1,2,15,0
+unseen,trees128/all/B52,Walking + Talking,1,17,135,19.06960716
+unseen,trees128/all/B83,Cycling + Exercise,1,17,138,42.15924739
+unseen,trees128/all/B83,Lying + Sleeping,1,39,324,68.18519919
+unseen,trees128/all/B83,Lying + Surfing In Internet,1,7,57,4.785331531
+unseen,trees128/all/B83,Lying + Watching TV,1,5,42,5.412309485
+unseen,trees128/all/B83,Running + Exercise,1,7,57,0.1515499426
+unseen,trees128/all/B83,Sitting + In Car,1,20,144,35.59557213
+unseen,trees128/all/B83,Sitting + In Meeting,1,19,147,44.54377575
+unseen,trees128/all/B83,Sitting + Surfing In Internet,1,18,138,7.496517313
+unseen,trees128/all/B83,Sitting + Watch TV,1,18,150,25.85271106
+unseen,trees128/all/B83,Standing + Inside,1,4,36,4.665169741
+unseen,trees128/all/B83,Standing + Outside,1,4,24,0.1666666667
+unseen,trees128/all/B83,Walking + Indoor,1,4,27,0
+unseen,trees128/all/B83,Walking + Outside,1,13,102,28.90575003
+unseen,trees128/all/B83,Walking + Shopping,1,2,15,0
+unseen,trees128/all/B83,Walking + Talking,1,17,135,19.06960716
+unseen,trees128/all/B84,Cycling + Exercise,1,17,138,42.15924739
+unseen,trees128/all/B84,Lying + Sleeping,1,39,324,68.18519919
+unseen,trees128/all/B84,Lying + Surfing In Internet,1,7,57,4.785331531
+unseen,trees128/all/B84,Lying + Watching TV,1,5,42,5.412309485
+unseen,trees128/all/B84,Running + Exercise,1,7,57,0.1515499426
+unseen,trees128/all/B84,Sitting + In Car,1,20,144,35.59557213
+unseen,trees128/all/B84,Sitting + In Meeting,1,19,147,44.54377575
+unseen,trees128/all/B84,Sitting + Surfing In Internet,1,18,138,7.496517313
+unseen,trees128/all/B84,Sitting + Watch TV,1,18,150,25.85271106
+unseen,trees128/all/B84,Standing + Inside,1,4,36,4.665169741
+unseen,trees128/all/B84,Standing + Outside,1,4,24,0.1666666667
+unseen,trees128/all/B84,Walking + Indoor,1,4,27,0
+unseen,trees128/all/B84,Walking + Outside,1,13,102,28.90575003
+unseen,trees128/all/B84,Walking + Shopping,1,2,15,0
+unseen,trees128/all/B84,Walking + Talking,1,17,135,19.06960716
+unseen,trees128/all/D,Cycling + Exercise,1,17,138,40.87382252
+unseen,trees128/all/D,Lying + Sleeping,1,39,324,67.93032477
+unseen,trees128/all/D,Lying + Surfing In Internet,1,7,57,6.237258074
+unseen,trees128/all/D,Lying + Watching TV,1,5,42,6.042470298
+unseen,trees128/all/D,Running + Exercise,1,7,57,0.1550480769
+unseen,trees128/all/D,Sitting + In Car,1,20,144,35.51947966
+unseen,trees128/all/D,Sitting + In Meeting,1,19,147,45.20209902
+unseen,trees128/all/D,Sitting + Surfing In Internet,1,18,138,7.472210535
+unseen,trees128/all/D,Sitting + Watch TV,1,18,150,24.54833965
+unseen,trees128/all/D,Standing + Inside,1,4,36,4.616640435
+unseen,trees128/all/D,Standing + Outside,1,4,24,0.1428571429
+unseen,trees128/all/D,Walking + Indoor,1,4,27,0
+unseen,trees128/all/D,Walking + Outside,1,13,102,29.90637364
+unseen,trees128/all/D,Walking + Shopping,1,2,15,0
+unseen,trees128/all/D,Walking + Talking,1,17,135,18.26141643
+unseen,trees128/fixed/native,Cycling + Exercise,1,17,138,42.27009961
+unseen,trees128/fixed/native,Lying + Sleeping,1,39,324,68.03521742
+unseen,trees128/fixed/native,Lying + Surfing In Internet,1,7,57,2.947620715
+unseen,trees128/fixed/native,Lying + Watching TV,1,5,42,3.149124566
+unseen,trees128/fixed/native,Running + Exercise,1,7,57,0.2975083314
+unseen,trees128/fixed/native,Sitting + In Car,1,20,144,33.82915858
+unseen,trees128/fixed/native,Sitting + In Meeting,1,19,147,46.53925401
+unseen,trees128/fixed/native,Sitting + Surfing In Internet,1,18,138,7.534184141
+unseen,trees128/fixed/native,Sitting + Watch TV,1,18,150,24.821698
+unseen,trees128/fixed/native,Standing + Inside,1,4,36,4.690944612
+unseen,trees128/fixed/native,Standing + Outside,1,4,24,0.1612903226
+unseen,trees128/fixed/native,Walking + Indoor,1,4,27,0
+unseen,trees128/fixed/native,Walking + Outside,1,13,102,27.77105856
+unseen,trees128/fixed/native,Walking + Shopping,1,2,15,0
+unseen,trees128/fixed/native,Walking + Talking,1,17,135,18.82501865
+unseen,trees128/fixed/common_g,Cycling + Exercise,1,17,138,41.03679422
+unseen,trees128/fixed/common_g,Lying + Sleeping,1,39,324,68.09365455
+unseen,trees128/fixed/common_g,Lying + Surfing In Internet,1,7,57,4.737263199
+unseen,trees128/fixed/common_g,Lying + Watching TV,1,5,42,5.311277621
+unseen,trees128/fixed/common_g,Running + Exercise,1,7,57,0.4113676491
+unseen,trees128/fixed/common_g,Sitting + In Car,1,20,144,37.71478271
+unseen,trees128/fixed/common_g,Sitting + In Meeting,1,19,147,46.04702444
+unseen,trees128/fixed/common_g,Sitting + Surfing In Internet,1,18,138,6.013843293
+unseen,trees128/fixed/common_g,Sitting + Watch TV,1,18,150,25.51934487
+unseen,trees128/fixed/common_g,Standing + Inside,1,4,36,6.973501756
+unseen,trees128/fixed/common_g,Standing + Outside,1,4,24,1.030915667
+unseen,trees128/fixed/common_g,Walking + Indoor,1,4,27,0
+unseen,trees128/fixed/common_g,Walking + Outside,1,13,102,28.47012758
+unseen,trees128/fixed/common_g,Walking + Shopping,1,2,15,0
+unseen,trees128/fixed/common_g,Walking + Talking,1,17,135,17.68950446
+unseen,trees128/fixed/rms,Cycling + Exercise,1,17,138,40.03844199
+unseen,trees128/fixed/rms,Lying + Sleeping,1,39,324,67.97008902
+unseen,trees128/fixed/rms,Lying + Surfing In Internet,1,7,57,6.062468005
+unseen,trees128/fixed/rms,Lying + Watching TV,1,5,42,6.132973299
+unseen,trees128/fixed/rms,Running + Exercise,1,7,57,0.2811101191
+unseen,trees128/fixed/rms,Sitting + In Car,1,20,144,37.67491926
+unseen,trees128/fixed/rms,Sitting + In Meeting,1,19,147,47.71973408
+unseen,trees128/fixed/rms,Sitting + Surfing In Internet,1,18,138,6.776825488
+unseen,trees128/fixed/rms,Sitting + Watch TV,1,18,150,24.39629659
+unseen,trees128/fixed/rms,Standing + Inside,1,4,36,7.035383403
+unseen,trees128/fixed/rms,Standing + Outside,1,4,24,0.9066787926
+unseen,trees128/fixed/rms,Walking + Indoor,1,4,27,0
+unseen,trees128/fixed/rms,Walking + Outside,1,13,102,29.3783158
+unseen,trees128/fixed/rms,Walking + Shopping,1,2,15,0
+unseen,trees128/fixed/rms,Walking + Talking,1,17,135,17.43833147

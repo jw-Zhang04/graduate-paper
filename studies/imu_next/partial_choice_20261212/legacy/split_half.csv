@@ -1,0 +1,15 @@
+selection_seeds,evaluation_seeds,policy,fold0,fold1,fold2,outer_macro_f1_pct,vs_common_g_pp,vs_same_other_pp
+1..10,11..20,same_same,native,native,native,36.1690616626,-2.1689843692,-1.3672907428
+1..10,11..20,same_other,rms,rms,common_g,37.5363524054,-0.8016936264,0.0000000000
+1..10,11..20,other_same,native,native,native,36.1690616626,-2.1689843692,-1.3672907428
+1..10,11..20,other_other,rms,rms,common_g,37.5363524054,-0.8016936264,0.0000000000
+1..10,11..20,native,native,native,native,36.1690616626,-2.1689843692,-1.3672907428
+1..10,11..20,common_g,common_g,common_g,common_g,38.3380460318,0.0000000000,0.8016936264
+1..10,11..20,rms,rms,rms,rms,37.3621083264,-0.9759377054,-0.1742440790
+11..20,1..10,same_same,native,native,native,36.0940801128,-1.6948865038,-2.1003006836
+11..20,1..10,same_other,rms,rms,common_g,38.1943807964,0.4054141798,0.0000000000
+11..20,1..10,other_same,native,native,native,36.0940801128,-1.6948865038,-2.1003006836
+11..20,1..10,other_other,common_g,common_g,rms,37.5157236931,-0.2732429235,-0.6786571033
+11..20,1..10,native,native,native,native,36.0940801128,-1.6948865038,-2.1003006836
+11..20,1..10,common_g,common_g,common_g,common_g,37.7889666166,0.0000000000,-0.4054141798
+11..20,1..10,rms,rms,rms,rms,37.9776670582,0.1887004415,-0.2167137382

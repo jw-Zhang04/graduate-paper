@@ -1,0 +1,12 @@
+training,outer,selected,macro_f1,first6,last6
+dev,0,leaf5,18.081332335950233,leaf5,leaf5
+dev,1,leaf5,18.694649773680077,leaf5,leaf20
+dev,2,leaf20,16.72444025791418,leaf20,leaf5
+dev,3,leaf5,18.64942587517425,leaf5,leaf5
+dev,4,leaf5,17.892276147675577,leaf5,leaf5
+expanded,0,leaf5,23.250610017598657,leaf5,leaf5
+expanded,1,leaf5,24.17184859642144,leaf5,leaf5
+expanded,2,leaf5,22.96996797303494,leaf5,leaf5
+expanded,3,leaf5,26.115857716600374,leaf5,leaf5
+expanded,4,leaf5,25.73650622675828,leaf5,leaf5
+time,-1,leaf5,24.629536666898872,leaf5,leaf5

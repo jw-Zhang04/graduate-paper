@@ -1,0 +1,12 @@
+platform,qc,first_qc,records,people,min_duration,median_duration,max_duration
+android,clock,clock,3,3,14.6804094,15.3012128,16.0537744
+android,gap,gap,3,3,16.498976,16.729954,18.6041213
+android,gap,ok,1,1,13.838957,13.838957,13.838957
+android,ok,ok,215,20,12.692619,15.9947205,34.4534607
+android,short_acc,ok,23,2,8.098633,9.39148,11.52121
+android,short_audio,ok,31,7,7.89813399,12.6601563,18.304427
+android,short_audio,short,1,1,19.9251101,19.9251101,19.9251101
+android,sparse,gap,1,1,30.3841157,30.3841157,30.3841157
+iphone,gap,gap,1,1,23.8526895,23.8526895,23.8526895
+iphone,ok,ok,285,29,22.8721148,23.4933324,28.4831511
+iphone,short_audio,ok,1,1,25.1861086,25.1861086,25.1861086

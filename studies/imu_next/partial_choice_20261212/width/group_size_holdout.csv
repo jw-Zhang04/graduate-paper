@@ -1,0 +1,6 @@
+sample,width,format,records,complete,split,merged,flagged_records,unflagged_errors,mixed_full_components,groups,undersized,oversized,largest,tp,fp,fn
+holdout,84,float32,570,0,570,0,570,0,0,1709,1709,0,2,1,0,1709
+holdout,126,float32,570,550,20,0,20,0,0,590,40,0,3,1670,0,40
+holdout,168,float32,570,569,1,0,1,0,0,571,2,0,3,1708,0,2
+holdout,168,rounded2,570,222,347,4,348,0,1,1022,798,1,5,909,8,801
+holdout,257,float32,570,570,0,0,0,0,0,570,0,0,3,1710,0,0

@@ -1,0 +1,7 @@
+rotation,partition,training_rows,training_recordings,distinct_audio52,queries_per_condition,target_motion_windows
+0,0,1224,614,1224,309,618
+0,1,1224,614,1224,309,618
+1,0,1224,614,1224,309,618
+1,1,1224,614,1224,309,618
+2,0,1224,614,1224,309,618
+2,1,1224,614,1224,309,618

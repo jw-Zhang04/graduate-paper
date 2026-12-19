@@ -1,0 +1,11 @@
+platform,qc,records
+android,clock,6
+android,gap,13
+android,group_too_small,31
+android,ok,378
+android,short_acc,33
+android,short_audio,46
+iphone,gap,7
+iphone,ok,716
+iphone,short_audio,1
+iphone,sparse,1

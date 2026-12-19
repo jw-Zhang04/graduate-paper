@@ -1,0 +1,85 @@
+regime,batch,width,people,records,missing_draws,rule,choice,score,p025,p975
+known,original,84,50,512,300,all_A,common_g,37.4862121735,32.0998634985,41.3708117494
+known,original,84,50,512,300,all_B,common_g,37.4862121735,32.0964986462,41.3728058868
+known,original,84,50,512,300,g_rms_A,common_g,37.4862121735,32.0998634985,41.3708117494
+known,original,84,50,512,300,g_rms_B,common_g,37.4862121735,32.1004980269,41.4091818366
+known,original,84,50,512,300,native,native,36.6981029602,31.8765465377,40.7388730318
+known,original,84,50,512,300,common_g,common_g,37.4862121735,32.0998634985,41.3708117494
+known,original,84,50,512,300,rms,rms,37.4032253974,31.8184500346,41.4637825184
+known,additional,84,49,412,108,all_A,common_g,24.8505485258,21.7947600758,27.0391892443
+known,additional,84,49,412,108,all_B,common_g,24.8505485258,21.6493028502,28.097891407
+known,additional,84,49,412,108,g_rms_A,common_g,24.8505485258,21.7947600758,26.9874471573
+known,additional,84,49,412,108,g_rms_B,common_g,24.8505485258,21.3658040446,27.0210345858
+known,additional,84,49,412,108,native,native,26.4507498823,23.357254342,28.6742847191
+known,additional,84,49,412,108,common_g,common_g,24.8505485258,21.8274570254,27.0465443959
+known,additional,84,49,412,108,rms,rms,23.7932228899,20.5748004251,26.1372014174
+known,original,168,50,512,300,all_A,native,34.2438268888,30.1869139212,38.0566484937
+known,original,168,50,512,300,all_B,native,34.2438268888,30.2504624231,38.4223121761
+known,original,168,50,512,300,g_rms_A,common_g,35.8229683201,31.4002630663,39.5526837601
+known,original,168,50,512,300,g_rms_B,common_g,35.8229683201,31.4002630663,39.7048463271
+known,original,168,50,512,300,native,native,34.2438268888,30.1869139212,38.0566484937
+known,original,168,50,512,300,common_g,common_g,35.8229683201,31.4002630663,39.5526837601
+known,original,168,50,512,300,rms,rms,35.8322522241,31.0517754618,39.7885490906
+known,additional,168,49,412,108,all_A,native,26.3801968044,23.1902339851,28.4848533773
+known,additional,168,49,412,108,all_B,native,26.3801968044,22.3879801225,28.4821307349
+known,additional,168,49,412,108,g_rms_A,common_g,24.7023980655,21.4747799416,27.1100147118
+known,additional,168,49,412,108,g_rms_B,common_g,24.7023980655,21.4747799416,27.1097316804
+known,additional,168,49,412,108,native,native,26.3801968044,23.1902339851,28.4848533773
+known,additional,168,49,412,108,common_g,common_g,24.7023980655,21.4889869449,27.1154862353
+known,additional,168,49,412,108,rms,rms,24.4746700089,21.3631351352,26.8140462432
+known,original,257,50,512,300,all_A,native,31.7001410634,27.9148548892,35.1443604332
+known,original,257,50,512,300,all_B,native,31.7001410634,28.2668023693,35.5041073942
+known,original,257,50,512,300,g_rms_A,common_g,33.3157132103,29.3555075122,37.012530117
+known,original,257,50,512,300,g_rms_B,common_g,33.3157132103,29.3555075122,37.0777962822
+known,original,257,50,512,300,native,native,31.7001410634,27.9148548892,35.1443604332
+known,original,257,50,512,300,common_g,common_g,33.3157132103,29.3555075122,37.012530117
+known,original,257,50,512,300,rms,rms,33.4295108324,29.1739252989,37.315023526
+known,additional,257,49,412,108,all_A,native,25.9540446873,22.874314557,28.0545784139
+known,additional,257,49,412,108,all_B,native,25.9540446873,22.3274121989,28.0165464083
+known,additional,257,49,412,108,g_rms_A,common_g,25.0250077644,22.0456876909,27.0644406777
+known,additional,257,49,412,108,g_rms_B,common_g,25.0250077644,22.0454360024,27.0632917348
+known,additional,257,49,412,108,native,native,25.9540446873,22.874314557,28.0545784139
+known,additional,257,49,412,108,common_g,common_g,25.0250077644,22.0456876909,27.0644406777
+known,additional,257,49,412,108,rms,rms,24.8959304981,21.8847360373,26.9297311753
+held_person,original,84,50,512,300,all_A,common_g / common_g / common_g / common_g / common_g,18.2636306278,15.5286938209,20.8201313368
+held_person,original,84,50,512,300,all_B,common_g / native / native / common_g / native,18.0360555988,15.6028469075,20.379664066
+held_person,original,84,50,512,300,g_rms_A,common_g / common_g / common_g / common_g / common_g,18.2636306278,15.5387377979,20.8398363636
+held_person,original,84,50,512,300,g_rms_B,common_g / common_g / common_g / common_g / common_g,18.2636306278,15.6486047281,20.8398363636
+held_person,original,84,50,512,300,native,native / native / native / native / native,17.8461112928,15.340430531,20.0009052896
+held_person,original,84,50,512,300,common_g,common_g / common_g / common_g / common_g / common_g,18.2636306278,15.542899917,20.8205341883
+held_person,original,84,50,512,300,rms,rms / rms / rms / rms / rms,18.5266165683,15.7734646855,21.1084344007
+held_person,additional,84,49,412,108,all_A,common_g / common_g / common_g / common_g / common_g,17.4281281261,14.7068574244,19.685063544
+held_person,additional,84,49,412,108,all_B,common_g / native / native / common_g / native,17.4953484889,14.7725645994,19.6631424445
+held_person,additional,84,49,412,108,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.4281281261,14.7066305353,19.667383979
+held_person,additional,84,49,412,108,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.4281281261,14.5889605962,19.6540451147
+held_person,additional,84,49,412,108,native,native / native / native / native / native,17.5818735949,14.900725421,19.7681936281
+held_person,additional,84,49,412,108,common_g,common_g / common_g / common_g / common_g / common_g,17.4281281261,14.6803028317,19.6680167678
+held_person,additional,84,49,412,108,rms,rms / rms / rms / rms / rms,17.2635112361,14.5128245429,19.6802346426
+held_person,original,168,50,512,300,all_A,native / native / native / native / native,17.4024078297,15.2033356741,19.2181828986
+held_person,original,168,50,512,300,all_B,common_g / native / native / native / native,17.6676317447,15.3006675451,19.6589078662
+held_person,original,168,50,512,300,g_rms_A,common_g / common_g / common_g / common_g / common_g,18.1033752871,15.6129861722,20.414987772
+held_person,original,168,50,512,300,g_rms_B,common_g / common_g / common_g / common_g / common_g,18.1033752871,15.6686049848,20.4453478411
+held_person,original,168,50,512,300,native,native / native / native / native / native,17.4024078297,15.2033356741,19.2181828986
+held_person,original,168,50,512,300,common_g,common_g / common_g / common_g / common_g / common_g,18.1033752871,15.6129861722,20.414987772
+held_person,original,168,50,512,300,rms,rms / rms / rms / rms / rms,18.2221868448,15.7256449508,20.5354398645
+held_person,additional,168,49,412,108,all_A,native / native / native / native / native,17.5400358241,15.1323083978,19.4909865611
+held_person,additional,168,49,412,108,all_B,common_g / native / native / native / native,17.5992642917,15.1700334333,19.4810659491
+held_person,additional,168,49,412,108,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.6210824843,14.9880237788,19.9494140705
+held_person,additional,168,49,412,108,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.6210824843,14.966260563,20.0103542738
+held_person,additional,168,49,412,108,native,native / native / native / native / native,17.5400358241,15.1323083978,19.4909865611
+held_person,additional,168,49,412,108,common_g,common_g / common_g / common_g / common_g / common_g,17.6210824843,14.9880237788,19.9469973815
+held_person,additional,168,49,412,108,rms,rms / rms / rms / rms / rms,17.7130017709,14.944688629,20.1841082449
+held_person,original,257,50,512,300,all_A,native / native / native / native / native,17.165212508,14.8729075982,19.1106587163
+held_person,original,257,50,512,300,all_B,native / native / native / native / native,17.165212508,14.9706875737,19.1031975812
+held_person,original,257,50,512,300,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.326019684,15.066465229,19.3755342981
+held_person,original,257,50,512,300,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.326019684,15.0684004165,19.3884063822
+held_person,original,257,50,512,300,native,native / native / native / native / native,17.165212508,14.8729075982,19.1106587163
+held_person,original,257,50,512,300,common_g,common_g / common_g / common_g / common_g / common_g,17.326019684,15.0503269297,19.3716988919
+held_person,original,257,50,512,300,rms,rms / rms / rms / rms / rms,17.4157293275,15.2423338686,19.4237853186
+held_person,additional,257,49,412,108,all_A,native / native / native / native / native,18.1639036664,15.6546238203,20.1828124265
+held_person,additional,257,49,412,108,all_B,native / native / native / native / native,18.1639036664,15.5179991836,20.1024444952
+held_person,additional,257,49,412,108,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.81596735,15.3046377583,19.9339385208
+held_person,additional,257,49,412,108,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.81596735,15.3045194704,19.9341413829
+held_person,additional,257,49,412,108,native,native / native / native / native / native,18.1639036664,15.6546238203,20.1828124265
+held_person,additional,257,49,412,108,common_g,common_g / common_g / common_g / common_g / common_g,17.81596735,15.3046377583,19.9712362173
+held_person,additional,257,49,412,108,rms,rms / rms / rms / rms / rms,17.7759767997,15.2750859884,19.9329401661

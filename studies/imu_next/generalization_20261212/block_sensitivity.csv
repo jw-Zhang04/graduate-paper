@@ -1,0 +1,7 @@
+sample,metric,resample_people_and_seed_blocks_lo,hi
+first,macro_f1,0.3318840697,1.888533374
+first,accuracy,1.665326063,4.207249967
+second,macro_f1,0.1568178254,2.673413894
+second,accuracy,1.59656191,5.271350368
+usc,macro_f1,1.030783099,2.814908942
+usc,accuracy,1.28956229,3.028858319

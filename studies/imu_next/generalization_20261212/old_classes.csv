@@ -1,0 +1,457 @@
+mode,leaf,unit,subset,label,records,people,accuracy
+known,1,native,full,Cycling + Exercise,46,17,57.40942029
+known,1,native,full,Lying + Sleeping,108,39,86.72839506
+known,1,native,full,Lying + Surfing In Internet,19,7,30.61403509
+known,1,native,full,Lying + Watching TV,14,5,3.571428571
+known,1,native,full,Running + Exercise,19,7,64.47368421
+known,1,native,full,Sitting + In Car,48,20,62.72569444
+known,1,native,full,Sitting + In Meeting,49,19,69.3537415
+known,1,native,full,Sitting + Surfing In Internet,46,18,21.21376812
+known,1,native,full,Sitting + Watch TV,50,18,47.85
+known,1,native,full,Standing + Inside,12,4,8.611111111
+known,1,native,full,Standing + Outside,8,4,15.3125
+known,1,native,full,Walking + Indoor,9,4,9.907407407
+known,1,native,full,Walking + Outside,34,13,26.10294118
+known,1,native,full,Walking + Shopping,5,2,7.833333333
+known,1,native,full,Walking + Talking,45,17,29.5
+known,1,native,same_bout,Cycling + Exercise,6,3,61.94444444
+known,1,native,same_bout,Lying + Sleeping,27,17,99.90740741
+known,1,native,same_bout,Lying + Surfing In Internet,3,3,52.22222222
+known,1,native,same_bout,Lying + Watching TV,4,2,3.125
+known,1,native,same_bout,Running + Exercise,9,5,96.2037037
+known,1,native,same_bout,Sitting + In Car,9,7,53.7037037
+known,1,native,same_bout,Sitting + In Meeting,19,8,72.54385965
+known,1,native,same_bout,Sitting + Surfing In Internet,6,5,31.94444444
+known,1,native,same_bout,Sitting + Watch TV,12,5,34.23611111
+known,1,native,same_bout,Standing + Inside,2,1,0
+known,1,native,same_bout,Standing + Outside,5,3,24.5
+known,1,native,same_bout,Walking + Outside,2,2,2.916666667
+known,1,native,same_bout,Walking + Shopping,3,2,13.05555556
+known,1,native,same_bout,Walking + Talking,6,3,25.69444444
+known,1,native,other_bout_not_forward,Cycling + Exercise,20,10,54.91666667
+known,1,native,other_bout_not_forward,Lying + Sleeping,31,16,83.60215054
+known,1,native,other_bout_not_forward,Lying + Surfing In Internet,9,4,25.55555556
+known,1,native,other_bout_not_forward,Lying + Watching TV,7,4,4.880952381
+known,1,native,other_bout_not_forward,Running + Exercise,9,5,39.90740741
+known,1,native,other_bout_not_forward,Sitting + In Car,22,13,62.31060606
+known,1,native,other_bout_not_forward,Sitting + In Meeting,10,7,75.58333333
+known,1,native,other_bout_not_forward,Sitting + Surfing In Internet,23,11,19.0942029
+known,1,native,other_bout_not_forward,Sitting + Watch TV,21,12,46.07142857
+known,1,native,other_bout_not_forward,Standing + Inside,4,2,0
+known,1,native,other_bout_not_forward,Standing + Outside,3,2,0
+known,1,native,other_bout_not_forward,Walking + Indoor,4,3,17.70833333
+known,1,native,other_bout_not_forward,Walking + Outside,25,11,29.33333333
+known,1,native,other_bout_not_forward,Walking + Talking,20,10,36.29166667
+known,1,native,forward,Cycling + Exercise,20,11,58.54166667
+known,1,native,forward,Lying + Sleeping,50,23,81.55
+known,1,native,forward,Lying + Surfing In Internet,7,3,27.85714286
+known,1,native,forward,Lying + Watching TV,3,2,1.111111111
+known,1,native,forward,Running + Exercise,1,1,0
+known,1,native,forward,Sitting + In Car,17,10,68.03921569
+known,1,native,forward,Sitting + In Meeting,20,12,63.20833333
+known,1,native,forward,Sitting + Surfing In Internet,17,9,20.29411765
+known,1,native,forward,Sitting + Watch TV,17,9,59.65686275
+known,1,native,forward,Standing + Inside,6,3,17.22222222
+known,1,native,forward,Walking + Indoor,5,3,3.666666667
+known,1,native,forward,Walking + Outside,7,7,21.19047619
+known,1,native,forward,Walking + Shopping,2,1,0
+known,1,native,forward,Walking + Talking,19,11,23.55263158
+known,1,common_g,full,Cycling + Exercise,46,17,55.01811594
+known,1,common_g,full,Lying + Sleeping,108,39,86.46604938
+known,1,common_g,full,Lying + Surfing In Internet,19,7,29.12280702
+known,1,common_g,full,Lying + Watching TV,14,5,4.226190476
+known,1,common_g,full,Running + Exercise,19,7,64.95614035
+known,1,common_g,full,Sitting + In Car,48,20,64.80902778
+known,1,common_g,full,Sitting + In Meeting,49,19,67.46598639
+known,1,common_g,full,Sitting + Surfing In Internet,46,18,19.02173913
+known,1,common_g,full,Sitting + Watch TV,50,18,48.13333333
+known,1,common_g,full,Standing + Inside,12,4,11.31944444
+known,1,common_g,full,Standing + Outside,8,4,18.64583333
+known,1,common_g,full,Walking + Indoor,9,4,9.722222222
+known,1,common_g,full,Walking + Outside,34,13,28.97058824
+known,1,common_g,full,Walking + Shopping,5,2,13.33333333
+known,1,common_g,full,Walking + Talking,45,17,27.51851852
+known,1,common_g,same_bout,Cycling + Exercise,6,3,60.69444444
+known,1,common_g,same_bout,Lying + Sleeping,27,17,99.75308642
+known,1,common_g,same_bout,Lying + Surfing In Internet,3,3,46.66666667
+known,1,common_g,same_bout,Lying + Watching TV,4,2,5.833333333
+known,1,common_g,same_bout,Running + Exercise,9,5,99.35185185
+known,1,common_g,same_bout,Sitting + In Car,9,7,58.14814815
+known,1,common_g,same_bout,Sitting + In Meeting,19,8,70
+known,1,common_g,same_bout,Sitting + Surfing In Internet,6,5,30.13888889
+known,1,common_g,same_bout,Sitting + Watch TV,12,5,35.76388889
+known,1,common_g,same_bout,Standing + Inside,2,1,0
+known,1,common_g,same_bout,Standing + Outside,5,3,29.83333333
+known,1,common_g,same_bout,Walking + Outside,2,2,1.666666667
+known,1,common_g,same_bout,Walking + Shopping,3,2,22.22222222
+known,1,common_g,same_bout,Walking + Talking,6,3,35.13888889
+known,1,common_g,other_bout_not_forward,Cycling + Exercise,20,10,50.75
+known,1,common_g,other_bout_not_forward,Lying + Sleeping,31,16,84.38172043
+known,1,common_g,other_bout_not_forward,Lying + Surfing In Internet,9,4,25.09259259
+known,1,common_g,other_bout_not_forward,Lying + Watching TV,7,4,4.523809524
+known,1,common_g,other_bout_not_forward,Running + Exercise,9,5,37.77777778
+known,1,common_g,other_bout_not_forward,Sitting + In Car,22,13,70
+known,1,common_g,other_bout_not_forward,Sitting + In Meeting,10,7,75.25
+known,1,common_g,other_bout_not_forward,Sitting + Surfing In Internet,23,11,17.68115942
+known,1,common_g,other_bout_not_forward,Sitting + Watch TV,21,12,45.79365079
+known,1,common_g,other_bout_not_forward,Standing + Inside,4,2,0
+known,1,common_g,other_bout_not_forward,Standing + Outside,3,2,0
+known,1,common_g,other_bout_not_forward,Walking + Indoor,4,3,16.66666667
+known,1,common_g,other_bout_not_forward,Walking + Outside,25,11,32.16666667
+known,1,common_g,other_bout_not_forward,Walking + Talking,20,10,31.58333333
+known,1,common_g,forward,Cycling + Exercise,20,11,57.58333333
+known,1,common_g,forward,Lying + Sleeping,50,23,80.58333333
+known,1,common_g,forward,Lying + Surfing In Internet,7,3,26.78571429
+known,1,common_g,forward,Lying + Watching TV,3,2,1.388888889
+known,1,common_g,forward,Running + Exercise,1,1,0
+known,1,common_g,forward,Sitting + In Car,17,10,61.61764706
+known,1,common_g,forward,Sitting + In Meeting,20,12,61.16666667
+known,1,common_g,forward,Sitting + Surfing In Internet,17,9,16.91176471
+known,1,common_g,forward,Sitting + Watch TV,17,9,59.75490196
+known,1,common_g,forward,Standing + Inside,6,3,22.63888889
+known,1,common_g,forward,Walking + Indoor,5,3,4.166666667
+known,1,common_g,forward,Walking + Outside,7,7,25.35714286
+known,1,common_g,forward,Walking + Shopping,2,1,0
+known,1,common_g,forward,Walking + Talking,19,11,20.83333333
+known,5,native,full,Cycling + Exercise,46,17,51.44927536
+known,5,native,full,Lying + Sleeping,108,39,82.20679012
+known,5,native,full,Lying + Surfing In Internet,19,7,46.66666667
+known,5,native,full,Lying + Watching TV,14,5,9.166666667
+known,5,native,full,Running + Exercise,19,7,66.66666667
+known,5,native,full,Sitting + In Car,48,20,54.67013889
+known,5,native,full,Sitting + In Meeting,49,19,64.30272109
+known,5,native,full,Sitting + Surfing In Internet,46,18,24.07608696
+known,5,native,full,Sitting + Watch TV,50,18,42.26666667
+known,5,native,full,Standing + Inside,12,4,15.76388889
+known,5,native,full,Standing + Outside,8,4,22.70833333
+known,5,native,full,Walking + Indoor,9,4,26.85185185
+known,5,native,full,Walking + Outside,34,13,30.12254902
+known,5,native,full,Walking + Shopping,5,2,24.16666667
+known,5,native,full,Walking + Talking,45,17,22.83333333
+known,5,native,same_bout,Cycling + Exercise,6,3,53.05555556
+known,5,native,same_bout,Lying + Sleeping,27,17,99.9382716
+known,5,native,same_bout,Lying + Surfing In Internet,3,3,62.22222222
+known,5,native,same_bout,Lying + Watching TV,4,2,14.79166667
+known,5,native,same_bout,Running + Exercise,9,5,97.96296296
+known,5,native,same_bout,Sitting + In Car,9,7,47.5
+known,5,native,same_bout,Sitting + In Meeting,19,8,72.36842105
+known,5,native,same_bout,Sitting + Surfing In Internet,6,5,32.77777778
+known,5,native,same_bout,Sitting + Watch TV,12,5,24.79166667
+known,5,native,same_bout,Standing + Inside,2,1,0.8333333333
+known,5,native,same_bout,Standing + Outside,5,3,36.33333333
+known,5,native,same_bout,Walking + Outside,2,2,11.66666667
+known,5,native,same_bout,Walking + Shopping,3,2,31.38888889
+known,5,native,same_bout,Walking + Talking,6,3,13.75
+known,5,native,other_bout_not_forward,Cycling + Exercise,20,10,47.375
+known,5,native,other_bout_not_forward,Lying + Sleeping,31,16,75.34946237
+known,5,native,other_bout_not_forward,Lying + Surfing In Internet,9,4,55.83333333
+known,5,native,other_bout_not_forward,Lying + Watching TV,7,4,5
+known,5,native,other_bout_not_forward,Running + Exercise,9,5,42.77777778
+known,5,native,other_bout_not_forward,Sitting + In Car,22,13,54.84848485
+known,5,native,other_bout_not_forward,Sitting + In Meeting,10,7,73.33333333
+known,5,native,other_bout_not_forward,Sitting + Surfing In Internet,23,11,24.23913043
+known,5,native,other_bout_not_forward,Sitting + Watch TV,21,12,41.38888889
+known,5,native,other_bout_not_forward,Standing + Inside,4,2,6.041666667
+known,5,native,other_bout_not_forward,Standing + Outside,3,2,0
+known,5,native,other_bout_not_forward,Walking + Indoor,4,3,50
+known,5,native,other_bout_not_forward,Walking + Outside,25,11,33.16666667
+known,5,native,other_bout_not_forward,Walking + Talking,20,10,29.79166667
+known,5,native,forward,Cycling + Exercise,20,11,55.04166667
+known,5,native,forward,Lying + Sleeping,50,23,76.88333333
+known,5,native,forward,Lying + Surfing In Internet,7,3,28.21428571
+known,5,native,forward,Lying + Watching TV,3,2,11.38888889
+known,5,native,forward,Running + Exercise,1,1,0
+known,5,native,forward,Sitting + In Car,17,10,58.23529412
+known,5,native,forward,Sitting + In Meeting,20,12,52.125
+known,5,native,forward,Sitting + Surfing In Internet,17,9,20.78431373
+known,5,native,forward,Sitting + Watch TV,17,9,55.68627451
+known,5,native,forward,Standing + Inside,6,3,27.22222222
+known,5,native,forward,Walking + Indoor,5,3,8.333333333
+known,5,native,forward,Walking + Outside,7,7,24.52380952
+known,5,native,forward,Walking + Shopping,2,1,13.33333333
+known,5,native,forward,Walking + Talking,19,11,18.37719298
+known,5,common_g,full,Cycling + Exercise,46,17,50
+known,5,common_g,full,Lying + Sleeping,108,39,82.77006173
+known,5,common_g,full,Lying + Surfing In Internet,19,7,43.72807018
+known,5,common_g,full,Lying + Watching TV,14,5,10.47619048
+known,5,common_g,full,Running + Exercise,19,7,66.88596491
+known,5,common_g,full,Sitting + In Car,48,20,57.20486111
+known,5,common_g,full,Sitting + In Meeting,49,19,61.76870748
+known,5,common_g,full,Sitting + Surfing In Internet,46,18,20.30797101
+known,5,common_g,full,Sitting + Watch TV,50,18,45.56666667
+known,5,common_g,full,Standing + Inside,12,4,17.63888889
+known,5,common_g,full,Standing + Outside,8,4,25.3125
+known,5,common_g,full,Walking + Indoor,9,4,24.62962963
+known,5,common_g,full,Walking + Outside,34,13,33.87254902
+known,5,common_g,full,Walking + Shopping,5,2,21.66666667
+known,5,common_g,full,Walking + Talking,45,17,21
+known,5,common_g,same_bout,Cycling + Exercise,6,3,50.41666667
+known,5,common_g,same_bout,Lying + Sleeping,27,17,99.9382716
+known,5,common_g,same_bout,Lying + Surfing In Internet,3,3,56.94444444
+known,5,common_g,same_bout,Lying + Watching TV,4,2,18.33333333
+known,5,common_g,same_bout,Running + Exercise,9,5,100
+known,5,common_g,same_bout,Sitting + In Car,9,7,54.90740741
+known,5,common_g,same_bout,Sitting + In Meeting,19,8,68.68421053
+known,5,common_g,same_bout,Sitting + Surfing In Internet,6,5,30.55555556
+known,5,common_g,same_bout,Sitting + Watch TV,12,5,34.23611111
+known,5,common_g,same_bout,Standing + Inside,2,1,0
+known,5,common_g,same_bout,Standing + Outside,5,3,40.5
+known,5,common_g,same_bout,Walking + Outside,2,2,5.833333333
+known,5,common_g,same_bout,Walking + Shopping,3,2,31.94444444
+known,5,common_g,same_bout,Walking + Talking,6,3,25.83333333
+known,5,common_g,other_bout_not_forward,Cycling + Exercise,20,10,45.20833333
+known,5,common_g,other_bout_not_forward,Lying + Sleeping,31,16,76.39784946
+known,5,common_g,other_bout_not_forward,Lying + Surfing In Internet,9,4,50.83333333
+known,5,common_g,other_bout_not_forward,Lying + Watching TV,7,4,5.952380952
+known,5,common_g,other_bout_not_forward,Running + Exercise,9,5,41.2037037
+known,5,common_g,other_bout_not_forward,Sitting + In Car,22,13,60.71969697
+known,5,common_g,other_bout_not_forward,Sitting + In Meeting,10,7,73.91666667
+known,5,common_g,other_bout_not_forward,Sitting + Surfing In Internet,23,11,21.05072464
+known,5,common_g,other_bout_not_forward,Sitting + Watch TV,21,12,40.75396825
+known,5,common_g,other_bout_not_forward,Standing + Inside,4,2,3.958333333
+known,5,common_g,other_bout_not_forward,Standing + Outside,3,2,0
+known,5,common_g,other_bout_not_forward,Walking + Indoor,4,3,43.95833333
+known,5,common_g,other_bout_not_forward,Walking + Outside,25,11,37.26666667
+known,5,common_g,other_bout_not_forward,Walking + Talking,20,10,24.25
+known,5,common_g,forward,Cycling + Exercise,20,11,54.66666667
+known,5,common_g,forward,Lying + Sleeping,50,23,77.45
+known,5,common_g,forward,Lying + Surfing In Internet,7,3,28.92857143
+known,5,common_g,forward,Lying + Watching TV,3,2,10.55555556
+known,5,common_g,forward,Running + Exercise,1,1,0
+known,5,common_g,forward,Sitting + In Car,17,10,53.87254902
+known,5,common_g,forward,Sitting + In Meeting,20,12,49.125
+known,5,common_g,forward,Sitting + Surfing In Internet,17,9,15.68627451
+known,5,common_g,forward,Sitting + Watch TV,17,9,59.50980392
+known,5,common_g,forward,Standing + Inside,6,3,32.63888889
+known,5,common_g,forward,Walking + Indoor,5,3,9.166666667
+known,5,common_g,forward,Walking + Outside,7,7,29.76190476
+known,5,common_g,forward,Walking + Shopping,2,1,6.25
+known,5,common_g,forward,Walking + Talking,19,11,16.05263158
+unseen,1,native,full,Cycling + Exercise,46,17,49.38405797
+unseen,1,native,full,Lying + Sleeping,108,39,85.47067901
+unseen,1,native,full,Lying + Surfing In Internet,19,7,2.412280702
+unseen,1,native,full,Lying + Watching TV,14,5,1.964285714
+unseen,1,native,full,Running + Exercise,19,7,0.9649122807
+unseen,1,native,full,Sitting + In Car,48,20,49.44444444
+unseen,1,native,full,Sitting + In Meeting,49,19,49.33673469
+unseen,1,native,full,Sitting + Surfing In Internet,46,18,5.18115942
+unseen,1,native,full,Sitting + Watch TV,50,18,21.35
+unseen,1,native,full,Standing + Inside,12,4,0.3472222222
+unseen,1,native,full,Standing + Outside,8,4,0
+unseen,1,native,full,Walking + Indoor,9,4,0
+unseen,1,native,full,Walking + Outside,34,13,15.24509804
+unseen,1,native,full,Walking + Shopping,5,2,0
+unseen,1,native,full,Walking + Talking,45,17,17.18518519
+unseen,1,native,same_bout,Cycling + Exercise,6,3,53.33333333
+unseen,1,native,same_bout,Lying + Sleeping,27,17,99.41358025
+unseen,1,native,same_bout,Lying + Surfing In Internet,3,3,0
+unseen,1,native,same_bout,Lying + Watching TV,4,2,0
+unseen,1,native,same_bout,Running + Exercise,9,5,0.2777777778
+unseen,1,native,same_bout,Sitting + In Car,9,7,54.53703704
+unseen,1,native,same_bout,Sitting + In Meeting,19,8,53.20175439
+unseen,1,native,same_bout,Sitting + Surfing In Internet,6,5,5.694444444
+unseen,1,native,same_bout,Sitting + Watch TV,12,5,20.69444444
+unseen,1,native,same_bout,Standing + Inside,2,1,0
+unseen,1,native,same_bout,Standing + Outside,5,3,0
+unseen,1,native,same_bout,Walking + Outside,2,2,0
+unseen,1,native,same_bout,Walking + Shopping,3,2,0
+unseen,1,native,same_bout,Walking + Talking,6,3,19.86111111
+unseen,1,native,other_bout_not_forward,Cycling + Exercise,20,10,44.83333333
+unseen,1,native,other_bout_not_forward,Lying + Sleeping,31,16,80.43010753
+unseen,1,native,other_bout_not_forward,Lying + Surfing In Internet,9,4,5.092592593
+unseen,1,native,other_bout_not_forward,Lying + Watching TV,7,4,3.928571429
+unseen,1,native,other_bout_not_forward,Running + Exercise,9,5,1.759259259
+unseen,1,native,other_bout_not_forward,Sitting + In Car,22,13,47.38636364
+unseen,1,native,other_bout_not_forward,Sitting + In Meeting,10,7,47.75
+unseen,1,native,other_bout_not_forward,Sitting + Surfing In Internet,23,11,6.014492754
+unseen,1,native,other_bout_not_forward,Sitting + Watch TV,21,12,24.28571429
+unseen,1,native,other_bout_not_forward,Standing + Inside,4,2,0
+unseen,1,native,other_bout_not_forward,Standing + Outside,3,2,0
+unseen,1,native,other_bout_not_forward,Walking + Indoor,4,3,0
+unseen,1,native,other_bout_not_forward,Walking + Outside,25,11,17.9
+unseen,1,native,other_bout_not_forward,Walking + Talking,20,10,21.54166667
+unseen,1,native,forward,Cycling + Exercise,20,11,52.75
+unseen,1,native,forward,Lying + Sleeping,50,23,81.06666667
+unseen,1,native,forward,Lying + Surfing In Internet,7,3,0
+unseen,1,native,forward,Lying + Watching TV,3,2,0
+unseen,1,native,forward,Running + Exercise,1,1,0
+unseen,1,native,forward,Sitting + In Car,17,10,49.41176471
+unseen,1,native,forward,Sitting + In Meeting,20,12,46.45833333
+unseen,1,native,forward,Sitting + Surfing In Internet,17,9,3.87254902
+unseen,1,native,forward,Sitting + Watch TV,17,9,18.18627451
+unseen,1,native,forward,Standing + Inside,6,3,0.6944444444
+unseen,1,native,forward,Walking + Indoor,5,3,0
+unseen,1,native,forward,Walking + Outside,7,7,10.11904762
+unseen,1,native,forward,Walking + Shopping,2,1,0
+unseen,1,native,forward,Walking + Talking,19,11,11.75438596
+unseen,1,common_g,full,Cycling + Exercise,46,17,48.60507246
+unseen,1,common_g,full,Lying + Sleeping,108,39,84.53703704
+unseen,1,common_g,full,Lying + Surfing In Internet,19,7,3.859649123
+unseen,1,common_g,full,Lying + Watching TV,14,5,2.44047619
+unseen,1,common_g,full,Running + Exercise,19,7,0
+unseen,1,common_g,full,Sitting + In Car,48,20,54.375
+unseen,1,common_g,full,Sitting + In Meeting,49,19,44.65986395
+unseen,1,common_g,full,Sitting + Surfing In Internet,46,18,4.981884058
+unseen,1,common_g,full,Sitting + Watch TV,50,18,20.55
+unseen,1,common_g,full,Standing + Inside,12,4,2.777777778
+unseen,1,common_g,full,Standing + Outside,8,4,0
+unseen,1,common_g,full,Walking + Indoor,9,4,0
+unseen,1,common_g,full,Walking + Outside,34,13,17.45098039
+unseen,1,common_g,full,Walking + Shopping,5,2,0
+unseen,1,common_g,full,Walking + Talking,45,17,18.75925926
+unseen,1,common_g,same_bout,Cycling + Exercise,6,3,49.58333333
+unseen,1,common_g,same_bout,Lying + Sleeping,27,17,98.95061728
+unseen,1,common_g,same_bout,Lying + Surfing In Internet,3,3,0
+unseen,1,common_g,same_bout,Lying + Watching TV,4,2,0
+unseen,1,common_g,same_bout,Running + Exercise,9,5,0
+unseen,1,common_g,same_bout,Sitting + In Car,9,7,58.33333333
+unseen,1,common_g,same_bout,Sitting + In Meeting,19,8,47.89473684
+unseen,1,common_g,same_bout,Sitting + Surfing In Internet,6,5,7.5
+unseen,1,common_g,same_bout,Sitting + Watch TV,12,5,21.94444444
+unseen,1,common_g,same_bout,Standing + Inside,2,1,0
+unseen,1,common_g,same_bout,Standing + Outside,5,3,0
+unseen,1,common_g,same_bout,Walking + Outside,2,2,0
+unseen,1,common_g,same_bout,Walking + Shopping,3,2,0
+unseen,1,common_g,same_bout,Walking + Talking,6,3,42.08333333
+unseen,1,common_g,other_bout_not_forward,Cycling + Exercise,20,10,44.95833333
+unseen,1,common_g,other_bout_not_forward,Lying + Sleeping,31,16,79.56989247
+unseen,1,common_g,other_bout_not_forward,Lying + Surfing In Internet,9,4,8.148148148
+unseen,1,common_g,other_bout_not_forward,Lying + Watching TV,7,4,4.880952381
+unseen,1,common_g,other_bout_not_forward,Running + Exercise,9,5,0
+unseen,1,common_g,other_bout_not_forward,Sitting + In Car,22,13,53.93939394
+unseen,1,common_g,other_bout_not_forward,Sitting + In Meeting,10,7,45.5
+unseen,1,common_g,other_bout_not_forward,Sitting + Surfing In Internet,23,11,5.942028986
+unseen,1,common_g,other_bout_not_forward,Sitting + Watch TV,21,12,23.61111111
+unseen,1,common_g,other_bout_not_forward,Standing + Inside,4,2,0
+unseen,1,common_g,other_bout_not_forward,Standing + Outside,3,2,0
+unseen,1,common_g,other_bout_not_forward,Walking + Indoor,4,3,0
+unseen,1,common_g,other_bout_not_forward,Walking + Outside,25,11,19.83333333
+unseen,1,common_g,other_bout_not_forward,Walking + Talking,20,10,18.33333333
+unseen,1,common_g,forward,Cycling + Exercise,20,11,51.95833333
+unseen,1,common_g,forward,Lying + Sleeping,50,23,79.83333333
+unseen,1,common_g,forward,Lying + Surfing In Internet,7,3,0
+unseen,1,common_g,forward,Lying + Watching TV,3,2,0
+unseen,1,common_g,forward,Running + Exercise,1,1,0
+unseen,1,common_g,forward,Sitting + In Car,17,10,52.84313725
+unseen,1,common_g,forward,Sitting + In Meeting,20,12,41.16666667
+unseen,1,common_g,forward,Sitting + Surfing In Internet,17,9,2.794117647
+unseen,1,common_g,forward,Sitting + Watch TV,17,9,15.78431373
+unseen,1,common_g,forward,Standing + Inside,6,3,5.555555556
+unseen,1,common_g,forward,Walking + Indoor,5,3,0
+unseen,1,common_g,forward,Walking + Outside,7,7,13.92857143
+unseen,1,common_g,forward,Walking + Shopping,2,1,0
+unseen,1,common_g,forward,Walking + Talking,19,11,11.84210526
+unseen,5,native,full,Cycling + Exercise,46,17,39.92753623
+unseen,5,native,full,Lying + Sleeping,108,39,81.8595679
+unseen,5,native,full,Lying + Surfing In Internet,19,7,8.684210526
+unseen,5,native,full,Lying + Watching TV,14,5,3.75
+unseen,5,native,full,Running + Exercise,19,7,6.447368421
+unseen,5,native,full,Sitting + In Car,48,20,39.61805556
+unseen,5,native,full,Sitting + In Meeting,49,19,50.6122449
+unseen,5,native,full,Sitting + Surfing In Internet,46,18,8.768115942
+unseen,5,native,full,Sitting + Watch TV,50,18,20.96666667
+unseen,5,native,full,Standing + Inside,12,4,4.166666667
+unseen,5,native,full,Standing + Outside,8,4,0
+unseen,5,native,full,Walking + Indoor,9,4,0.09259259259
+unseen,5,native,full,Walking + Outside,34,13,20.24509804
+unseen,5,native,full,Walking + Shopping,5,2,0.1666666667
+unseen,5,native,full,Walking + Talking,45,17,12.68518519
+unseen,5,native,same_bout,Cycling + Exercise,6,3,53.88888889
+unseen,5,native,same_bout,Lying + Sleeping,27,17,99.50617284
+unseen,5,native,same_bout,Lying + Surfing In Internet,3,3,5
+unseen,5,native,same_bout,Lying + Watching TV,4,2,0
+unseen,5,native,same_bout,Running + Exercise,9,5,6.759259259
+unseen,5,native,same_bout,Sitting + In Car,9,7,46.94444444
+unseen,5,native,same_bout,Sitting + In Meeting,19,8,59.03508772
+unseen,5,native,same_bout,Sitting + Surfing In Internet,6,5,5.694444444
+unseen,5,native,same_bout,Sitting + Watch TV,12,5,16.25
+unseen,5,native,same_bout,Standing + Inside,2,1,7.916666667
+unseen,5,native,same_bout,Standing + Outside,5,3,0
+unseen,5,native,same_bout,Walking + Outside,2,2,2.083333333
+unseen,5,native,same_bout,Walking + Shopping,3,2,0.2777777778
+unseen,5,native,same_bout,Walking + Talking,6,3,11.66666667
+unseen,5,native,other_bout_not_forward,Cycling + Exercise,20,10,34.29166667
+unseen,5,native,other_bout_not_forward,Lying + Sleeping,31,16,74.70430108
+unseen,5,native,other_bout_not_forward,Lying + Surfing In Internet,9,4,16.01851852
+unseen,5,native,other_bout_not_forward,Lying + Watching TV,7,4,7.5
+unseen,5,native,other_bout_not_forward,Running + Exercise,9,5,6.851851852
+unseen,5,native,other_bout_not_forward,Sitting + In Car,22,13,39.81060606
+unseen,5,native,other_bout_not_forward,Sitting + In Meeting,10,7,46.66666667
+unseen,5,native,other_bout_not_forward,Sitting + Surfing In Internet,23,11,9.891304348
+unseen,5,native,other_bout_not_forward,Sitting + Watch TV,21,12,26.94444444
+unseen,5,native,other_bout_not_forward,Standing + Inside,4,2,0
+unseen,5,native,other_bout_not_forward,Standing + Outside,3,2,0
+unseen,5,native,other_bout_not_forward,Walking + Indoor,4,3,0.2083333333
+unseen,5,native,other_bout_not_forward,Walking + Outside,25,11,23.7
+unseen,5,native,other_bout_not_forward,Walking + Talking,20,10,16.41666667
+unseen,5,native,forward,Cycling + Exercise,20,11,41.375
+unseen,5,native,forward,Lying + Sleeping,50,23,76.76666667
+unseen,5,native,forward,Lying + Surfing In Internet,7,3,0.8333333333
+unseen,5,native,forward,Lying + Watching TV,3,2,0
+unseen,5,native,forward,Running + Exercise,1,1,0
+unseen,5,native,forward,Sitting + In Car,17,10,35.49019608
+unseen,5,native,forward,Sitting + In Meeting,20,12,44.58333333
+unseen,5,native,forward,Sitting + Surfing In Internet,17,9,8.333333333
+unseen,5,native,forward,Sitting + Watch TV,17,9,16.91176471
+unseen,5,native,forward,Standing + Inside,6,3,5.694444444
+unseen,5,native,forward,Walking + Indoor,5,3,0
+unseen,5,native,forward,Walking + Outside,7,7,13.0952381
+unseen,5,native,forward,Walking + Shopping,2,1,0
+unseen,5,native,forward,Walking + Talking,19,11,9.078947368
+unseen,5,common_g,full,Cycling + Exercise,46,17,40.70652174
+unseen,5,common_g,full,Lying + Sleeping,108,39,81.69753086
+unseen,5,common_g,full,Lying + Surfing In Internet,19,7,7.807017544
+unseen,5,common_g,full,Lying + Watching TV,14,5,6.488095238
+unseen,5,common_g,full,Running + Exercise,19,7,0.6140350877
+unseen,5,common_g,full,Sitting + In Car,48,20,46.49305556
+unseen,5,common_g,full,Sitting + In Meeting,49,19,45.83333333
+unseen,5,common_g,full,Sitting + Surfing In Internet,46,18,5.960144928
+unseen,5,common_g,full,Sitting + Watch TV,50,18,21.65
+unseen,5,common_g,full,Standing + Inside,12,4,4.444444444
+unseen,5,common_g,full,Standing + Outside,8,4,0
+unseen,5,common_g,full,Walking + Indoor,9,4,0.09259259259
+unseen,5,common_g,full,Walking + Outside,34,13,22.42647059
+unseen,5,common_g,full,Walking + Shopping,5,2,0
+unseen,5,common_g,full,Walking + Talking,45,17,13.2962963
+unseen,5,common_g,same_bout,Cycling + Exercise,6,3,44.86111111
+unseen,5,common_g,same_bout,Lying + Sleeping,27,17,99.72222222
+unseen,5,common_g,same_bout,Lying + Surfing In Internet,3,3,0.2777777778
+unseen,5,common_g,same_bout,Lying + Watching TV,4,2,0
+unseen,5,common_g,same_bout,Running + Exercise,9,5,1.296296296
+unseen,5,common_g,same_bout,Sitting + In Car,9,7,57.40740741
+unseen,5,common_g,same_bout,Sitting + In Meeting,19,8,51.71052632
+unseen,5,common_g,same_bout,Sitting + Surfing In Internet,6,5,5.972222222
+unseen,5,common_g,same_bout,Sitting + Watch TV,12,5,17.5
+unseen,5,common_g,same_bout,Standing + Inside,2,1,1.666666667
+unseen,5,common_g,same_bout,Standing + Outside,5,3,0
+unseen,5,common_g,same_bout,Walking + Outside,2,2,0
+unseen,5,common_g,same_bout,Walking + Shopping,3,2,0
+unseen,5,common_g,same_bout,Walking + Talking,6,3,29.72222222
+unseen,5,common_g,other_bout_not_forward,Cycling + Exercise,20,10,35.66666667
+unseen,5,common_g,other_bout_not_forward,Lying + Sleeping,31,16,75.1344086
+unseen,5,common_g,other_bout_not_forward,Lying + Surfing In Internet,9,4,16.2962963
+unseen,5,common_g,other_bout_not_forward,Lying + Watching TV,7,4,12.97619048
+unseen,5,common_g,other_bout_not_forward,Running + Exercise,9,5,0
+unseen,5,common_g,other_bout_not_forward,Sitting + In Car,22,13,46.32575758
+unseen,5,common_g,other_bout_not_forward,Sitting + In Meeting,10,7,41.83333333
+unseen,5,common_g,other_bout_not_forward,Sitting + Surfing In Internet,23,11,7.101449275
+unseen,5,common_g,other_bout_not_forward,Sitting + Watch TV,21,12,25.91269841
+unseen,5,common_g,other_bout_not_forward,Standing + Inside,4,2,0
+unseen,5,common_g,other_bout_not_forward,Standing + Outside,3,2,0
+unseen,5,common_g,other_bout_not_forward,Walking + Indoor,4,3,0.2083333333
+unseen,5,common_g,other_bout_not_forward,Walking + Outside,25,11,25.9
+unseen,5,common_g,other_bout_not_forward,Walking + Talking,20,10,11.95833333
+unseen,5,common_g,forward,Cycling + Exercise,20,11,44.5
+unseen,5,common_g,forward,Lying + Sleeping,50,23,76.03333333
+unseen,5,common_g,forward,Lying + Surfing In Internet,7,3,0.119047619
+unseen,5,common_g,forward,Lying + Watching TV,3,2,0
+unseen,5,common_g,forward,Running + Exercise,1,1,0
+unseen,5,common_g,forward,Sitting + In Car,17,10,40.93137255
+unseen,5,common_g,forward,Sitting + In Meeting,20,12,42.25
+unseen,5,common_g,forward,Sitting + Surfing In Internet,17,9,4.411764706
+unseen,5,common_g,forward,Sitting + Watch TV,17,9,19.31372549
+unseen,5,common_g,forward,Standing + Inside,6,3,8.333333333
+unseen,5,common_g,forward,Walking + Indoor,5,3,0
+unseen,5,common_g,forward,Walking + Outside,7,7,16.42857143
+unseen,5,common_g,forward,Walking + Shopping,2,1,0
+unseen,5,common_g,forward,Walking + Talking,19,11,9.51754386

@@ -1,0 +1,109 @@
+regime,batch,width,people,records,panels,kind,rule,route,point,reference,abs_error,seed_max_error
+known,original,84,50,512,-1,fixed,native,native,36.698102960232,36.6981029602,3.2301272767654e-11,4.7819526116655e-11
+known,original,84,50,512,-1,fixed,common_g,common_g,37.486212173488,37.4862121735,1.158184659289e-11,4.8636650262779e-11
+known,original,84,50,512,-1,fixed,rms,rms,37.403225397406,37.4032253974,6.018296971888e-12,4.9553250391909e-11
+known,original,84,50,512,-1,selected,all_A,common_g,37.486212173488,37.4862121735,1.158184659289e-11,4.8636650262779e-11
+known,original,84,50,512,-1,selected,all_B,common_g,37.486212173488,37.4862121735,1.158184659289e-11,4.8636650262779e-11
+known,original,84,50,512,-1,selected,g_rms_A,common_g,37.486212173488,37.4862121735,1.158184659289e-11,4.8636650262779e-11
+known,original,84,50,512,-1,selected,g_rms_B,common_g,37.486212173488,37.4862121735,1.158184659289e-11,4.8636650262779e-11
+known,original,84,50,512,-1,contrast,all_B - all_A,,0,0,0,
+known,original,84,50,512,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+known,original,168,50,512,-1,fixed,native,native,34.243826888813,34.2438268888,1.2953194072907e-11,4.9212189878745e-11
+known,original,168,50,512,-1,fixed,common_g,common_g,35.822968320051,35.8229683201,4.854427970713e-11,4.9631410092843e-11
+known,original,168,50,512,-1,fixed,rms,rms,35.832252224074,35.8322522241,2.5579538487364e-11,4.8729020818428e-11
+known,original,168,50,512,-1,selected,all_A,native,34.243826888813,34.2438268888,1.2953194072907e-11,4.9212189878745e-11
+known,original,168,50,512,-1,selected,all_B,native,34.243826888813,34.2438268888,1.2953194072907e-11,4.9212189878745e-11
+known,original,168,50,512,-1,selected,g_rms_A,common_g,35.822968320051,35.8229683201,4.854427970713e-11,4.9631410092843e-11
+known,original,168,50,512,-1,selected,g_rms_B,common_g,35.822968320051,35.8229683201,4.854427970713e-11,4.9631410092843e-11
+known,original,168,50,512,-1,contrast,all_B - all_A,,0,0,0,
+known,original,168,50,512,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+known,original,257,50,512,-1,fixed,native,native,31.70014106344,31.7001410634,4.016342813884e-11,4.907718675895e-11
+known,original,257,50,512,-1,fixed,common_g,common_g,33.315713210329,33.3157132103,2.935252041425e-11,4.8054005219456e-11
+known,original,257,50,512,-1,fixed,rms,rms,33.42951083243,33.4295108324,3.0212277124519e-11,4.694555855167e-11
+known,original,257,50,512,-1,selected,all_A,native,31.70014106344,31.7001410634,4.016342813884e-11,4.907718675895e-11
+known,original,257,50,512,-1,selected,all_B,native,31.70014106344,31.7001410634,4.016342813884e-11,4.907718675895e-11
+known,original,257,50,512,-1,selected,g_rms_A,common_g,33.315713210329,33.3157132103,2.935252041425e-11,4.8054005219456e-11
+known,original,257,50,512,-1,selected,g_rms_B,common_g,33.315713210329,33.3157132103,2.935252041425e-11,4.8054005219456e-11
+known,original,257,50,512,-1,contrast,all_B - all_A,,0,0,0,
+known,original,257,50,512,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+known,additional,84,49,412,-1,fixed,native,native,26.450749882313,26.4507498823,1.2921219649797e-11,4.9453774408903e-11
+known,additional,84,49,412,-1,fixed,common_g,common_g,24.850548525802,24.8505485258,2.2630786133959e-12,4.9453774408903e-11
+known,additional,84,49,412,-1,fixed,rms,rms,23.793222889934,23.7932228899,3.3949731914618e-11,4.9556803105588e-11
+known,additional,84,49,412,-1,selected,all_A,common_g,24.850548525802,24.8505485258,2.2630786133959e-12,4.9453774408903e-11
+known,additional,84,49,412,-1,selected,all_B,common_g,24.850548525802,24.8505485258,2.2630786133959e-12,4.9453774408903e-11
+known,additional,84,49,412,-1,selected,g_rms_A,common_g,24.850548525802,24.8505485258,2.2630786133959e-12,4.9453774408903e-11
+known,additional,84,49,412,-1,selected,g_rms_B,common_g,24.850548525802,24.8505485258,2.2630786133959e-12,4.9453774408903e-11
+known,additional,84,49,412,-1,contrast,all_B - all_A,,0,0,0,
+known,additional,84,49,412,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+known,additional,168,49,412,-1,fixed,native,native,26.380196804396,26.3801968044,3.7374547900981e-12,4.8849813083507e-11
+known,additional,168,49,412,-1,fixed,common_g,common_g,24.702398065468,24.7023980655,3.1789681997907e-11,4.7666759428466e-11
+known,additional,168,49,412,-1,fixed,rms,rms,24.474670008931,24.4746700089,3.0695446184836e-11,4.6348702653631e-11
+known,additional,168,49,412,-1,selected,all_A,native,26.380196804396,26.3801968044,3.7374547900981e-12,4.8849813083507e-11
+known,additional,168,49,412,-1,selected,all_B,native,26.380196804396,26.3801968044,3.7374547900981e-12,4.8849813083507e-11
+known,additional,168,49,412,-1,selected,g_rms_A,common_g,24.702398065468,24.7023980655,3.1789681997907e-11,4.7666759428466e-11
+known,additional,168,49,412,-1,selected,g_rms_B,common_g,24.702398065468,24.7023980655,3.1789681997907e-11,4.7666759428466e-11
+known,additional,168,49,412,-1,contrast,all_B - all_A,,0,0,0,
+known,additional,168,49,412,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+known,additional,257,49,412,-1,fixed,native,native,25.954044687251,25.9540446873,4.8562043275524e-11,4.9883652764038e-11
+known,additional,257,49,412,-1,fixed,common_g,common_g,25.025007764434,25.0250077644,3.3772096230678e-11,4.9304560434393e-11
+known,additional,257,49,412,-1,fixed,rms,rms,24.895930498058,24.8959304981,4.2099657093786e-11,4.9894310905074e-11
+known,additional,257,49,412,-1,selected,all_A,native,25.954044687251,25.9540446873,4.8562043275524e-11,4.9883652764038e-11
+known,additional,257,49,412,-1,selected,all_B,native,25.954044687251,25.9540446873,4.8562043275524e-11,4.9883652764038e-11
+known,additional,257,49,412,-1,selected,g_rms_A,common_g,25.025007764434,25.0250077644,3.3772096230678e-11,4.9304560434393e-11
+known,additional,257,49,412,-1,selected,g_rms_B,common_g,25.025007764434,25.0250077644,3.3772096230678e-11,4.9304560434393e-11
+known,additional,257,49,412,-1,contrast,all_B - all_A,,0,0,0,
+known,additional,257,49,412,-1,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,17.846111292755,17.8461112928,4.5151438143876e-11,4.9109161182059e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,18.263630627757,18.2636306278,4.3339554167687e-11,4.9023896053768e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,18.526616568327,18.5266165683,2.6581403744785e-11,4.6583181756432e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,selected,all_A,common_g / common_g / common_g / common_g / common_g,18.263630627757,18.2636306278,4.3339554167687e-11,4.9023896053768e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,selected,all_B,common_g / native / native / common_g / native,18.036055598844,18.0360555988,4.4234838014745e-11,4.8814285946719e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,18.263630627757,18.2636306278,4.3339554167687e-11,4.9023896053768e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,18.263630627757,18.2636306278,4.3339554167687e-11,4.9023896053768e-11
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,-0.22757502891243,-0.227575028912,4.2610359685114e-13,
+held_person,original,84,50,512,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,17.402407829716,17.4024078297,1.6328272067767e-11,4.7741366415721e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,18.103375287089,18.1033752871,1.1013412404282e-11,4.9944048896577e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,18.222186844827,18.2221868448,2.7444713168734e-11,4.8842707656149e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,selected,all_A,native / native / native / native / native,17.402407829716,17.4024078297,1.6328272067767e-11,4.7741366415721e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,selected,all_B,common_g / native / native / native / native,17.667631744715,17.6676317447,1.5141665699048e-11,4.8977710775944e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,18.103375287089,18.1033752871,1.1013412404282e-11,4.9944048896577e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,18.103375287089,18.1033752871,1.1013412404282e-11,4.9944048896577e-11
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,0.26522391499881,0.265223914999,1.8796075806904e-13,
+held_person,original,168,50,512,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,17.165212507964,17.165212508,3.5722536040339e-11,4.9812598490462e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,17.326019684013,17.326019684,1.2693845974354e-11,4.9933390755541e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,17.415729327478,17.4157293275,2.2090773654782e-11,4.9297455007036e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,selected,all_A,native / native / native / native / native,17.165212507964,17.165212508,3.5722536040339e-11,4.9812598490462e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,selected,all_B,native / native / native / native / native,17.165212507964,17.165212508,3.5722536040339e-11,4.9812598490462e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.326019684013,17.326019684,1.2693845974354e-11,4.9933390755541e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.326019684013,17.326019684,1.2693845974354e-11,4.9933390755541e-11
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,0,0,0,
+held_person,original,257,50,512,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,17.58187359488,17.5818735949,1.9955592733822e-11,4.8864023938222e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,17.428128126062,17.4281281261,3.8429703863585e-11,4.8263615326505e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,17.263511236085,17.2635112361,1.5475620784855e-11,4.7005954684209e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,selected,all_A,common_g / common_g / common_g / common_g / common_g,17.428128126062,17.4281281261,3.8429703863585e-11,4.8263615326505e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,selected,all_B,common_g / native / native / common_g / native,17.495348488898,17.4953484889,1.7656986983638e-12,4.7926107527019e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.428128126062,17.4281281261,3.8429703863585e-11,4.8263615326505e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.428128126062,17.4281281261,3.8429703863585e-11,4.8263615326505e-11
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,0.067220362836664,0.0672203628367,3.5541014575813e-14,
+held_person,additional,84,49,412,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,17.540035824125,17.5400358241,2.508571128601e-11,4.3552716988415e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,17.62108248435,17.6210824843,4.9663384515952e-11,4.9098503041023e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,17.713001770925,17.7130017709,2.4712676349736e-11,4.9958259751293e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,selected,all_A,native / native / native / native / native,17.540035824125,17.5400358241,2.508571128601e-11,4.3552716988415e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,selected,all_B,common_g / native / native / native / native,17.599264291715,17.5992642917,1.4797052472204e-11,4.9922732614505e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.62108248435,17.6210824843,4.9663384515952e-11,4.9098503041023e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.62108248435,17.6210824843,4.9663384515952e-11,4.9098503041023e-11
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,0.059228467589712,0.0592284675897,1.2122247650126e-14,
+held_person,additional,168,49,412,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,fixed,native,native / native / native / native / native,18.16390366641,18.1639036664,1.0022205287896e-11,4.9546144964552e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,fixed,common_g,common_g / common_g / common_g / common_g / common_g,17.815967349984,17.81596735,1.6115109247039e-11,4.9283244152321e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,fixed,rms,rms / rms / rms / rms / rms,17.775976799742,17.7759767997,4.1929126837204e-11,4.8224535476038e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,selected,all_A,native / native / native / native / native,18.16390366641,18.1639036664,1.0022205287896e-11,4.9546144964552e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,selected,all_B,native / native / native / native / native,18.16390366641,18.1639036664,1.0022205287896e-11,4.9546144964552e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_A,common_g / common_g / common_g / common_g / common_g,17.815967349984,17.81596735,1.6115109247039e-11,4.9283244152321e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,selected,g_rms_B,common_g / common_g / common_g / common_g / common_g,17.815967349984,17.81596735,1.6115109247039e-11,4.9283244152321e-11
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,contrast,all_B - all_A,,0,0,0,
+held_person,additional,257,49,412,0 / 1 / 2 / 3 / 4,contrast,g_rms_B - g_rms_A,,0,0,0,

@@ -1,0 +1,16 @@
+width,format,platform,people,perfect_people,people_with_split,people_with_merge,records,correct,equal_person_pct
+84,float32,all,60,0,60,0,570,0,0
+84,float32,android,26,0,26,0,236,0,0
+84,float32,iphone,34,0,34,0,334,0,0
+126,float32,all,60,41,19,0,570,550,96.5185185185
+126,float32,android,26,20,6,0,236,229,96.9658119658
+126,float32,iphone,34,21,13,0,334,321,96.1764705882
+168,float32,all,60,59,1,0,570,569,99.8333333333
+168,float32,android,26,26,0,0,236,236,100
+168,float32,iphone,34,33,1,0,334,333,99.7058823529
+168,rounded2,all,60,0,60,3,570,222,38.4457671958
+168,rounded2,android,26,0,26,3,236,61,25.6440781441
+168,rounded2,iphone,34,0,34,0,334,161,48.2352941176
+257,float32,all,60,60,0,0,570,570,100
+257,float32,android,26,26,0,0,236,236,100
+257,float32,iphone,34,34,0,0,334,334,100

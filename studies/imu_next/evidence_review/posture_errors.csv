@@ -1,0 +1,67 @@
+truth,contrast,wrong_label,net_repairs
+sit,motion_direction,forward,0
+sit,motion_direction,left,0
+sit,motion_direction,right,0
+sit,motion_direction,upstairs,0
+sit,motion_direction,downstairs,0
+sit,motion_direction,run,0
+sit,motion_direction,jump,0
+sit,motion_direction,stand,685
+sit,motion_direction,sleep,1288
+sit,motion_direction,elevator up,535
+sit,motion_direction,elevator down,298
+sit,center_own,forward,0
+sit,center_own,left,0
+sit,center_own,right,0
+sit,center_own,upstairs,0
+sit,center_own,downstairs,0
+sit,center_own,run,0
+sit,center_own,jump,0
+sit,center_own,stand,392
+sit,center_own,sleep,82
+sit,center_own,elevator up,128
+sit,center_own,elevator down,39
+sit,rms_own,forward,0
+sit,rms_own,left,0
+sit,rms_own,right,0
+sit,rms_own,upstairs,0
+sit,rms_own,downstairs,0
+sit,rms_own,run,0
+sit,rms_own,jump,0
+sit,rms_own,stand,-2
+sit,rms_own,sleep,0
+sit,rms_own,elevator up,13
+sit,rms_own,elevator down,10
+stand,motion_direction,forward,0
+stand,motion_direction,left,0
+stand,motion_direction,right,0
+stand,motion_direction,upstairs,0
+stand,motion_direction,downstairs,0
+stand,motion_direction,run,0
+stand,motion_direction,jump,0
+stand,motion_direction,sit,761
+stand,motion_direction,sleep,633
+stand,motion_direction,elevator up,382
+stand,motion_direction,elevator down,365
+stand,center_own,forward,0
+stand,center_own,left,0
+stand,center_own,right,0
+stand,center_own,upstairs,10
+stand,center_own,downstairs,0
+stand,center_own,run,0
+stand,center_own,jump,0
+stand,center_own,sit,234
+stand,center_own,sleep,52
+stand,center_own,elevator up,237
+stand,center_own,elevator down,144
+stand,rms_own,forward,0
+stand,rms_own,left,0
+stand,rms_own,right,0
+stand,rms_own,upstairs,4
+stand,rms_own,downstairs,0
+stand,rms_own,run,0
+stand,rms_own,jump,0
+stand,rms_own,sit,3
+stand,rms_own,sleep,0
+stand,rms_own,elevator up,52
+stand,rms_own,elevator down,81

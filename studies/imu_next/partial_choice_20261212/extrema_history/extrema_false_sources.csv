@@ -1,0 +1,12 @@
+condition,queries,query_at_start,wrong_queries,wrong_queries_at_start,wrong_pairs,same_record_pairs,both_at_start,both_at_start_equal13,both_at_start_two_extrema,both_at_start_android
+shift_85,1854,0,4,0,4,4,0,0,0,0
+shift_64,1854,0,0,0,0,0,0,0,0,0
+shift_48,1854,0,0,0,0,0,0,0,0,0
+shift_32,1854,0,0,0,0,0,0,0,0,0
+shift_16,1854,0,0,0,0,0,0,0,0,0
+shift_8,1854,0,0,0,0,0,0,0,0,0
+shift_1,1854,0,0,0,0,0,0,0,0,0
+shift_0,1854,618,62,62,1684,0,1684,1684,1684,1684
+foreign_near,1854,333,62,62,1722,0,1722,1722,1722,1722
+foreign_middle,1854,51,0,0,0,0,0,0,0,0
+foreign_far,1854,409,125,125,3410,0,3410,3410,3410,3410

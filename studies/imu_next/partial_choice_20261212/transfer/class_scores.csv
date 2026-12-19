@@ -1,0 +1,2521 @@
+regime,subset,model,class_id,label,people,records,untrainable_records,f1
+full,all,common_g,0,Cycling + Exercise,15,38,0,43.99542511
+full,all,common_g,1,Lying + Sleeping,36,94,0,68.97756318
+full,all,common_g,2,Lying + Surfing In Internet,7,14,0,32.83753537
+full,all,common_g,3,Lying + Watching TV,8,13,0,7.88283499
+full,all,common_g,4,Running + Exercise,5,8,0,0
+full,all,common_g,5,Sitting + In Car,16,41,0,46.86466891
+full,all,common_g,6,Sitting + In Meeting,16,26,0,36.71075885
+full,all,common_g,7,Sitting + Surfing In Internet,19,42,0,30.24850647
+full,all,common_g,8,Sitting + Watch TV,14,34,0,36.3098981
+full,all,common_g,9,Standing + Inside,6,10,0,7.034836406
+full,all,common_g,10,Standing + Outside,3,4,0,0
+full,all,common_g,11,Walking + Indoor,6,11,0,9.102300499
+full,all,common_g,12,Walking + Outside,15,32,0,21.44911784
+full,all,common_g,13,Walking + Shopping,5,7,0,0
+full,all,common_g,14,Walking + Talking,17,38,0,31.34478216
+full,all,native,0,Cycling + Exercise,15,38,0,46.90432451
+full,all,native,1,Lying + Sleeping,36,94,0,69.85707783
+full,all,native,2,Lying + Surfing In Internet,7,14,0,34.89259088
+full,all,native,3,Lying + Watching TV,8,13,0,8.872837861
+full,all,native,4,Running + Exercise,5,8,0,0.6016042781
+full,all,native,5,Sitting + In Car,16,41,0,47.58468431
+full,all,native,6,Sitting + In Meeting,16,26,0,41.24760995
+full,all,native,7,Sitting + Surfing In Internet,19,42,0,31.81377722
+full,all,native,8,Sitting + Watch TV,14,34,0,38.42717762
+full,all,native,9,Standing + Inside,6,10,0,4.476307432
+full,all,native,10,Standing + Outside,3,4,0,0
+full,all,native,11,Walking + Indoor,6,11,0,18.32125169
+full,all,native,12,Walking + Outside,15,32,0,23.82751331
+full,all,native,13,Walking + Shopping,5,7,0,0
+full,all,native,14,Walking + Talking,17,38,0,29.93449133
+full,all,shuffle,0,Cycling + Exercise,15,38,0,19.54795347
+full,all,shuffle,1,Lying + Sleeping,36,94,0,36.56515325
+full,all,shuffle,2,Lying + Surfing In Internet,7,14,0,8.702558691
+full,all,shuffle,3,Lying + Watching TV,8,13,0,1.745941723
+full,all,shuffle,4,Running + Exercise,5,8,0,1.156913535
+full,all,shuffle,5,Sitting + In Car,16,41,0,20.5165928
+full,all,shuffle,6,Sitting + In Meeting,16,26,0,17.8694431
+full,all,shuffle,7,Sitting + Surfing In Internet,19,42,0,20.38694718
+full,all,shuffle,8,Sitting + Watch TV,14,34,0,13.88818226
+full,all,shuffle,9,Standing + Inside,6,10,0,1.975112298
+full,all,shuffle,10,Standing + Outside,3,4,0,0.2631578947
+full,all,shuffle,11,Walking + Indoor,6,11,0,5.298739335
+full,all,shuffle,12,Walking + Outside,15,32,0,5.448896682
+full,all,shuffle,13,Walking + Shopping,5,7,0,0
+full,all,shuffle,14,Walking + Talking,17,38,0,13.21769949
+full,all,motion,0,Cycling + Exercise,15,38,0,38.23152983
+full,all,motion,1,Lying + Sleeping,36,94,0,53.67307942
+full,all,motion,2,Lying + Surfing In Internet,7,14,0,15.97351291
+full,all,motion,3,Lying + Watching TV,8,13,0,8.451023832
+full,all,motion,4,Running + Exercise,5,8,0,18.84289928
+full,all,motion,5,Sitting + In Car,16,41,0,44.71232018
+full,all,motion,6,Sitting + In Meeting,16,26,0,22.76722879
+full,all,motion,7,Sitting + Surfing In Internet,19,42,0,24.33815199
+full,all,motion,8,Sitting + Watch TV,14,34,0,24.77998412
+full,all,motion,9,Standing + Inside,6,10,0,10.50357634
+full,all,motion,10,Standing + Outside,3,4,0,3.25272164
+full,all,motion,11,Walking + Indoor,6,11,0,1.987087954
+full,all,motion,12,Walking + Outside,15,32,0,16.35775121
+full,all,motion,13,Walking + Shopping,5,7,0,0
+full,all,motion,14,Walking + Talking,17,38,0,28.85015799
+full,all,audio,0,Cycling + Exercise,15,38,0,45.25504967
+full,all,audio,1,Lying + Sleeping,36,94,0,68.15027388
+full,all,audio,2,Lying + Surfing In Internet,7,14,0,18.5576776
+full,all,audio,3,Lying + Watching TV,8,13,0,6.815106374
+full,all,audio,4,Running + Exercise,5,8,0,1.677806329
+full,all,audio,5,Sitting + In Car,16,41,0,37.7639181
+full,all,audio,6,Sitting + In Meeting,16,26,0,40.17358952
+full,all,audio,7,Sitting + Surfing In Internet,19,42,0,25.80920503
+full,all,audio,8,Sitting + Watch TV,14,34,0,39.62891025
+full,all,audio,9,Standing + Inside,6,10,0,0
+full,all,audio,10,Standing + Outside,3,4,0,0
+full,all,audio,11,Walking + Indoor,6,11,0,13.43852495
+full,all,audio,12,Walking + Outside,15,32,0,13.88242848
+full,all,audio,13,Walking + Shopping,5,7,0,0
+full,all,audio,14,Walking + Talking,17,38,0,23.65716817
+full,all,no_lat,0,Cycling + Exercise,15,38,0,44.19310147
+full,all,no_lat,1,Lying + Sleeping,36,94,0,68.60508888
+full,all,no_lat,2,Lying + Surfing In Internet,7,14,0,32.05038908
+full,all,no_lat,3,Lying + Watching TV,8,13,0,5.945523561
+full,all,no_lat,4,Running + Exercise,5,8,0,0.125
+full,all,no_lat,5,Sitting + In Car,16,41,0,46.34003127
+full,all,no_lat,6,Sitting + In Meeting,16,26,0,34.91025952
+full,all,no_lat,7,Sitting + Surfing In Internet,19,42,0,30.15186879
+full,all,no_lat,8,Sitting + Watch TV,14,34,0,34.75662925
+full,all,no_lat,9,Standing + Inside,6,10,0,11.36840064
+full,all,no_lat,10,Standing + Outside,3,4,0,0.2941176471
+full,all,no_lat,11,Walking + Indoor,6,11,0,7.228894525
+full,all,no_lat,12,Walking + Outside,15,32,0,20.53119422
+full,all,no_lat,13,Walking + Shopping,5,7,0,0
+full,all,no_lat,14,Walking + Talking,17,38,0,31.61936581
+full,all,leaf5,0,Cycling + Exercise,15,38,0,46.74216897
+full,all,leaf5,1,Lying + Sleeping,36,94,0,67.71363033
+full,all,leaf5,2,Lying + Surfing In Internet,7,14,0,30.8571637
+full,all,leaf5,3,Lying + Watching TV,8,13,0,17.09488593
+full,all,leaf5,4,Running + Exercise,5,8,0,0.2923076923
+full,all,leaf5,5,Sitting + In Car,16,41,0,44.9887658
+full,all,leaf5,6,Sitting + In Meeting,16,26,0,32.5131863
+full,all,leaf5,7,Sitting + Surfing In Internet,19,42,0,33.45790027
+full,all,leaf5,8,Sitting + Watch TV,14,34,0,34.55969014
+full,all,leaf5,9,Standing + Inside,6,10,0,8.296512739
+full,all,leaf5,10,Standing + Outside,3,4,0,0.6254578755
+full,all,leaf5,11,Walking + Indoor,6,11,0,27.17585268
+full,all,leaf5,12,Walking + Outside,15,32,0,23.2105704
+full,all,leaf5,13,Walking + Shopping,5,7,0,0.4372294372
+full,all,leaf5,14,Walking + Talking,17,38,0,31.30251137
+full,all,majority,0,Cycling + Exercise,15,38,0,0
+full,all,majority,1,Lying + Sleeping,36,94,0,37.1541502
+full,all,majority,2,Lying + Surfing In Internet,7,14,0,0
+full,all,majority,3,Lying + Watching TV,8,13,0,0
+full,all,majority,4,Running + Exercise,5,8,0,0
+full,all,majority,5,Sitting + In Car,16,41,0,0
+full,all,majority,6,Sitting + In Meeting,16,26,0,0
+full,all,majority,7,Sitting + Surfing In Internet,19,42,0,0
+full,all,majority,8,Sitting + Watch TV,14,34,0,0
+full,all,majority,9,Standing + Inside,6,10,0,0
+full,all,majority,10,Standing + Outside,3,4,0,0
+full,all,majority,11,Walking + Indoor,6,11,0,0
+full,all,majority,12,Walking + Outside,15,32,0,0
+full,all,majority,13,Walking + Shopping,5,7,0,0
+full,all,majority,14,Walking + Talking,17,38,0,0
+full,seen,common_g,0,Cycling + Exercise,13,35,0,47.44173287
+full,seen,common_g,1,Lying + Sleeping,35,93,0,71.74510623
+full,seen,common_g,2,Lying + Surfing In Internet,6,13,0,26.85234921
+full,seen,common_g,3,Lying + Watching TV,4,8,0,11.38727408
+full,seen,common_g,4,Running + Exercise,1,3,0,0
+full,seen,common_g,5,Sitting + In Car,13,36,0,51.45614584
+full,seen,common_g,6,Sitting + In Meeting,10,18,0,34.71858753
+full,seen,common_g,7,Sitting + Surfing In Internet,14,37,0,34.77584539
+full,seen,common_g,8,Sitting + Watch TV,13,33,0,38.54856805
+full,seen,common_g,9,Standing + Inside,3,5,0,0
+full,seen,common_g,10,Standing + Outside,0,0,0,0
+full,seen,common_g,11,Walking + Indoor,3,8,0,10.55547645
+full,seen,common_g,12,Walking + Outside,9,24,0,28.43292012
+full,seen,common_g,13,Walking + Shopping,0,0,0,0
+full,seen,common_g,14,Walking + Talking,13,31,0,37.92321225
+full,seen,native,0,Cycling + Exercise,13,35,0,51.5598003
+full,seen,native,1,Lying + Sleeping,35,93,0,72.99667988
+full,seen,native,2,Lying + Surfing In Internet,6,13,0,30.37563425
+full,seen,native,3,Lying + Watching TV,4,8,0,12.68096949
+full,seen,native,4,Running + Exercise,1,3,0,1.096491228
+full,seen,native,5,Sitting + In Car,13,36,0,52.17910592
+full,seen,native,6,Sitting + In Meeting,10,18,0,40.15256323
+full,seen,native,7,Sitting + Surfing In Internet,14,37,0,36.59817655
+full,seen,native,8,Sitting + Watch TV,13,33,0,40.91325037
+full,seen,native,9,Standing + Inside,3,5,0,0
+full,seen,native,10,Standing + Outside,0,0,0,0
+full,seen,native,11,Walking + Indoor,3,8,0,22.99878581
+full,seen,native,12,Walking + Outside,9,24,0,31.27304426
+full,seen,native,13,Walking + Shopping,0,0,0,0
+full,seen,native,14,Walking + Talking,13,31,0,36.10913332
+full,seen,shuffle,0,Cycling + Exercise,13,35,0,21.4510421
+full,seen,shuffle,1,Lying + Sleeping,35,93,0,40.61934602
+full,seen,shuffle,2,Lying + Surfing In Internet,6,13,0,9.069809949
+full,seen,shuffle,3,Lying + Watching TV,4,8,0,2.114816031
+full,seen,shuffle,4,Running + Exercise,1,3,0,1.39219077
+full,seen,shuffle,5,Sitting + In Car,13,36,0,21.81883765
+full,seen,shuffle,6,Sitting + In Meeting,10,18,0,15.78606993
+full,seen,shuffle,7,Sitting + Surfing In Internet,14,37,0,22.70754357
+full,seen,shuffle,8,Sitting + Watch TV,13,33,0,14.9994181
+full,seen,shuffle,9,Standing + Inside,3,5,0,1.355990557
+full,seen,shuffle,10,Standing + Outside,0,0,0,0
+full,seen,shuffle,11,Walking + Indoor,3,8,0,5.903665984
+full,seen,shuffle,12,Walking + Outside,9,24,0,7.039953863
+full,seen,shuffle,13,Walking + Shopping,0,0,0,0
+full,seen,shuffle,14,Walking + Talking,13,31,0,14.83711232
+full,seen,motion,0,Cycling + Exercise,13,35,0,40.4122325
+full,seen,motion,1,Lying + Sleeping,35,93,0,57.07681695
+full,seen,motion,2,Lying + Surfing In Internet,6,13,0,11.40528821
+full,seen,motion,3,Lying + Watching TV,4,8,0,12.1330535
+full,seen,motion,4,Running + Exercise,1,3,0,0
+full,seen,motion,5,Sitting + In Car,13,36,0,48.85984003
+full,seen,motion,6,Sitting + In Meeting,10,18,0,22.38675985
+full,seen,motion,7,Sitting + Surfing In Internet,14,37,0,28.07960072
+full,seen,motion,8,Sitting + Watch TV,13,33,0,25.88255438
+full,seen,motion,9,Standing + Inside,3,5,0,3.071278158
+full,seen,motion,10,Standing + Outside,0,0,0,0
+full,seen,motion,11,Walking + Indoor,3,8,0,2.177084686
+full,seen,motion,12,Walking + Outside,9,24,0,21.43124826
+full,seen,motion,13,Walking + Shopping,0,0,0,0
+full,seen,motion,14,Walking + Talking,13,31,0,32.30992045
+full,seen,audio,0,Cycling + Exercise,13,35,0,49.53687943
+full,seen,audio,1,Lying + Sleeping,35,93,0,70.55941201
+full,seen,audio,2,Lying + Surfing In Internet,6,13,0,17.70900497
+full,seen,audio,3,Lying + Watching TV,4,8,0,10.0787672
+full,seen,audio,4,Running + Exercise,1,3,0,3.448969739
+full,seen,audio,5,Sitting + In Car,13,36,0,40.5677236
+full,seen,audio,6,Sitting + In Meeting,10,18,0,36.54125974
+full,seen,audio,7,Sitting + Surfing In Internet,14,37,0,28.69584946
+full,seen,audio,8,Sitting + Watch TV,13,33,0,43.87789002
+full,seen,audio,9,Standing + Inside,3,5,0,0
+full,seen,audio,10,Standing + Outside,0,0,0,0
+full,seen,audio,11,Walking + Indoor,3,8,0,17.21238447
+full,seen,audio,12,Walking + Outside,9,24,0,17.6394457
+full,seen,audio,13,Walking + Shopping,0,0,0,0
+full,seen,audio,14,Walking + Talking,13,31,0,27.36360435
+full,seen,no_lat,0,Cycling + Exercise,13,35,0,47.93207599
+full,seen,no_lat,1,Lying + Sleeping,35,93,0,71.37129984
+full,seen,no_lat,2,Lying + Surfing In Internet,6,13,0,26.04024265
+full,seen,no_lat,3,Lying + Watching TV,4,8,0,8.597905012
+full,seen,no_lat,4,Running + Exercise,1,3,0,0
+full,seen,no_lat,5,Sitting + In Car,13,36,0,51.11185341
+full,seen,no_lat,6,Sitting + In Meeting,10,18,0,32.57987428
+full,seen,no_lat,7,Sitting + Surfing In Internet,14,37,0,34.70792303
+full,seen,no_lat,8,Sitting + Watch TV,13,33,0,36.83438712
+full,seen,no_lat,9,Standing + Inside,3,5,0,0
+full,seen,no_lat,10,Standing + Outside,0,0,0,0
+full,seen,no_lat,11,Walking + Indoor,3,8,0,8.972558145
+full,seen,no_lat,12,Walking + Outside,9,24,0,27.36654636
+full,seen,no_lat,13,Walking + Shopping,0,0,0,0
+full,seen,no_lat,14,Walking + Talking,13,31,0,38.3428045
+full,seen,leaf5,0,Cycling + Exercise,13,35,0,50.17102337
+full,seen,leaf5,1,Lying + Sleeping,35,93,0,70.31453938
+full,seen,leaf5,2,Lying + Surfing In Internet,6,13,0,28.87592339
+full,seen,leaf5,3,Lying + Watching TV,4,8,0,21.71231739
+full,seen,leaf5,4,Running + Exercise,1,3,0,0.4470046083
+full,seen,leaf5,5,Sitting + In Car,13,36,0,49.40684704
+full,seen,leaf5,6,Sitting + In Meeting,10,18,0,29.97470252
+full,seen,leaf5,7,Sitting + Surfing In Internet,14,37,0,38.38667895
+full,seen,leaf5,8,Sitting + Watch TV,13,33,0,36.15668902
+full,seen,leaf5,9,Standing + Inside,3,5,0,6.269448679
+full,seen,leaf5,10,Standing + Outside,0,0,0,0
+full,seen,leaf5,11,Walking + Indoor,3,8,0,23.47138665
+full,seen,leaf5,12,Walking + Outside,9,24,0,30.63423437
+full,seen,leaf5,13,Walking + Shopping,0,0,0,0
+full,seen,leaf5,14,Walking + Talking,13,31,0,38.40249852
+full,seen,majority,0,Cycling + Exercise,13,35,0,0
+full,seen,majority,1,Lying + Sleeping,35,93,0,42.56292906
+full,seen,majority,2,Lying + Surfing In Internet,6,13,0,0
+full,seen,majority,3,Lying + Watching TV,4,8,0,0
+full,seen,majority,4,Running + Exercise,1,3,0,0
+full,seen,majority,5,Sitting + In Car,13,36,0,0
+full,seen,majority,6,Sitting + In Meeting,10,18,0,0
+full,seen,majority,7,Sitting + Surfing In Internet,14,37,0,0
+full,seen,majority,8,Sitting + Watch TV,13,33,0,0
+full,seen,majority,9,Standing + Inside,3,5,0,0
+full,seen,majority,10,Standing + Outside,0,0,0,0
+full,seen,majority,11,Walking + Indoor,3,8,0,0
+full,seen,majority,12,Walking + Outside,9,24,0,0
+full,seen,majority,13,Walking + Shopping,0,0,0,0
+full,seen,majority,14,Walking + Talking,13,31,0,0
+full,new_pair,common_g,0,Cycling + Exercise,2,3,0,21.55213556
+full,new_pair,common_g,1,Lying + Sleeping,1,1,0,18.81687213
+full,new_pair,common_g,2,Lying + Surfing In Internet,1,1,0,75.40530303
+full,new_pair,common_g,3,Lying + Watching TV,4,5,0,0
+full,new_pair,common_g,4,Running + Exercise,4,5,0,0
+full,new_pair,common_g,5,Sitting + In Car,3,5,0,20.95870095
+full,new_pair,common_g,6,Sitting + In Meeting,6,8,0,42.4893921
+full,new_pair,common_g,7,Sitting + Surfing In Internet,5,5,0,5.488656192
+full,new_pair,common_g,8,Sitting + Watch TV,1,1,0,17.04031701
+full,new_pair,common_g,9,Standing + Inside,3,5,0,16.19485294
+full,new_pair,common_g,10,Standing + Outside,3,4,0,0
+full,new_pair,common_g,11,Walking + Indoor,3,3,0,3.818181818
+full,new_pair,common_g,12,Walking + Outside,6,8,0,0.125
+full,new_pair,common_g,13,Walking + Shopping,5,7,0,0
+full,new_pair,common_g,14,Walking + Talking,4,7,0,9.329065717
+full,new_pair,native,0,Cycling + Exercise,2,3,0,15.74244271
+full,new_pair,native,1,Lying + Sleeping,1,1,0,17.2534155
+full,new_pair,native,2,Lying + Surfing In Internet,1,1,0,68.50396825
+full,new_pair,native,3,Lying + Watching TV,4,5,0,0
+full,new_pair,native,4,Running + Exercise,4,5,0,0
+full,new_pair,native,5,Sitting + In Car,3,5,0,23.9242519
+full,new_pair,native,6,Sitting + In Meeting,6,8,0,44.31206165
+full,new_pair,native,7,Sitting + Surfing In Internet,5,5,0,5.638024916
+full,new_pair,native,8,Sitting + Watch TV,1,1,0,15.64742905
+full,new_pair,native,9,Standing + Inside,3,5,0,9.540441176
+full,new_pair,native,10,Standing + Outside,3,4,0,0
+full,new_pair,native,11,Walking + Indoor,3,3,0,2.409090909
+full,new_pair,native,12,Walking + Outside,6,8,0,0.1282051282
+full,new_pair,native,13,Walking + Shopping,5,7,0,0
+full,new_pair,native,14,Walking + Talking,4,7,0,7.996312642
+full,new_pair,shuffle,0,Cycling + Exercise,2,3,0,6.452962827
+full,new_pair,shuffle,1,Lying + Sleeping,1,1,0,5.084979673
+full,new_pair,shuffle,2,Lying + Surfing In Internet,1,1,0,4.5
+full,new_pair,shuffle,3,Lying + Watching TV,4,5,0,0.9007352941
+full,new_pair,shuffle,4,Running + Exercise,4,5,0,0.7894736842
+full,new_pair,shuffle,5,Sitting + In Car,3,5,0,12.61086644
+full,new_pair,shuffle,6,Sitting + In Meeting,6,8,0,24.61006761
+full,new_pair,shuffle,7,Sitting + Surfing In Internet,5,5,0,3.064947169
+full,new_pair,shuffle,8,Sitting + Watch TV,1,1,0,3.046076265
+full,new_pair,shuffle,9,Standing + Inside,3,5,0,2.636846405
+full,new_pair,shuffle,10,Standing + Outside,3,4,0,0.3125
+full,new_pair,shuffle,11,Walking + Indoor,3,3,0,2.818181818
+full,new_pair,shuffle,12,Walking + Outside,6,8,0,0.5133928571
+full,new_pair,shuffle,13,Walking + Shopping,5,7,0,0
+full,new_pair,shuffle,14,Walking + Talking,4,7,0,5.787899161
+full,new_pair,motion,0,Cycling + Exercise,2,3,0,24.16560466
+full,new_pair,motion,1,Lying + Sleeping,1,1,0,12.65712159
+full,new_pair,motion,2,Lying + Surfing In Internet,1,1,0,55.48214286
+full,new_pair,motion,3,Lying + Watching TV,4,5,0,0
+full,new_pair,motion,4,Running + Exercise,4,5,0,51.18178103
+full,new_pair,motion,5,Sitting + In Car,3,5,0,19.13453155
+full,new_pair,motion,6,Sitting + In Meeting,6,8,0,23.95350261
+full,new_pair,motion,7,Sitting + Surfing In Internet,5,5,0,1.941534935
+full,new_pair,motion,8,Sitting + Watch TV,1,1,0,5.230880231
+full,new_pair,motion,9,Standing + Inside,3,5,0,20.41248956
+full,new_pair,motion,10,Standing + Outside,3,4,0,5.860119048
+full,new_pair,motion,11,Walking + Indoor,3,3,0,1.371212121
+full,new_pair,motion,12,Walking + Outside,6,8,0,0.2565789474
+full,new_pair,motion,13,Walking + Shopping,5,7,0,0
+full,new_pair,motion,14,Walking + Talking,4,7,0,17.52865283
+full,new_pair,audio,0,Cycling + Exercise,2,3,0,13.72220901
+full,new_pair,audio,1,Lying + Sleeping,1,1,0,19.67288507
+full,new_pair,audio,2,Lying + Surfing In Internet,1,1,0,26.10912698
+full,new_pair,audio,3,Lying + Watching TV,4,5,0,0.5718954248
+full,new_pair,audio,4,Running + Exercise,4,5,0,0
+full,new_pair,audio,5,Sitting + In Car,3,5,0,25.67499873
+full,new_pair,audio,6,Sitting + In Meeting,6,8,0,50.72606723
+full,new_pair,audio,7,Sitting + Surfing In Internet,5,5,0,10.42797986
+full,new_pair,audio,8,Sitting + Watch TV,1,1,0,6.628725305
+full,new_pair,audio,9,Standing + Inside,3,5,0,0
+full,new_pair,audio,10,Standing + Outside,3,4,0,0
+full,new_pair,audio,11,Walking + Indoor,3,3,0,1
+full,new_pair,audio,12,Walking + Outside,6,8,0,1.194435358
+full,new_pair,audio,13,Walking + Shopping,5,7,0,0
+full,new_pair,audio,14,Walking + Talking,4,7,0,7.835911853
+full,new_pair,no_lat,0,Cycling + Exercise,2,3,0,20.13593437
+full,new_pair,no_lat,1,Lying + Sleeping,1,1,0,18.74604257
+full,new_pair,no_lat,2,Lying + Surfing In Internet,1,1,0,76.29816017
+full,new_pair,no_lat,3,Lying + Watching TV,4,5,0,0
+full,new_pair,no_lat,4,Running + Exercise,4,5,0,0.3125
+full,new_pair,no_lat,5,Sitting + In Car,3,5,0,19.27106769
+full,new_pair,no_lat,6,Sitting + In Meeting,6,8,0,41.61927072
+full,new_pair,no_lat,7,Sitting + Surfing In Internet,5,5,0,5.218626589
+full,new_pair,no_lat,8,Sitting + Watch TV,1,1,0,16.94322996
+full,new_pair,no_lat,9,Standing + Inside,3,5,0,26.24086257
+full,new_pair,no_lat,10,Standing + Outside,3,4,0,0.3846153846
+full,new_pair,no_lat,11,Walking + Indoor,3,3,0,1.5
+full,new_pair,no_lat,12,Walking + Outside,6,8,0,0
+full,new_pair,no_lat,13,Walking + Shopping,5,7,0,0
+full,new_pair,no_lat,14,Walking + Talking,4,7,0,8.575331895
+full,new_pair,leaf5,0,Cycling + Exercise,2,3,0,20.24486161
+full,new_pair,leaf5,1,Lying + Sleeping,1,1,0,19.82100063
+full,new_pair,leaf5,2,Lying + Surfing In Internet,1,1,0,43.99824318
+full,new_pair,leaf5,3,Lying + Watching TV,4,5,0,1.425331097
+full,new_pair,leaf5,4,Running + Exercise,4,5,0,0
+full,new_pair,leaf5,5,Sitting + In Car,3,5,0,20.60006889
+full,new_pair,leaf5,6,Sitting + In Meeting,6,8,0,39.73927771
+full,new_pair,leaf5,7,Sitting + Surfing In Internet,5,5,0,1.77832061
+full,new_pair,leaf5,8,Sitting + Watch TV,1,1,0,22.25007525
+full,new_pair,leaf5,9,Standing + Inside,3,5,0,11.91950772
+full,new_pair,leaf5,10,Standing + Outside,3,4,0,1.705518746
+full,new_pair,leaf5,11,Walking + Indoor,3,3,0,39.21184348
+full,new_pair,leaf5,12,Walking + Outside,6,8,0,1.441429536
+full,new_pair,leaf5,13,Walking + Shopping,5,7,0,0.6272727273
+full,new_pair,leaf5,14,Walking + Talking,4,7,0,7.485941633
+full,new_pair,majority,0,Cycling + Exercise,2,3,0,0
+full,new_pair,majority,1,Lying + Sleeping,1,1,0,2.898550725
+full,new_pair,majority,2,Lying + Surfing In Internet,1,1,0,0
+full,new_pair,majority,3,Lying + Watching TV,4,5,0,0
+full,new_pair,majority,4,Running + Exercise,4,5,0,0
+full,new_pair,majority,5,Sitting + In Car,3,5,0,0
+full,new_pair,majority,6,Sitting + In Meeting,6,8,0,0
+full,new_pair,majority,7,Sitting + Surfing In Internet,5,5,0,0
+full,new_pair,majority,8,Sitting + Watch TV,1,1,0,0
+full,new_pair,majority,9,Standing + Inside,3,5,0,0
+full,new_pair,majority,10,Standing + Outside,3,4,0,0
+full,new_pair,majority,11,Walking + Indoor,3,3,0,0
+full,new_pair,majority,12,Walking + Outside,6,8,0,0
+full,new_pair,majority,13,Walking + Shopping,5,7,0,0
+full,new_pair,majority,14,Walking + Talking,4,7,0,0
+full,later_all,common_g,0,Cycling + Exercise,10,17,0,50.18032245
+full,later_all,common_g,1,Lying + Sleeping,23,40,0,74.41791736
+full,later_all,common_g,2,Lying + Surfing In Internet,3,3,0,58.88894434
+full,later_all,common_g,3,Lying + Watching TV,1,2,0,0
+full,later_all,common_g,4,Running + Exercise,2,4,0,0
+full,later_all,common_g,5,Sitting + In Car,6,8,0,40.39559357
+full,later_all,common_g,6,Sitting + In Meeting,5,6,0,28.03203524
+full,later_all,common_g,7,Sitting + Surfing In Internet,7,9,0,57.95126078
+full,later_all,common_g,8,Sitting + Watch TV,8,13,0,44.87000818
+full,later_all,common_g,9,Standing + Inside,2,2,0,0
+full,later_all,common_g,10,Standing + Outside,0,0,0,0
+full,later_all,common_g,11,Walking + Indoor,4,6,0,16.79029961
+full,later_all,common_g,12,Walking + Outside,8,9,0,11.84371316
+full,later_all,common_g,13,Walking + Shopping,2,2,0,0
+full,later_all,common_g,14,Walking + Talking,11,15,0,47.30471352
+full,later_all,native,0,Cycling + Exercise,10,17,0,49.15305746
+full,later_all,native,1,Lying + Sleeping,23,40,0,74.61338887
+full,later_all,native,2,Lying + Surfing In Internet,3,3,0,58.24261679
+full,later_all,native,3,Lying + Watching TV,1,2,0,0
+full,later_all,native,4,Running + Exercise,2,4,0,0
+full,later_all,native,5,Sitting + In Car,6,8,0,45.35313952
+full,later_all,native,6,Sitting + In Meeting,5,6,0,31.26796965
+full,later_all,native,7,Sitting + Surfing In Internet,7,9,0,55.87180229
+full,later_all,native,8,Sitting + Watch TV,8,13,0,47.98670066
+full,later_all,native,9,Standing + Inside,2,2,0,0
+full,later_all,native,10,Standing + Outside,0,0,0,0
+full,later_all,native,11,Walking + Indoor,4,6,0,31.98698161
+full,later_all,native,12,Walking + Outside,8,9,0,14.95303845
+full,later_all,native,13,Walking + Shopping,2,2,0,0
+full,later_all,native,14,Walking + Talking,11,15,0,41.30363036
+full,later_all,shuffle,0,Cycling + Exercise,10,17,0,24.70602282
+full,later_all,shuffle,1,Lying + Sleeping,23,40,0,43.73199711
+full,later_all,shuffle,2,Lying + Surfing In Internet,3,3,0,2.111111111
+full,later_all,shuffle,3,Lying + Watching TV,1,2,0,0
+full,later_all,shuffle,4,Running + Exercise,2,4,0,0.8333333333
+full,later_all,shuffle,5,Sitting + In Car,6,8,0,12.39902355
+full,later_all,shuffle,6,Sitting + In Meeting,5,6,0,12.49118978
+full,later_all,shuffle,7,Sitting + Surfing In Internet,7,9,0,35.89779428
+full,later_all,shuffle,8,Sitting + Watch TV,8,13,0,19.08386913
+full,later_all,shuffle,9,Standing + Inside,2,2,0,2.108516484
+full,later_all,shuffle,10,Standing + Outside,0,0,0,0
+full,later_all,shuffle,11,Walking + Indoor,4,6,0,8.076623552
+full,later_all,shuffle,12,Walking + Outside,8,9,0,6.050837919
+full,later_all,shuffle,13,Walking + Shopping,2,2,0,0
+full,later_all,shuffle,14,Walking + Talking,11,15,0,15.75743303
+full,later_all,motion,0,Cycling + Exercise,10,17,0,48.31672693
+full,later_all,motion,1,Lying + Sleeping,23,40,0,66.64368301
+full,later_all,motion,2,Lying + Surfing In Internet,3,3,0,20.43968214
+full,later_all,motion,3,Lying + Watching TV,1,2,0,0
+full,later_all,motion,4,Running + Exercise,2,4,0,26.07559103
+full,later_all,motion,5,Sitting + In Car,6,8,0,37.68479495
+full,later_all,motion,6,Sitting + In Meeting,5,6,0,31.37648678
+full,later_all,motion,7,Sitting + Surfing In Internet,7,9,0,43.30578811
+full,later_all,motion,8,Sitting + Watch TV,8,13,0,33.1953785
+full,later_all,motion,9,Standing + Inside,2,2,0,8.242424242
+full,later_all,motion,10,Standing + Outside,0,0,0,0
+full,later_all,motion,11,Walking + Indoor,4,6,0,4.134085213
+full,later_all,motion,12,Walking + Outside,8,9,0,7.008163541
+full,later_all,motion,13,Walking + Shopping,2,2,0,0
+full,later_all,motion,14,Walking + Talking,11,15,0,48.6865066
+full,later_all,audio,0,Cycling + Exercise,10,17,0,40.47580634
+full,later_all,audio,1,Lying + Sleeping,23,40,0,73.68913568
+full,later_all,audio,2,Lying + Surfing In Internet,3,3,0,20.35973145
+full,later_all,audio,3,Lying + Watching TV,1,2,0,0.7142857143
+full,later_all,audio,4,Running + Exercise,2,4,0,0
+full,later_all,audio,5,Sitting + In Car,6,8,0,40.08261063
+full,later_all,audio,6,Sitting + In Meeting,5,6,0,38.65673557
+full,later_all,audio,7,Sitting + Surfing In Internet,7,9,0,25.27255782
+full,later_all,audio,8,Sitting + Watch TV,8,13,0,53.76178481
+full,later_all,audio,9,Standing + Inside,2,2,0,0
+full,later_all,audio,10,Standing + Outside,0,0,0,0
+full,later_all,audio,11,Walking + Indoor,4,6,0,23.45586298
+full,later_all,audio,12,Walking + Outside,8,9,0,5.503534694
+full,later_all,audio,13,Walking + Shopping,2,2,0,0
+full,later_all,audio,14,Walking + Talking,11,15,0,37.72304376
+full,later_all,no_lat,0,Cycling + Exercise,10,17,0,50.28182335
+full,later_all,no_lat,1,Lying + Sleeping,23,40,0,74.11071431
+full,later_all,no_lat,2,Lying + Surfing In Internet,3,3,0,59.06636913
+full,later_all,no_lat,3,Lying + Watching TV,1,2,0,0
+full,later_all,no_lat,4,Running + Exercise,2,4,0,0.3571428571
+full,later_all,no_lat,5,Sitting + In Car,6,8,0,39.01888248
+full,later_all,no_lat,6,Sitting + In Meeting,5,6,0,23.29548003
+full,later_all,no_lat,7,Sitting + Surfing In Internet,7,9,0,57.7152431
+full,later_all,no_lat,8,Sitting + Watch TV,8,13,0,43.07055126
+full,later_all,no_lat,9,Standing + Inside,2,2,0,0
+full,later_all,no_lat,10,Standing + Outside,0,0,0,0
+full,later_all,no_lat,11,Walking + Indoor,4,6,0,13.43272955
+full,later_all,no_lat,12,Walking + Outside,8,9,0,13.10133155
+full,later_all,no_lat,13,Walking + Shopping,2,2,0,0
+full,later_all,no_lat,14,Walking + Talking,11,15,0,46.75739521
+full,later_all,leaf5,0,Cycling + Exercise,10,17,0,53.32036848
+full,later_all,leaf5,1,Lying + Sleeping,23,40,0,71.4563784
+full,later_all,leaf5,2,Lying + Surfing In Internet,3,3,0,45.70999411
+full,later_all,leaf5,3,Lying + Watching TV,1,2,0,0
+full,later_all,leaf5,4,Running + Exercise,2,4,0,0
+full,later_all,leaf5,5,Sitting + In Car,6,8,0,39.71574996
+full,later_all,leaf5,6,Sitting + In Meeting,5,6,0,16.01634693
+full,later_all,leaf5,7,Sitting + Surfing In Internet,7,9,0,51.60158384
+full,later_all,leaf5,8,Sitting + Watch TV,8,13,0,43.79577856
+full,later_all,leaf5,9,Standing + Inside,2,2,0,0
+full,later_all,leaf5,10,Standing + Outside,0,0,0,0
+full,later_all,leaf5,11,Walking + Indoor,4,6,0,49.4285932
+full,later_all,leaf5,12,Walking + Outside,8,9,0,19.03382856
+full,later_all,leaf5,13,Walking + Shopping,2,2,0,0
+full,later_all,leaf5,14,Walking + Talking,11,15,0,47.48003542
+full,later_all,majority,0,Cycling + Exercise,10,17,0,0
+full,later_all,majority,1,Lying + Sleeping,23,40,0,45.45454545
+full,later_all,majority,2,Lying + Surfing In Internet,3,3,0,0
+full,later_all,majority,3,Lying + Watching TV,1,2,0,0
+full,later_all,majority,4,Running + Exercise,2,4,0,0
+full,later_all,majority,5,Sitting + In Car,6,8,0,0
+full,later_all,majority,6,Sitting + In Meeting,5,6,0,0
+full,later_all,majority,7,Sitting + Surfing In Internet,7,9,0,0
+full,later_all,majority,8,Sitting + Watch TV,8,13,0,0
+full,later_all,majority,9,Standing + Inside,2,2,0,0
+full,later_all,majority,10,Standing + Outside,0,0,0,0
+full,later_all,majority,11,Walking + Indoor,4,6,0,0
+full,later_all,majority,12,Walking + Outside,8,9,0,0
+full,later_all,majority,13,Walking + Shopping,2,2,0,0
+full,later_all,majority,14,Walking + Talking,11,15,0,0
+full,new_person,common_g,0,Cycling + Exercise,0,0,0,0
+full,new_person,common_g,1,Lying + Sleeping,1,2,0,93.12137862
+full,new_person,common_g,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,common_g,3,Lying + Watching TV,1,1,0,0
+full,new_person,common_g,4,Running + Exercise,0,0,0,0
+full,new_person,common_g,5,Sitting + In Car,0,0,0,0
+full,new_person,common_g,6,Sitting + In Meeting,3,3,0,31.81127206
+full,new_person,common_g,7,Sitting + Surfing In Internet,1,1,0,23.64141414
+full,new_person,common_g,8,Sitting + Watch TV,0,0,0,0
+full,new_person,common_g,9,Standing + Inside,0,0,0,0
+full,new_person,common_g,10,Standing + Outside,0,0,0,0
+full,new_person,common_g,11,Walking + Indoor,0,0,0,0
+full,new_person,common_g,12,Walking + Outside,0,0,0,0
+full,new_person,common_g,13,Walking + Shopping,0,0,0,0
+full,new_person,common_g,14,Walking + Talking,0,0,0,0
+full,new_person,native,0,Cycling + Exercise,0,0,0,0
+full,new_person,native,1,Lying + Sleeping,1,2,0,94.85414585
+full,new_person,native,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,native,3,Lying + Watching TV,1,1,0,0
+full,new_person,native,4,Running + Exercise,0,0,0,0
+full,new_person,native,5,Sitting + In Car,0,0,0,0
+full,new_person,native,6,Sitting + In Meeting,3,3,0,43.11130536
+full,new_person,native,7,Sitting + Surfing In Internet,1,1,0,17.11598124
+full,new_person,native,8,Sitting + Watch TV,0,0,0,0
+full,new_person,native,9,Standing + Inside,0,0,0,0
+full,new_person,native,10,Standing + Outside,0,0,0,0
+full,new_person,native,11,Walking + Indoor,0,0,0,0
+full,new_person,native,12,Walking + Outside,0,0,0,0
+full,new_person,native,13,Walking + Shopping,0,0,0,0
+full,new_person,native,14,Walking + Talking,0,0,0,0
+full,new_person,shuffle,0,Cycling + Exercise,0,0,0,0
+full,new_person,shuffle,1,Lying + Sleeping,1,2,0,37.04788285
+full,new_person,shuffle,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,shuffle,3,Lying + Watching TV,1,1,0,0
+full,new_person,shuffle,4,Running + Exercise,0,0,0,0
+full,new_person,shuffle,5,Sitting + In Car,0,0,0,0
+full,new_person,shuffle,6,Sitting + In Meeting,3,3,0,10.63111888
+full,new_person,shuffle,7,Sitting + Surfing In Internet,1,1,0,6.02994228
+full,new_person,shuffle,8,Sitting + Watch TV,0,0,0,0
+full,new_person,shuffle,9,Standing + Inside,0,0,0,0
+full,new_person,shuffle,10,Standing + Outside,0,0,0,0
+full,new_person,shuffle,11,Walking + Indoor,0,0,0,0
+full,new_person,shuffle,12,Walking + Outside,0,0,0,0
+full,new_person,shuffle,13,Walking + Shopping,0,0,0,0
+full,new_person,shuffle,14,Walking + Talking,0,0,0,0
+full,new_person,motion,0,Cycling + Exercise,0,0,0,0
+full,new_person,motion,1,Lying + Sleeping,1,2,0,1.428571429
+full,new_person,motion,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,motion,3,Lying + Watching TV,1,1,0,0
+full,new_person,motion,4,Running + Exercise,0,0,0,0
+full,new_person,motion,5,Sitting + In Car,0,0,0,0
+full,new_person,motion,6,Sitting + In Meeting,3,3,0,30.86263736
+full,new_person,motion,7,Sitting + Surfing In Internet,1,1,0,49.14585415
+full,new_person,motion,8,Sitting + Watch TV,0,0,0,0
+full,new_person,motion,9,Standing + Inside,0,0,0,0
+full,new_person,motion,10,Standing + Outside,0,0,0,0
+full,new_person,motion,11,Walking + Indoor,0,0,0,0
+full,new_person,motion,12,Walking + Outside,0,0,0,0
+full,new_person,motion,13,Walking + Shopping,0,0,0,0
+full,new_person,motion,14,Walking + Talking,0,0,0,0
+full,new_person,audio,0,Cycling + Exercise,0,0,0,0
+full,new_person,audio,1,Lying + Sleeping,1,2,0,89.9010989
+full,new_person,audio,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,audio,3,Lying + Watching TV,1,1,0,1.25
+full,new_person,audio,4,Running + Exercise,0,0,0,0
+full,new_person,audio,5,Sitting + In Car,0,0,0,0
+full,new_person,audio,6,Sitting + In Meeting,3,3,0,34.33882784
+full,new_person,audio,7,Sitting + Surfing In Internet,1,1,0,0
+full,new_person,audio,8,Sitting + Watch TV,0,0,0,0
+full,new_person,audio,9,Standing + Inside,0,0,0,0
+full,new_person,audio,10,Standing + Outside,0,0,0,0
+full,new_person,audio,11,Walking + Indoor,0,0,0,0
+full,new_person,audio,12,Walking + Outside,0,0,0,0
+full,new_person,audio,13,Walking + Shopping,0,0,0,0
+full,new_person,audio,14,Walking + Talking,0,0,0,0
+full,new_person,no_lat,0,Cycling + Exercise,0,0,0,0
+full,new_person,no_lat,1,Lying + Sleeping,1,2,0,96.00241425
+full,new_person,no_lat,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,no_lat,3,Lying + Watching TV,1,1,0,0
+full,new_person,no_lat,4,Running + Exercise,0,0,0,0
+full,new_person,no_lat,5,Sitting + In Car,0,0,0,0
+full,new_person,no_lat,6,Sitting + In Meeting,3,3,0,26.66625042
+full,new_person,no_lat,7,Sitting + Surfing In Internet,1,1,0,26.43716006
+full,new_person,no_lat,8,Sitting + Watch TV,0,0,0,0
+full,new_person,no_lat,9,Standing + Inside,0,0,0,0
+full,new_person,no_lat,10,Standing + Outside,0,0,0,0
+full,new_person,no_lat,11,Walking + Indoor,0,0,0,0
+full,new_person,no_lat,12,Walking + Outside,0,0,0,0
+full,new_person,no_lat,13,Walking + Shopping,0,0,0,0
+full,new_person,no_lat,14,Walking + Talking,0,0,0,0
+full,new_person,leaf5,0,Cycling + Exercise,0,0,0,0
+full,new_person,leaf5,1,Lying + Sleeping,1,2,0,62.59307359
+full,new_person,leaf5,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,leaf5,3,Lying + Watching TV,1,1,0,3.5
+full,new_person,leaf5,4,Running + Exercise,0,0,0,0
+full,new_person,leaf5,5,Sitting + In Car,0,0,0,0
+full,new_person,leaf5,6,Sitting + In Meeting,3,3,0,47.26048951
+full,new_person,leaf5,7,Sitting + Surfing In Internet,1,1,0,9.511904762
+full,new_person,leaf5,8,Sitting + Watch TV,0,0,0,0
+full,new_person,leaf5,9,Standing + Inside,0,0,0,0
+full,new_person,leaf5,10,Standing + Outside,0,0,0,0
+full,new_person,leaf5,11,Walking + Indoor,0,0,0,0
+full,new_person,leaf5,12,Walking + Outside,0,0,0,0
+full,new_person,leaf5,13,Walking + Shopping,0,0,0,0
+full,new_person,leaf5,14,Walking + Talking,0,0,0,0
+full,new_person,majority,0,Cycling + Exercise,0,0,0,0
+full,new_person,majority,1,Lying + Sleeping,1,2,0,44.44444444
+full,new_person,majority,2,Lying + Surfing In Internet,0,0,0,0
+full,new_person,majority,3,Lying + Watching TV,1,1,0,0
+full,new_person,majority,4,Running + Exercise,0,0,0,0
+full,new_person,majority,5,Sitting + In Car,0,0,0,0
+full,new_person,majority,6,Sitting + In Meeting,3,3,0,0
+full,new_person,majority,7,Sitting + Surfing In Internet,1,1,0,0
+full,new_person,majority,8,Sitting + Watch TV,0,0,0,0
+full,new_person,majority,9,Standing + Inside,0,0,0,0
+full,new_person,majority,10,Standing + Outside,0,0,0,0
+full,new_person,majority,11,Walking + Indoor,0,0,0,0
+full,new_person,majority,12,Walking + Outside,0,0,0,0
+full,new_person,majority,13,Walking + Shopping,0,0,0,0
+full,new_person,majority,14,Walking + Talking,0,0,0,0
+full,android_all,common_g,0,Cycling + Exercise,5,13,0,57.19685666
+full,android_all,common_g,1,Lying + Sleeping,13,35,0,70.51246839
+full,android_all,common_g,2,Lying + Surfing In Internet,4,10,0,21.23018981
+full,android_all,common_g,3,Lying + Watching TV,3,8,0,5.970737739
+full,android_all,common_g,4,Running + Exercise,1,3,0,0
+full,android_all,common_g,5,Sitting + In Car,3,8,0,39.88016571
+full,android_all,common_g,6,Sitting + In Meeting,7,10,0,27.73807726
+full,android_all,common_g,7,Sitting + Surfing In Internet,11,24,0,41.59878051
+full,android_all,common_g,8,Sitting + Watch TV,7,17,0,43.24550559
+full,android_all,common_g,9,Standing + Inside,1,1,0,0
+full,android_all,common_g,10,Standing + Outside,1,1,0,0
+full,android_all,common_g,11,Walking + Indoor,3,6,0,1.79936006
+full,android_all,common_g,12,Walking + Outside,7,13,0,24.04502735
+full,android_all,common_g,13,Walking + Shopping,2,2,0,0
+full,android_all,common_g,14,Walking + Talking,6,15,0,37.24380002
+full,android_all,native,0,Cycling + Exercise,5,13,0,60.26549907
+full,android_all,native,1,Lying + Sleeping,13,35,0,71.45192249
+full,android_all,native,2,Lying + Surfing In Internet,4,10,0,25.4264223
+full,android_all,native,3,Lying + Watching TV,3,8,0,5.814944005
+full,android_all,native,4,Running + Exercise,1,3,0,1.672494172
+full,android_all,native,5,Sitting + In Car,3,8,0,42.83922905
+full,android_all,native,6,Sitting + In Meeting,7,10,0,34.19871921
+full,android_all,native,7,Sitting + Surfing In Internet,11,24,0,44.15802468
+full,android_all,native,8,Sitting + Watch TV,7,17,0,44.78966229
+full,android_all,native,9,Standing + Inside,1,1,0,0
+full,android_all,native,10,Standing + Outside,1,1,0,0
+full,android_all,native,11,Walking + Indoor,3,6,0,13.19690853
+full,android_all,native,12,Walking + Outside,7,13,0,28.77763013
+full,android_all,native,13,Walking + Shopping,2,2,0,0
+full,android_all,native,14,Walking + Talking,6,15,0,35.90022001
+full,android_all,shuffle,0,Cycling + Exercise,5,13,0,21.62157379
+full,android_all,shuffle,1,Lying + Sleeping,13,35,0,31.5133814
+full,android_all,shuffle,2,Lying + Surfing In Internet,4,10,0,10.70561556
+full,android_all,shuffle,3,Lying + Watching TV,3,8,0,2.097257512
+full,android_all,shuffle,4,Running + Exercise,1,3,0,1.902777778
+full,android_all,shuffle,5,Sitting + In Car,3,8,0,16.68398816
+full,android_all,shuffle,6,Sitting + In Meeting,7,10,0,14.96956121
+full,android_all,shuffle,7,Sitting + Surfing In Internet,11,24,0,29.9687912
+full,android_all,shuffle,8,Sitting + Watch TV,7,17,0,17.21577855
+full,android_all,shuffle,9,Standing + Inside,1,1,0,0
+full,android_all,shuffle,10,Standing + Outside,1,1,0,1
+full,android_all,shuffle,11,Walking + Indoor,3,6,0,2.092578474
+full,android_all,shuffle,12,Walking + Outside,7,13,0,3.615183775
+full,android_all,shuffle,13,Walking + Shopping,2,2,0,0
+full,android_all,shuffle,14,Walking + Talking,6,15,0,19.73304074
+full,android_all,motion,0,Cycling + Exercise,5,13,0,48.97090919
+full,android_all,motion,1,Lying + Sleeping,13,35,0,55.54576294
+full,android_all,motion,2,Lying + Surfing In Internet,4,10,0,14.4415566
+full,android_all,motion,3,Lying + Watching TV,3,8,0,10.84686733
+full,android_all,motion,4,Running + Exercise,1,3,0,0
+full,android_all,motion,5,Sitting + In Car,3,8,0,32.00828603
+full,android_all,motion,6,Sitting + In Meeting,7,10,0,24.31130453
+full,android_all,motion,7,Sitting + Surfing In Internet,11,24,0,33.73342952
+full,android_all,motion,8,Sitting + Watch TV,7,17,0,29.74337945
+full,android_all,motion,9,Standing + Inside,1,1,0,0
+full,android_all,motion,10,Standing + Outside,1,1,0,11.94444444
+full,android_all,motion,11,Walking + Indoor,3,6,0,0
+full,android_all,motion,12,Walking + Outside,7,13,0,9.023671426
+full,android_all,motion,13,Walking + Shopping,2,2,0,0
+full,android_all,motion,14,Walking + Talking,6,15,0,31.41455842
+full,android_all,audio,0,Cycling + Exercise,5,13,0,55.26908919
+full,android_all,audio,1,Lying + Sleeping,13,35,0,67.74299028
+full,android_all,audio,2,Lying + Surfing In Internet,4,10,0,13.8085277
+full,android_all,audio,3,Lying + Watching TV,3,8,0,9.221693122
+full,android_all,audio,4,Running + Exercise,1,3,0,4.664835165
+full,android_all,audio,5,Sitting + In Car,3,8,0,24.3237825
+full,android_all,audio,6,Sitting + In Meeting,7,10,0,44.68244077
+full,android_all,audio,7,Sitting + Surfing In Internet,11,24,0,31.76126761
+full,android_all,audio,8,Sitting + Watch TV,7,17,0,43.8361662
+full,android_all,audio,9,Standing + Inside,1,1,0,0
+full,android_all,audio,10,Standing + Outside,1,1,0,0
+full,android_all,audio,11,Walking + Indoor,3,6,0,5.295830981
+full,android_all,audio,12,Walking + Outside,7,13,0,15.01137149
+full,android_all,audio,13,Walking + Shopping,2,2,0,0
+full,android_all,audio,14,Walking + Talking,6,15,0,34.43424689
+full,android_all,no_lat,0,Cycling + Exercise,5,13,0,57.1450242
+full,android_all,no_lat,1,Lying + Sleeping,13,35,0,70.08554954
+full,android_all,no_lat,2,Lying + Surfing In Internet,4,10,0,20.506838
+full,android_all,no_lat,3,Lying + Watching TV,3,8,0,4.62992502
+full,android_all,no_lat,4,Running + Exercise,1,3,0,0
+full,android_all,no_lat,5,Sitting + In Car,3,8,0,39.1918125
+full,android_all,no_lat,6,Sitting + In Meeting,7,10,0,23.00136096
+full,android_all,no_lat,7,Sitting + Surfing In Internet,11,24,0,41.13900553
+full,android_all,no_lat,8,Sitting + Watch TV,7,17,0,42.19923962
+full,android_all,no_lat,9,Standing + Inside,1,1,0,0
+full,android_all,no_lat,10,Standing + Outside,1,1,0,1
+full,android_all,no_lat,11,Walking + Indoor,3,6,0,1.343873518
+full,android_all,no_lat,12,Walking + Outside,7,13,0,22.86500145
+full,android_all,no_lat,13,Walking + Shopping,2,2,0,0
+full,android_all,no_lat,14,Walking + Talking,6,15,0,37.98471704
+full,android_all,leaf5,0,Cycling + Exercise,5,13,0,59.15448638
+full,android_all,leaf5,1,Lying + Sleeping,13,35,0,74.88912719
+full,android_all,leaf5,2,Lying + Surfing In Internet,4,10,0,31.11225259
+full,android_all,leaf5,3,Lying + Watching TV,3,8,0,15.2935095
+full,android_all,leaf5,4,Running + Exercise,1,3,0,0.9821428571
+full,android_all,leaf5,5,Sitting + In Car,3,8,0,33.23544746
+full,android_all,leaf5,6,Sitting + In Meeting,7,10,0,14.48030792
+full,android_all,leaf5,7,Sitting + Surfing In Internet,11,24,0,46.38255959
+full,android_all,leaf5,8,Sitting + Watch TV,7,17,0,43.72729793
+full,android_all,leaf5,9,Standing + Inside,1,1,0,0
+full,android_all,leaf5,10,Standing + Outside,1,1,0,1.672619048
+full,android_all,leaf5,11,Walking + Indoor,3,6,0,18.08547297
+full,android_all,leaf5,12,Walking + Outside,7,13,0,26.49581523
+full,android_all,leaf5,13,Walking + Shopping,2,2,0,2.142857143
+full,android_all,leaf5,14,Walking + Talking,6,15,0,39.51991531
+full,android_all,majority,0,Cycling + Exercise,5,13,0,0
+full,android_all,majority,1,Lying + Sleeping,13,35,0,34.82587065
+full,android_all,majority,2,Lying + Surfing In Internet,4,10,0,0
+full,android_all,majority,3,Lying + Watching TV,3,8,0,0
+full,android_all,majority,4,Running + Exercise,1,3,0,0
+full,android_all,majority,5,Sitting + In Car,3,8,0,0
+full,android_all,majority,6,Sitting + In Meeting,7,10,0,0
+full,android_all,majority,7,Sitting + Surfing In Internet,11,24,0,0
+full,android_all,majority,8,Sitting + Watch TV,7,17,0,0
+full,android_all,majority,9,Standing + Inside,1,1,0,0
+full,android_all,majority,10,Standing + Outside,1,1,0,0
+full,android_all,majority,11,Walking + Indoor,3,6,0,0
+full,android_all,majority,12,Walking + Outside,7,13,0,0
+full,android_all,majority,13,Walking + Shopping,2,2,0,0
+full,android_all,majority,14,Walking + Talking,6,15,0,0
+full,android_seen,common_g,0,Cycling + Exercise,5,13,0,57.33642718
+full,android_seen,common_g,1,Lying + Sleeping,12,34,0,74.09737122
+full,android_seen,common_g,2,Lying + Surfing In Internet,4,10,0,21.23018981
+full,android_seen,common_g,3,Lying + Watching TV,2,6,0,7.409457169
+full,android_seen,common_g,4,Running + Exercise,1,3,0,0
+full,android_seen,common_g,5,Sitting + In Car,2,6,0,41.77770125
+full,android_seen,common_g,6,Sitting + In Meeting,4,7,0,34.32465398
+full,android_seen,common_g,7,Sitting + Surfing In Internet,8,21,0,46.80962409
+full,android_seen,common_g,8,Sitting + Watch TV,6,16,0,45.99826183
+full,android_seen,common_g,9,Standing + Inside,1,1,0,0
+full,android_seen,common_g,10,Standing + Outside,0,0,0,0
+full,android_seen,common_g,11,Walking + Indoor,2,5,0,2.080409357
+full,android_seen,common_g,12,Walking + Outside,3,7,0,34.61358405
+full,android_seen,common_g,13,Walking + Shopping,0,0,0,0
+full,android_seen,common_g,14,Walking + Talking,6,15,0,42.11252059
+full,android_seen,native,0,Cycling + Exercise,5,13,0,60.60837732
+full,android_seen,native,1,Lying + Sleeping,12,34,0,75.05742719
+full,android_seen,native,2,Lying + Surfing In Internet,4,10,0,25.44580215
+full,android_seen,native,3,Lying + Watching TV,2,6,0,7.171470187
+full,android_seen,native,4,Running + Exercise,1,3,0,1.672494172
+full,android_seen,native,5,Sitting + In Car,2,6,0,45.05062396
+full,android_seen,native,6,Sitting + In Meeting,4,7,0,41.05324407
+full,android_seen,native,7,Sitting + Surfing In Internet,8,21,0,49.71246923
+full,android_seen,native,8,Sitting + Watch TV,6,16,0,47.94281682
+full,android_seen,native,9,Standing + Inside,1,1,0,0
+full,android_seen,native,10,Standing + Outside,0,0,0,0
+full,android_seen,native,11,Walking + Indoor,2,5,0,15.31192593
+full,android_seen,native,12,Walking + Outside,3,7,0,41.10422397
+full,android_seen,native,13,Walking + Shopping,0,0,0,0
+full,android_seen,native,14,Walking + Talking,6,15,0,40.66660291
+full,android_seen,shuffle,0,Cycling + Exercise,5,13,0,22.22264539
+full,android_seen,shuffle,1,Lying + Sleeping,12,34,0,34.01600792
+full,android_seen,shuffle,2,Lying + Surfing In Internet,4,10,0,11.14912904
+full,android_seen,shuffle,3,Lying + Watching TV,2,6,0,2.602318361
+full,android_seen,shuffle,4,Running + Exercise,1,3,0,1.940656566
+full,android_seen,shuffle,5,Sitting + In Car,2,6,0,16.36009092
+full,android_seen,shuffle,6,Sitting + In Meeting,4,7,0,14.44457796
+full,android_seen,shuffle,7,Sitting + Surfing In Internet,8,21,0,32.97000524
+full,android_seen,shuffle,8,Sitting + Watch TV,6,16,0,18.89118837
+full,android_seen,shuffle,9,Standing + Inside,1,1,0,0
+full,android_seen,shuffle,10,Standing + Outside,0,0,0,0
+full,android_seen,shuffle,11,Walking + Indoor,2,5,0,2.399914188
+full,android_seen,shuffle,12,Walking + Outside,3,7,0,5.201220455
+full,android_seen,shuffle,13,Walking + Shopping,0,0,0,0
+full,android_seen,shuffle,14,Walking + Talking,6,15,0,20.99580433
+full,android_seen,motion,0,Cycling + Exercise,5,13,0,50.73497823
+full,android_seen,motion,1,Lying + Sleeping,12,34,0,60.12072514
+full,android_seen,motion,2,Lying + Surfing In Internet,4,10,0,14.4415566
+full,android_seen,motion,3,Lying + Watching TV,2,6,0,13.27049558
+full,android_seen,motion,4,Running + Exercise,1,3,0,0
+full,android_seen,motion,5,Sitting + In Car,2,6,0,33.62665189
+full,android_seen,motion,6,Sitting + In Meeting,4,7,0,31.8664408
+full,android_seen,motion,7,Sitting + Surfing In Internet,8,21,0,38.48949219
+full,android_seen,motion,8,Sitting + Watch TV,6,16,0,31.37644514
+full,android_seen,motion,9,Standing + Inside,1,1,0,0
+full,android_seen,motion,10,Standing + Outside,0,0,0,0
+full,android_seen,motion,11,Walking + Indoor,2,5,0,0
+full,android_seen,motion,12,Walking + Outside,3,7,0,12.98621464
+full,android_seen,motion,13,Walking + Shopping,0,0,0,0
+full,android_seen,motion,14,Walking + Talking,6,15,0,35.8384672
+full,android_seen,audio,0,Cycling + Exercise,5,13,0,57.82118872
+full,android_seen,audio,1,Lying + Sleeping,12,34,0,70.12986783
+full,android_seen,audio,2,Lying + Surfing In Internet,4,10,0,14.14582365
+full,android_seen,audio,3,Lying + Watching TV,2,6,0,12.05194805
+full,android_seen,audio,4,Running + Exercise,1,3,0,4.664835165
+full,android_seen,audio,5,Sitting + In Car,2,6,0,16.00219175
+full,android_seen,audio,6,Sitting + In Meeting,4,7,0,50.17003172
+full,android_seen,audio,7,Sitting + Surfing In Internet,8,21,0,34.0517155
+full,android_seen,audio,8,Sitting + Watch TV,6,16,0,47.7095082
+full,android_seen,audio,9,Standing + Inside,1,1,0,0
+full,android_seen,audio,10,Standing + Outside,0,0,0,0
+full,android_seen,audio,11,Walking + Indoor,2,5,0,6.190930758
+full,android_seen,audio,12,Walking + Outside,3,7,0,20.35739153
+full,android_seen,audio,13,Walking + Shopping,0,0,0,0
+full,android_seen,audio,14,Walking + Talking,6,15,0,38.24531622
+full,android_seen,no_lat,0,Cycling + Exercise,5,13,0,57.30003312
+full,android_seen,no_lat,1,Lying + Sleeping,12,34,0,73.67339404
+full,android_seen,no_lat,2,Lying + Surfing In Internet,4,10,0,20.506838
+full,android_seen,no_lat,3,Lying + Watching TV,2,6,0,5.730522979
+full,android_seen,no_lat,4,Running + Exercise,1,3,0,0
+full,android_seen,no_lat,5,Sitting + In Car,2,6,0,40.9716258
+full,android_seen,no_lat,6,Sitting + In Meeting,4,7,0,28.76742977
+full,android_seen,no_lat,7,Sitting + Surfing In Internet,8,21,0,46.38891595
+full,android_seen,no_lat,8,Sitting + Watch TV,6,16,0,44.72642014
+full,android_seen,no_lat,9,Standing + Inside,1,1,0,0
+full,android_seen,no_lat,10,Standing + Outside,0,0,0,0
+full,android_seen,no_lat,11,Walking + Indoor,2,5,0,1.552631579
+full,android_seen,no_lat,12,Walking + Outside,3,7,0,33.13793663
+full,android_seen,no_lat,13,Walking + Shopping,0,0,0,0
+full,android_seen,no_lat,14,Walking + Talking,6,15,0,42.79275292
+full,android_seen,leaf5,0,Cycling + Exercise,5,13,0,59.36345068
+full,android_seen,leaf5,1,Lying + Sleeping,12,34,0,79.16338499
+full,android_seen,leaf5,2,Lying + Surfing In Internet,4,10,0,31.71704454
+full,android_seen,leaf5,3,Lying + Watching TV,2,6,0,17.87401228
+full,android_seen,leaf5,4,Running + Exercise,1,3,0,1.071428571
+full,android_seen,leaf5,5,Sitting + In Car,2,6,0,33.05215823
+full,android_seen,leaf5,6,Sitting + In Meeting,4,7,0,19.79939696
+full,android_seen,leaf5,7,Sitting + Surfing In Internet,8,21,0,51.92458592
+full,android_seen,leaf5,8,Sitting + Watch TV,6,16,0,45.73526788
+full,android_seen,leaf5,9,Standing + Inside,1,1,0,0
+full,android_seen,leaf5,10,Standing + Outside,0,0,0,0
+full,android_seen,leaf5,11,Walking + Indoor,2,5,0,20.80173952
+full,android_seen,leaf5,12,Walking + Outside,3,7,0,37.06733476
+full,android_seen,leaf5,13,Walking + Shopping,0,0,0,0
+full,android_seen,leaf5,14,Walking + Talking,6,15,0,44.29456394
+full,android_seen,majority,0,Cycling + Exercise,5,13,0,0
+full,android_seen,majority,1,Lying + Sleeping,12,34,0,38.20224719
+full,android_seen,majority,2,Lying + Surfing In Internet,4,10,0,0
+full,android_seen,majority,3,Lying + Watching TV,2,6,0,0
+full,android_seen,majority,4,Running + Exercise,1,3,0,0
+full,android_seen,majority,5,Sitting + In Car,2,6,0,0
+full,android_seen,majority,6,Sitting + In Meeting,4,7,0,0
+full,android_seen,majority,7,Sitting + Surfing In Internet,8,21,0,0
+full,android_seen,majority,8,Sitting + Watch TV,6,16,0,0
+full,android_seen,majority,9,Standing + Inside,1,1,0,0
+full,android_seen,majority,10,Standing + Outside,0,0,0,0
+full,android_seen,majority,11,Walking + Indoor,2,5,0,0
+full,android_seen,majority,12,Walking + Outside,3,7,0,0
+full,android_seen,majority,13,Walking + Shopping,0,0,0,0
+full,android_seen,majority,14,Walking + Talking,6,15,0,0
+full,android_new_pair,common_g,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,common_g,1,Lying + Sleeping,1,1,0,28.19895539
+full,android_new_pair,common_g,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,common_g,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,common_g,4,Running + Exercise,0,0,0,0
+full,android_new_pair,common_g,5,Sitting + In Car,1,2,0,33.05691004
+full,android_new_pair,common_g,6,Sitting + In Meeting,3,3,0,8.791208791
+full,android_new_pair,common_g,7,Sitting + Surfing In Internet,3,3,0,10.59166487
+full,android_new_pair,common_g,8,Sitting + Watch TV,1,1,0,23.1766088
+full,android_new_pair,common_g,9,Standing + Inside,0,0,0,0
+full,android_new_pair,common_g,10,Standing + Outside,1,1,0,0
+full,android_new_pair,common_g,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,common_g,12,Walking + Outside,4,6,0,0.2631578947
+full,android_new_pair,common_g,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,common_g,14,Walking + Talking,0,0,0,0
+full,android_new_pair,native,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,native,1,Lying + Sleeping,1,1,0,28.60420146
+full,android_new_pair,native,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,native,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,native,4,Running + Exercise,0,0,0,0
+full,android_new_pair,native,5,Sitting + In Car,1,2,0,35.50836296
+full,android_new_pair,native,6,Sitting + In Meeting,3,3,0,13.67582418
+full,android_new_pair,native,7,Sitting + Surfing In Internet,3,3,0,10.89216797
+full,android_new_pair,native,8,Sitting + Watch TV,1,1,0,20.66884736
+full,android_new_pair,native,9,Standing + Inside,0,0,0,0
+full,android_new_pair,native,10,Standing + Outside,1,1,0,0
+full,android_new_pair,native,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,native,12,Walking + Outside,4,6,0,0.2631578947
+full,android_new_pair,native,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,native,14,Walking + Talking,0,0,0,0
+full,android_new_pair,shuffle,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,shuffle,1,Lying + Sleeping,1,1,0,13.20105423
+full,android_new_pair,shuffle,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,shuffle,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,shuffle,4,Running + Exercise,0,0,0,0
+full,android_new_pair,shuffle,5,Sitting + In Car,1,2,0,16.37586463
+full,android_new_pair,shuffle,6,Sitting + In Meeting,3,3,0,15.38809516
+full,android_new_pair,shuffle,7,Sitting + Surfing In Internet,3,3,0,4.719874488
+full,android_new_pair,shuffle,8,Sitting + Watch TV,1,1,0,3.811047505
+full,android_new_pair,shuffle,9,Standing + Inside,0,0,0,0
+full,android_new_pair,shuffle,10,Standing + Outside,1,1,0,1.25
+full,android_new_pair,shuffle,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,shuffle,12,Walking + Outside,4,6,0,0.5263157895
+full,android_new_pair,shuffle,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,shuffle,14,Walking + Talking,0,0,0,0
+full,android_new_pair,motion,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,motion,1,Lying + Sleeping,1,1,0,19.68432508
+full,android_new_pair,motion,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,motion,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,motion,4,Running + Exercise,0,0,0,0
+full,android_new_pair,motion,5,Sitting + In Car,1,2,0,23.34174159
+full,android_new_pair,motion,6,Sitting + In Meeting,3,3,0,0.3846153846
+full,android_new_pair,motion,7,Sitting + Surfing In Internet,3,3,0,3.4375
+full,android_new_pair,motion,8,Sitting + Watch TV,1,1,0,6.398989899
+full,android_new_pair,motion,9,Standing + Inside,0,0,0,0
+full,android_new_pair,motion,10,Standing + Outside,1,1,0,19.5
+full,android_new_pair,motion,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,motion,12,Walking + Outside,4,6,0,0.5131578947
+full,android_new_pair,motion,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,motion,14,Walking + Talking,0,0,0,0
+full,android_new_pair,audio,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,audio,1,Lying + Sleeping,1,1,0,33.19789363
+full,android_new_pair,audio,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,audio,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,audio,4,Running + Exercise,0,0,0,0
+full,android_new_pair,audio,5,Sitting + In Car,1,2,0,46.19461582
+full,android_new_pair,audio,6,Sitting + In Meeting,3,3,0,23.62529178
+full,android_new_pair,audio,7,Sitting + Surfing In Internet,3,3,0,19.39203736
+full,android_new_pair,audio,8,Sitting + Watch TV,1,1,0,12.25300761
+full,android_new_pair,audio,9,Standing + Inside,0,0,0,0
+full,android_new_pair,audio,10,Standing + Outside,1,1,0,0
+full,android_new_pair,audio,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,audio,12,Walking + Outside,4,6,0,1.92965368
+full,android_new_pair,audio,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,audio,14,Walking + Talking,0,0,0,0
+full,android_new_pair,no_lat,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,no_lat,1,Lying + Sleeping,1,1,0,27.95015528
+full,android_new_pair,no_lat,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,no_lat,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,no_lat,4,Running + Exercise,0,0,0,0
+full,android_new_pair,no_lat,5,Sitting + In Car,1,2,0,32.77736621
+full,android_new_pair,no_lat,6,Sitting + In Meeting,3,3,0,6.813186813
+full,android_new_pair,no_lat,7,Sitting + Surfing In Internet,3,3,0,9.927812792
+full,android_new_pair,no_lat,8,Sitting + Watch TV,1,1,0,23.37020554
+full,android_new_pair,no_lat,9,Standing + Inside,0,0,0,0
+full,android_new_pair,no_lat,10,Standing + Outside,1,1,0,1.25
+full,android_new_pair,no_lat,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,no_lat,12,Walking + Outside,4,6,0,0
+full,android_new_pair,no_lat,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,no_lat,14,Walking + Talking,0,0,0,0
+full,android_new_pair,leaf5,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,leaf5,1,Lying + Sleeping,1,1,0,28.20300752
+full,android_new_pair,leaf5,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,leaf5,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,leaf5,4,Running + Exercise,0,0,0,0
+full,android_new_pair,leaf5,5,Sitting + In Car,1,2,0,33.89292164
+full,android_new_pair,leaf5,6,Sitting + In Meeting,3,3,0,0.3846153846
+full,android_new_pair,leaf5,7,Sitting + Surfing In Internet,3,3,0,3.585393773
+full,android_new_pair,leaf5,8,Sitting + Watch TV,1,1,0,29.89551084
+full,android_new_pair,leaf5,9,Standing + Inside,0,0,0,0
+full,android_new_pair,leaf5,10,Standing + Outside,1,1,0,6.25
+full,android_new_pair,leaf5,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,leaf5,12,Walking + Outside,4,6,0,3.293233083
+full,android_new_pair,leaf5,13,Walking + Shopping,2,2,0,2.142857143
+full,android_new_pair,leaf5,14,Walking + Talking,0,0,0,0
+full,android_new_pair,majority,0,Cycling + Exercise,0,0,0,0
+full,android_new_pair,majority,1,Lying + Sleeping,1,1,0,8.695652174
+full,android_new_pair,majority,2,Lying + Surfing In Internet,0,0,0,0
+full,android_new_pair,majority,3,Lying + Watching TV,1,2,0,0
+full,android_new_pair,majority,4,Running + Exercise,0,0,0,0
+full,android_new_pair,majority,5,Sitting + In Car,1,2,0,0
+full,android_new_pair,majority,6,Sitting + In Meeting,3,3,0,0
+full,android_new_pair,majority,7,Sitting + Surfing In Internet,3,3,0,0
+full,android_new_pair,majority,8,Sitting + Watch TV,1,1,0,0
+full,android_new_pair,majority,9,Standing + Inside,0,0,0,0
+full,android_new_pair,majority,10,Standing + Outside,1,1,0,0
+full,android_new_pair,majority,11,Walking + Indoor,1,1,0,0
+full,android_new_pair,majority,12,Walking + Outside,4,6,0,0
+full,android_new_pair,majority,13,Walking + Shopping,2,2,0,0
+full,android_new_pair,majority,14,Walking + Talking,0,0,0,0
+full,iphone_all,common_g,0,Cycling + Exercise,10,25,0,38.6935076
+full,iphone_all,common_g,1,Lying + Sleeping,23,59,0,67.7410299
+full,iphone_all,common_g,2,Lying + Surfing In Internet,3,4,0,51.56337569
+full,iphone_all,common_g,3,Lying + Watching TV,5,5,0,10.95277716
+full,iphone_all,common_g,4,Running + Exercise,4,5,0,0
+full,iphone_all,common_g,5,Sitting + In Car,13,33,0,48.92832016
+full,iphone_all,common_g,6,Sitting + In Meeting,9,16,0,40.06336606
+full,iphone_all,common_g,7,Sitting + Surfing In Internet,8,18,0,15.99633619
+full,iphone_all,common_g,8,Sitting + Watch TV,7,17,0,24.61987002
+full,iphone_all,common_g,9,Standing + Inside,5,9,0,7.643191179
+full,iphone_all,common_g,10,Standing + Outside,2,3,0,0
+full,iphone_all,common_g,11,Walking + Indoor,3,5,0,18.07515111
+full,iphone_all,common_g,12,Walking + Outside,8,19,0,19.83266257
+full,iphone_all,common_g,13,Walking + Shopping,3,5,0,0
+full,iphone_all,common_g,14,Walking + Talking,11,23,0,26.94667059
+full,iphone_all,native,0,Cycling + Exercise,10,25,0,41.86457381
+full,iphone_all,native,1,Lying + Sleeping,23,59,0,68.61783662
+full,iphone_all,native,2,Lying + Surfing In Internet,3,4,0,49.03515571
+full,iphone_all,native,3,Lying + Watching TV,5,5,0,13.67470704
+full,iphone_all,native,4,Running + Exercise,4,5,0,0
+full,iphone_all,native,5,Sitting + In Car,13,33,0,48.75410807
+full,iphone_all,native,6,Sitting + In Meeting,9,16,0,44.10235853
+full,iphone_all,native,7,Sitting + Surfing In Internet,8,18,0,16.77186373
+full,iphone_all,native,8,Sitting + Watch TV,7,17,0,27.16370027
+full,iphone_all,native,9,Standing + Inside,5,9,0,4.928252606
+full,iphone_all,native,10,Standing + Outside,2,3,0,0
+full,iphone_all,native,11,Walking + Indoor,3,5,0,24.16963197
+full,iphone_all,native,12,Walking + Outside,8,19,0,20.6509443
+full,iphone_all,native,13,Walking + Shopping,3,5,0,0
+full,iphone_all,native,14,Walking + Talking,11,23,0,24.48659287
+full,iphone_all,shuffle,0,Cycling + Exercise,10,25,0,18.38882627
+full,iphone_all,shuffle,1,Lying + Sleeping,23,59,0,39.5668364
+full,iphone_all,shuffle,2,Lying + Surfing In Internet,3,4,0,2.486462368
+full,iphone_all,shuffle,3,Lying + Watching TV,5,5,0,0.961143695
+full,iphone_all,shuffle,4,Running + Exercise,4,5,0,0.625
+full,iphone_all,shuffle,5,Sitting + In Car,13,33,0,21.56185521
+full,iphone_all,shuffle,6,Sitting + In Meeting,9,16,0,18.98928016
+full,iphone_all,shuffle,7,Sitting + Surfing In Internet,8,18,0,4.983608593
+full,iphone_all,shuffle,8,Sitting + Watch TV,7,17,0,8.957647969
+full,iphone_all,shuffle,9,Standing + Inside,5,9,0,2.287699033
+full,iphone_all,shuffle,10,Standing + Outside,2,3,0,0
+full,iphone_all,shuffle,11,Walking + Indoor,3,5,0,8.91487859
+full,iphone_all,shuffle,12,Walking + Outside,8,19,0,6.44694294
+full,iphone_all,shuffle,13,Walking + Shopping,3,5,0,0
+full,iphone_all,shuffle,14,Walking + Talking,11,23,0,8.886683946
+full,iphone_all,motion,0,Cycling + Exercise,10,25,0,33.57180522
+full,iphone_all,motion,1,Lying + Sleeping,23,59,0,52.22711233
+full,iphone_all,motion,2,Lying + Surfing In Internet,3,4,0,18.93551569
+full,iphone_all,motion,3,Lying + Watching TV,5,5,0,3.553921569
+full,iphone_all,motion,4,Running + Exercise,4,5,0,27.22855928
+full,iphone_all,motion,5,Sitting + In Car,13,33,0,48.33753549
+full,iphone_all,motion,6,Sitting + In Meeting,9,16,0,22.16913776
+full,iphone_all,motion,7,Sitting + Surfing In Internet,8,18,0,11.36760599
+full,iphone_all,motion,8,Sitting + Watch TV,7,17,0,16.20967285
+full,iphone_all,motion,9,Standing + Inside,5,9,0,12.10220922
+full,iphone_all,motion,10,Standing + Outside,2,3,0,0
+full,iphone_all,motion,11,Walking + Indoor,3,5,0,4.390994002
+full,iphone_all,motion,12,Walking + Outside,8,19,0,20.29262455
+full,iphone_all,motion,13,Walking + Shopping,3,5,0,0
+full,iphone_all,motion,14,Walking + Talking,11,23,0,27.13664669
+full,iphone_all,audio,0,Cycling + Exercise,10,25,0,41.46922011
+full,iphone_all,audio,1,Lying + Sleeping,23,59,0,68.47060264
+full,iphone_all,audio,2,Lying + Surfing In Internet,3,4,0,25.78925944
+full,iphone_all,audio,3,Lying + Watching TV,5,5,0,3.849447372
+full,iphone_all,audio,4,Running + Exercise,4,5,0,0
+full,iphone_all,audio,5,Sitting + In Car,13,33,0,41.45399235
+full,iphone_all,audio,6,Sitting + In Meeting,9,16,0,38.25893163
+full,iphone_all,audio,7,Sitting + Surfing In Internet,8,18,0,19.149417
+full,iphone_all,audio,8,Sitting + Watch TV,7,17,0,34.10531659
+full,iphone_all,audio,9,Standing + Inside,5,9,0,0
+full,iphone_all,audio,10,Standing + Outside,2,3,0,0
+full,iphone_all,audio,11,Walking + Indoor,3,5,0,22.74699002
+full,iphone_all,audio,12,Walking + Outside,8,19,0,13.00931207
+full,iphone_all,audio,13,Walking + Shopping,3,5,0,0
+full,iphone_all,audio,14,Walking + Talking,11,23,0,15.59822145
+full,iphone_all,no_lat,0,Cycling + Exercise,10,25,0,39.07353327
+full,iphone_all,no_lat,1,Lying + Sleeping,23,59,0,67.39990562
+full,iphone_all,no_lat,2,Lying + Surfing In Internet,3,4,0,49.23834292
+full,iphone_all,no_lat,3,Lying + Watching TV,5,5,0,7.887248759
+full,iphone_all,no_lat,4,Running + Exercise,4,5,0,0.1785714286
+full,iphone_all,no_lat,5,Sitting + In Car,13,33,0,48.49506559
+full,iphone_all,no_lat,6,Sitting + In Meeting,9,16,0,39.12686835
+full,iphone_all,no_lat,7,Sitting + Surfing In Internet,8,18,0,16.49293149
+full,iphone_all,no_lat,8,Sitting + Watch TV,7,17,0,21.68162597
+full,iphone_all,no_lat,9,Standing + Inside,5,9,0,12.3230236
+full,iphone_all,no_lat,10,Standing + Outside,2,3,0,0
+full,iphone_all,no_lat,11,Walking + Indoor,3,5,0,14.49754902
+full,iphone_all,no_lat,12,Walking + Outside,8,19,0,19.07450429
+full,iphone_all,no_lat,13,Walking + Shopping,3,5,0,0
+full,iphone_all,no_lat,14,Walking + Talking,11,23,0,26.76207707
+full,iphone_all,leaf5,0,Cycling + Exercise,10,25,0,41.31418048
+full,iphone_all,leaf5,1,Lying + Sleeping,23,59,0,62.30189975
+full,iphone_all,leaf5,2,Lying + Surfing In Internet,3,4,0,30.5999039
+full,iphone_all,leaf5,3,Lying + Watching TV,5,5,0,19.48970885
+full,iphone_all,leaf5,4,Running + Exercise,4,5,0,0
+full,iphone_all,leaf5,5,Sitting + In Car,13,33,0,48.25610068
+full,iphone_all,leaf5,6,Sitting + In Meeting,9,16,0,38.59223695
+full,iphone_all,leaf5,7,Sitting + Surfing In Internet,8,18,0,16.37047754
+full,iphone_all,leaf5,8,Sitting + Watch TV,7,17,0,16.2197996
+full,iphone_all,leaf5,9,Standing + Inside,5,9,0,9.062617845
+full,iphone_all,leaf5,10,Standing + Outside,2,3,0,0
+full,iphone_all,leaf5,11,Walking + Indoor,3,5,0,37.5058686
+full,iphone_all,leaf5,12,Walking + Outside,8,19,0,21.48635535
+full,iphone_all,leaf5,13,Walking + Shopping,3,5,0,0
+full,iphone_all,leaf5,14,Walking + Talking,11,23,0,24.39065135
+full,iphone_all,majority,0,Cycling + Exercise,10,25,0,0
+full,iphone_all,majority,1,Lying + Sleeping,23,59,0,38.68852459
+full,iphone_all,majority,2,Lying + Surfing In Internet,3,4,0,0
+full,iphone_all,majority,3,Lying + Watching TV,5,5,0,0
+full,iphone_all,majority,4,Running + Exercise,4,5,0,0
+full,iphone_all,majority,5,Sitting + In Car,13,33,0,0
+full,iphone_all,majority,6,Sitting + In Meeting,9,16,0,0
+full,iphone_all,majority,7,Sitting + Surfing In Internet,8,18,0,0
+full,iphone_all,majority,8,Sitting + Watch TV,7,17,0,0
+full,iphone_all,majority,9,Standing + Inside,5,9,0,0
+full,iphone_all,majority,10,Standing + Outside,2,3,0,0
+full,iphone_all,majority,11,Walking + Indoor,3,5,0,0
+full,iphone_all,majority,12,Walking + Outside,8,19,0,0
+full,iphone_all,majority,13,Walking + Shopping,3,5,0,0
+full,iphone_all,majority,14,Walking + Talking,11,23,0,0
+full,iphone_seen,common_g,0,Cycling + Exercise,8,22,0,42.5815239
+full,iphone_seen,common_g,1,Lying + Sleeping,23,59,0,69.935982
+full,iphone_seen,common_g,2,Lying + Surfing In Internet,2,3,0,40.36292324
+full,iphone_seen,common_g,3,Lying + Watching TV,2,2,0,21.74080087
+full,iphone_seen,common_g,4,Running + Exercise,0,0,0,0
+full,iphone_seen,common_g,5,Sitting + In Car,11,30,0,54.05602125
+full,iphone_seen,common_g,6,Sitting + In Meeting,6,11,0,34.7803997
+full,iphone_seen,common_g,7,Sitting + Surfing In Internet,6,16,0,19.22110428
+full,iphone_seen,common_g,8,Sitting + Watch TV,7,17,0,26.60681453
+full,iphone_seen,common_g,9,Standing + Inside,2,4,0,0
+full,iphone_seen,common_g,10,Standing + Outside,0,0,0,0
+full,iphone_seen,common_g,11,Walking + Indoor,1,3,0,24.42540793
+full,iphone_seen,common_g,12,Walking + Outside,6,17,0,25.09793042
+full,iphone_seen,common_g,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,common_g,14,Walking + Talking,7,16,0,33.88373141
+full,iphone_seen,native,0,Cycling + Exercise,8,22,0,47.43092531
+full,iphone_seen,native,1,Lying + Sleeping,23,59,0,71.45805496
+full,iphone_seen,native,2,Lying + Surfing In Internet,2,3,0,40.89584841
+full,iphone_seen,native,3,Lying + Watching TV,2,2,0,26.3258547
+full,iphone_seen,native,4,Running + Exercise,0,0,0,0
+full,iphone_seen,native,5,Sitting + In Car,11,30,0,53.76988169
+full,iphone_seen,native,6,Sitting + In Meeting,6,11,0,39.70492967
+full,iphone_seen,native,7,Sitting + Surfing In Internet,6,16,0,20.16789599
+full,iphone_seen,native,8,Sitting + Watch TV,7,17,0,29.12992687
+full,iphone_seen,native,9,Standing + Inside,2,4,0,0
+full,iphone_seen,native,10,Standing + Outside,0,0,0,0
+full,iphone_seen,native,11,Walking + Indoor,1,3,0,34.49991675
+full,iphone_seen,native,12,Walking + Outside,6,17,0,25.78240199
+full,iphone_seen,native,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,native,14,Walking + Talking,7,16,0,30.77099326
+full,iphone_seen,shuffle,0,Cycling + Exercise,8,22,0,20.72839201
+full,iphone_seen,shuffle,1,Lying + Sleeping,23,59,0,44.46247606
+full,iphone_seen,shuffle,2,Lying + Surfing In Internet,2,3,0,1.461489899
+full,iphone_seen,shuffle,3,Lying + Watching TV,2,2,0,0.6346153846
+full,iphone_seen,shuffle,4,Running + Exercise,0,0,0,0
+full,iphone_seen,shuffle,5,Sitting + In Car,11,30,0,23.46601766
+full,iphone_seen,shuffle,6,Sitting + In Meeting,6,11,0,16.15239922
+full,iphone_seen,shuffle,7,Sitting + Surfing In Internet,6,16,0,5.649936965
+full,iphone_seen,shuffle,8,Sitting + Watch TV,7,17,0,9.565021021
+full,iphone_seen,shuffle,9,Standing + Inside,2,4,0,1.63997114
+full,iphone_seen,shuffle,10,Standing + Outside,0,0,0,0
+full,iphone_seen,shuffle,11,Walking + Indoor,1,3,0,11.08437518
+full,iphone_seen,shuffle,12,Walking + Outside,6,17,0,7.718542752
+full,iphone_seen,shuffle,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,shuffle,14,Walking + Talking,7,16,0,9.683471961
+full,iphone_seen,motion,0,Cycling + Exercise,8,22,0,35.14568945
+full,iphone_seen,motion,1,Lying + Sleeping,23,59,0,54.88305272
+full,iphone_seen,motion,2,Lying + Surfing In Internet,2,3,0,2.356617647
+full,iphone_seen,motion,3,Lying + Watching TV,2,2,0,7.648809524
+full,iphone_seen,motion,4,Running + Exercise,0,0,0,0
+full,iphone_seen,motion,5,Sitting + In Car,11,30,0,52.99789682
+full,iphone_seen,motion,6,Sitting + In Meeting,6,11,0,18.7296534
+full,iphone_seen,motion,7,Sitting + Surfing In Internet,6,16,0,13.43238019
+full,iphone_seen,motion,8,Sitting + Watch TV,7,17,0,16.73833097
+full,iphone_seen,motion,9,Standing + Inside,2,4,0,3.653568209
+full,iphone_seen,motion,10,Standing + Outside,0,0,0,0
+full,iphone_seen,motion,11,Walking + Indoor,1,3,0,5.915334665
+full,iphone_seen,motion,12,Walking + Outside,6,17,0,25.18866204
+full,iphone_seen,motion,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,motion,14,Walking + Talking,7,16,0,29.31047591
+full,iphone_seen,audio,0,Cycling + Exercise,8,22,0,46.01268648
+full,iphone_seen,audio,1,Lying + Sleeping,23,59,0,70.88494982
+full,iphone_seen,audio,2,Lying + Surfing In Internet,2,3,0,24.6909499
+full,iphone_seen,audio,3,Lying + Watching TV,2,2,0,6.358953546
+full,iphone_seen,audio,4,Running + Exercise,0,0,0,0
+full,iphone_seen,audio,5,Sitting + In Car,11,30,0,46.46388324
+full,iphone_seen,audio,6,Sitting + In Meeting,6,11,0,30.22169866
+full,iphone_seen,audio,7,Sitting + Surfing In Internet,6,16,0,22.70070767
+full,iphone_seen,audio,8,Sitting + Watch TV,7,17,0,38.78467675
+full,iphone_seen,audio,9,Standing + Inside,2,4,0,0
+full,iphone_seen,audio,10,Standing + Outside,0,0,0,0
+full,iphone_seen,audio,11,Walking + Indoor,1,3,0,33.57892108
+full,iphone_seen,audio,12,Walking + Outside,6,17,0,15.85766054
+full,iphone_seen,audio,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,audio,14,Walking + Talking,7,16,0,17.46942843
+full,iphone_seen,no_lat,0,Cycling + Exercise,8,22,0,43.38976721
+full,iphone_seen,no_lat,1,Lying + Sleeping,23,59,0,69.58549758
+full,iphone_seen,no_lat,2,Lying + Surfing In Internet,2,3,0,37.77384024
+full,iphone_seen,no_lat,3,Lying + Watching TV,2,2,0,15.65710678
+full,iphone_seen,no_lat,4,Running + Exercise,0,0,0,0
+full,iphone_seen,no_lat,5,Sitting + In Car,11,30,0,53.8790163
+full,iphone_seen,no_lat,6,Sitting + In Meeting,6,11,0,33.85163184
+full,iphone_seen,no_lat,7,Sitting + Surfing In Internet,6,16,0,19.79886211
+full,iphone_seen,no_lat,8,Sitting + Watch TV,7,17,0,23.57124829
+full,iphone_seen,no_lat,9,Standing + Inside,2,4,0,0
+full,iphone_seen,no_lat,10,Standing + Outside,0,0,0,0
+full,iphone_seen,no_lat,11,Walking + Indoor,1,3,0,21.3030303
+full,iphone_seen,no_lat,12,Walking + Outside,6,17,0,24.24343253
+full,iphone_seen,no_lat,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,no_lat,14,Walking + Talking,7,16,0,33.96157654
+full,iphone_seen,leaf5,0,Cycling + Exercise,8,22,0,45.37050099
+full,iphone_seen,leaf5,1,Lying + Sleeping,23,59,0,64.03047221
+full,iphone_seen,leaf5,2,Lying + Surfing In Internet,2,3,0,24.13857251
+full,iphone_seen,leaf5,3,Lying + Watching TV,2,2,0,28.48968936
+full,iphone_seen,leaf5,4,Running + Exercise,0,0,0,0
+full,iphone_seen,leaf5,5,Sitting + In Car,11,30,0,53.32539719
+full,iphone_seen,leaf5,6,Sitting + In Meeting,6,11,0,33.33161373
+full,iphone_seen,leaf5,7,Sitting + Surfing In Internet,6,16,0,19.50883554
+full,iphone_seen,leaf5,8,Sitting + Watch TV,7,17,0,17.80635188
+full,iphone_seen,leaf5,9,Standing + Inside,2,4,0,6.911369612
+full,iphone_seen,leaf5,10,Standing + Outside,0,0,0,0
+full,iphone_seen,leaf5,11,Walking + Indoor,1,3,0,27.44452534
+full,iphone_seen,leaf5,12,Walking + Outside,6,17,0,27.68836926
+full,iphone_seen,leaf5,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,leaf5,14,Walking + Talking,7,16,0,31.77347641
+full,iphone_seen,majority,0,Cycling + Exercise,8,22,0,0
+full,iphone_seen,majority,1,Lying + Sleeping,23,59,0,45.55984556
+full,iphone_seen,majority,2,Lying + Surfing In Internet,2,3,0,0
+full,iphone_seen,majority,3,Lying + Watching TV,2,2,0,0
+full,iphone_seen,majority,4,Running + Exercise,0,0,0,0
+full,iphone_seen,majority,5,Sitting + In Car,11,30,0,0
+full,iphone_seen,majority,6,Sitting + In Meeting,6,11,0,0
+full,iphone_seen,majority,7,Sitting + Surfing In Internet,6,16,0,0
+full,iphone_seen,majority,8,Sitting + Watch TV,7,17,0,0
+full,iphone_seen,majority,9,Standing + Inside,2,4,0,0
+full,iphone_seen,majority,10,Standing + Outside,0,0,0,0
+full,iphone_seen,majority,11,Walking + Indoor,1,3,0,0
+full,iphone_seen,majority,12,Walking + Outside,6,17,0,0
+full,iphone_seen,majority,13,Walking + Shopping,0,0,0,0
+full,iphone_seen,majority,14,Walking + Talking,7,16,0,0
+full,iphone_new_pair,common_g,0,Cycling + Exercise,2,3,0,21.65162023
+full,iphone_new_pair,common_g,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,common_g,2,Lying + Surfing In Internet,1,1,0,75.40530303
+full,iphone_new_pair,common_g,3,Lying + Watching TV,3,3,0,0
+full,iphone_new_pair,common_g,4,Running + Exercise,4,5,0,0
+full,iphone_new_pair,common_g,5,Sitting + In Car,2,3,0,15.26989101
+full,iphone_new_pair,common_g,6,Sitting + In Meeting,3,5,0,55.56615183
+full,iphone_new_pair,common_g,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,common_g,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,common_g,9,Standing + Inside,3,5,0,16.19485294
+full,iphone_new_pair,common_g,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,common_g,11,Walking + Indoor,2,2,0,5.357142857
+full,iphone_new_pair,common_g,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,common_g,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,common_g,14,Walking + Talking,4,7,0,11.85940826
+full,iphone_new_pair,native,0,Cycling + Exercise,2,3,0,15.93392173
+full,iphone_new_pair,native,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,native,2,Lying + Surfing In Internet,1,1,0,68.71230159
+full,iphone_new_pair,native,3,Lying + Watching TV,3,3,0,0
+full,iphone_new_pair,native,4,Running + Exercise,4,5,0,0
+full,iphone_new_pair,native,5,Sitting + In Car,2,3,0,19.51539598
+full,iphone_new_pair,native,6,Sitting + In Meeting,3,5,0,56.50026569
+full,iphone_new_pair,native,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,native,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,native,9,Standing + Inside,3,5,0,9.540441176
+full,iphone_new_pair,native,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,native,11,Walking + Indoor,2,2,0,3.571428571
+full,iphone_new_pair,native,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,native,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,native,14,Walking + Talking,4,7,0,10.65056978
+full,iphone_new_pair,shuffle,0,Cycling + Exercise,2,3,0,6.86139959
+full,iphone_new_pair,shuffle,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,shuffle,2,Lying + Surfing In Internet,1,1,0,4.5
+full,iphone_new_pair,shuffle,3,Lying + Watching TV,3,3,0,1.409090909
+full,iphone_new_pair,shuffle,4,Running + Exercise,4,5,0,0.7894736842
+full,iphone_new_pair,shuffle,5,Sitting + In Car,2,3,0,9.758182993
+full,iphone_new_pair,shuffle,6,Sitting + In Meeting,3,5,0,27.79592602
+full,iphone_new_pair,shuffle,7,Sitting + Surfing In Internet,2,2,0,0.7941176471
+full,iphone_new_pair,shuffle,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,shuffle,9,Standing + Inside,3,5,0,2.636846405
+full,iphone_new_pair,shuffle,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,shuffle,11,Walking + Indoor,2,2,0,3.928571429
+full,iphone_new_pair,shuffle,12,Walking + Outside,2,2,0,0.3571428571
+full,iphone_new_pair,shuffle,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,shuffle,14,Walking + Talking,4,7,0,6.655530373
+full,iphone_new_pair,motion,0,Cycling + Exercise,2,3,0,26.21114779
+full,iphone_new_pair,motion,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,motion,2,Lying + Surfing In Internet,1,1,0,55.48214286
+full,iphone_new_pair,motion,3,Lying + Watching TV,3,3,0,0
+full,iphone_new_pair,motion,4,Running + Exercise,4,5,0,51.58318226
+full,iphone_new_pair,motion,5,Sitting + In Car,2,3,0,17.10242024
+full,iphone_new_pair,motion,6,Sitting + In Meeting,3,5,0,33.03646835
+full,iphone_new_pair,motion,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,motion,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,motion,9,Standing + Inside,3,5,0,22.52042484
+full,iphone_new_pair,motion,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,motion,11,Walking + Indoor,2,2,0,1.89484127
+full,iphone_new_pair,motion,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,motion,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,motion,14,Walking + Talking,4,7,0,22.20643955
+full,iphone_new_pair,audio,0,Cycling + Exercise,2,3,0,15.28154738
+full,iphone_new_pair,audio,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,audio,2,Lying + Surfing In Internet,1,1,0,29.82142857
+full,iphone_new_pair,audio,3,Lying + Watching TV,3,3,0,0.8712121212
+full,iphone_new_pair,audio,4,Running + Exercise,4,5,0,0
+full,iphone_new_pair,audio,5,Sitting + In Car,2,3,0,16.28691206
+full,iphone_new_pair,audio,6,Sitting + In Meeting,3,5,0,59.31526414
+full,iphone_new_pair,audio,7,Sitting + Surfing In Internet,2,2,0,0.3571428571
+full,iphone_new_pair,audio,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,audio,9,Standing + Inside,3,5,0,0
+full,iphone_new_pair,audio,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,audio,11,Walking + Indoor,2,2,0,1.428571429
+full,iphone_new_pair,audio,12,Walking + Outside,2,2,0,0.3333333333
+full,iphone_new_pair,audio,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,audio,14,Walking + Talking,4,7,0,10.09547084
+full,iphone_new_pair,no_lat,0,Cycling + Exercise,2,3,0,20.23781491
+full,iphone_new_pair,no_lat,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,no_lat,2,Lying + Surfing In Internet,1,1,0,76.29816017
+full,iphone_new_pair,no_lat,3,Lying + Watching TV,3,3,0,0
+full,iphone_new_pair,no_lat,4,Running + Exercise,4,5,0,0.3125
+full,iphone_new_pair,no_lat,5,Sitting + In Car,2,3,0,12.67930391
+full,iphone_new_pair,no_lat,6,Sitting + In Meeting,3,5,0,54.76349345
+full,iphone_new_pair,no_lat,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,no_lat,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,no_lat,9,Standing + Inside,3,5,0,26.24086257
+full,iphone_new_pair,no_lat,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,no_lat,11,Walking + Indoor,2,2,0,2.142857143
+full,iphone_new_pair,no_lat,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,no_lat,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,no_lat,14,Walking + Talking,4,7,0,10.90111787
+full,iphone_new_pair,leaf5,0,Cycling + Exercise,2,3,0,20.47891453
+full,iphone_new_pair,leaf5,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,leaf5,2,Lying + Surfing In Internet,1,1,0,47.3725025
+full,iphone_new_pair,leaf5,3,Lying + Watching TV,3,3,0,2.172494172
+full,iphone_new_pair,leaf5,4,Running + Exercise,4,5,0,0
+full,iphone_new_pair,leaf5,5,Sitting + In Car,2,3,0,13.53809769
+full,iphone_new_pair,leaf5,6,Sitting + In Meeting,3,5,0,53.92951788
+full,iphone_new_pair,leaf5,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,leaf5,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,leaf5,9,Standing + Inside,3,5,0,12.63088788
+full,iphone_new_pair,leaf5,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,leaf5,11,Walking + Indoor,2,2,0,56.65992341
+full,iphone_new_pair,leaf5,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,leaf5,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,leaf5,14,Walking + Talking,4,7,0,9.524886085
+full,iphone_new_pair,majority,0,Cycling + Exercise,2,3,0,0
+full,iphone_new_pair,majority,1,Lying + Sleeping,0,0,0,0
+full,iphone_new_pair,majority,2,Lying + Surfing In Internet,1,1,0,0
+full,iphone_new_pair,majority,3,Lying + Watching TV,3,3,0,0
+full,iphone_new_pair,majority,4,Running + Exercise,4,5,0,0
+full,iphone_new_pair,majority,5,Sitting + In Car,2,3,0,0
+full,iphone_new_pair,majority,6,Sitting + In Meeting,3,5,0,0
+full,iphone_new_pair,majority,7,Sitting + Surfing In Internet,2,2,0,0
+full,iphone_new_pair,majority,8,Sitting + Watch TV,0,0,0,0
+full,iphone_new_pair,majority,9,Standing + Inside,3,5,0,0
+full,iphone_new_pair,majority,10,Standing + Outside,2,3,0,0
+full,iphone_new_pair,majority,11,Walking + Indoor,2,2,0,0
+full,iphone_new_pair,majority,12,Walking + Outside,2,2,0,0
+full,iphone_new_pair,majority,13,Walking + Shopping,3,5,0,0
+full,iphone_new_pair,majority,14,Walking + Talking,4,7,0,0
+held_person,all,common_g,0,Cycling + Exercise,15,38,0,32.01477886
+held_person,all,common_g,1,Lying + Sleeping,36,94,0,62.9666476
+held_person,all,common_g,2,Lying + Surfing In Internet,7,14,0,0
+held_person,all,common_g,3,Lying + Watching TV,8,13,0,0
+held_person,all,common_g,4,Running + Exercise,5,8,0,0
+held_person,all,common_g,5,Sitting + In Car,16,41,0,44.40387455
+held_person,all,common_g,6,Sitting + In Meeting,16,26,0,32.37740958
+held_person,all,common_g,7,Sitting + Surfing In Internet,19,42,0,5.814663026
+held_person,all,common_g,8,Sitting + Watch TV,14,34,0,27.91330713
+held_person,all,common_g,9,Standing + Inside,6,10,0,16.56388255
+held_person,all,common_g,10,Standing + Outside,3,4,1,0
+held_person,all,common_g,11,Walking + Indoor,6,11,0,0.5634920635
+held_person,all,common_g,12,Walking + Outside,15,32,0,11.92190115
+held_person,all,common_g,13,Walking + Shopping,5,7,0,0
+held_person,all,common_g,14,Walking + Talking,17,38,0,26.88196538
+held_person,all,native,0,Cycling + Exercise,15,38,0,31.62914984
+held_person,all,native,1,Lying + Sleeping,36,94,0,65.98535674
+held_person,all,native,2,Lying + Surfing In Internet,7,14,0,1.019041747
+held_person,all,native,3,Lying + Watching TV,8,13,0,0
+held_person,all,native,4,Running + Exercise,5,8,0,0
+held_person,all,native,5,Sitting + In Car,16,41,0,43.63037271
+held_person,all,native,6,Sitting + In Meeting,16,26,0,36.1983413
+held_person,all,native,7,Sitting + Surfing In Internet,19,42,0,9.306245323
+held_person,all,native,8,Sitting + Watch TV,14,34,0,27.10086549
+held_person,all,native,9,Standing + Inside,6,10,0,16.67446807
+held_person,all,native,10,Standing + Outside,3,4,1,0
+held_person,all,native,11,Walking + Indoor,6,11,0,0.1428571429
+held_person,all,native,12,Walking + Outside,15,32,0,10.33771918
+held_person,all,native,13,Walking + Shopping,5,7,0,0
+held_person,all,native,14,Walking + Talking,17,38,0,21.70368638
+held_person,all,shuffle,0,Cycling + Exercise,15,38,0,13.75683568
+held_person,all,shuffle,1,Lying + Sleeping,36,94,0,39.5867801
+held_person,all,shuffle,2,Lying + Surfing In Internet,7,14,0,0.9544600926
+held_person,all,shuffle,3,Lying + Watching TV,8,13,0,0.4019933555
+held_person,all,shuffle,4,Running + Exercise,5,8,0,0.431547619
+held_person,all,shuffle,5,Sitting + In Car,16,41,0,18.0799155
+held_person,all,shuffle,6,Sitting + In Meeting,16,26,0,14.45595283
+held_person,all,shuffle,7,Sitting + Surfing In Internet,19,42,0,7.623033657
+held_person,all,shuffle,8,Sitting + Watch TV,14,34,0,7.445126177
+held_person,all,shuffle,9,Standing + Inside,6,10,0,2.209675376
+held_person,all,shuffle,10,Standing + Outside,3,4,1,0
+held_person,all,shuffle,11,Walking + Indoor,6,11,0,0.5317460317
+held_person,all,shuffle,12,Walking + Outside,15,32,0,2.702235804
+held_person,all,shuffle,13,Walking + Shopping,5,7,0,0
+held_person,all,shuffle,14,Walking + Talking,17,38,0,8.594978364
+held_person,all,motion,0,Cycling + Exercise,15,38,0,28.55870428
+held_person,all,motion,1,Lying + Sleeping,36,94,0,43.54312781
+held_person,all,motion,2,Lying + Surfing In Internet,7,14,0,0.06944444444
+held_person,all,motion,3,Lying + Watching TV,8,13,0,0
+held_person,all,motion,4,Running + Exercise,5,8,0,16.45019263
+held_person,all,motion,5,Sitting + In Car,16,41,0,41.75474821
+held_person,all,motion,6,Sitting + In Meeting,16,26,0,12.79321444
+held_person,all,motion,7,Sitting + Surfing In Internet,19,42,0,12.85870318
+held_person,all,motion,8,Sitting + Watch TV,14,34,0,10.4394304
+held_person,all,motion,9,Standing + Inside,6,10,0,11.80084962
+held_person,all,motion,10,Standing + Outside,3,4,1,0.7081452004
+held_person,all,motion,11,Walking + Indoor,6,11,0,0.9353680108
+held_person,all,motion,12,Walking + Outside,15,32,0,10.47458377
+held_person,all,motion,13,Walking + Shopping,5,7,0,0
+held_person,all,motion,14,Walking + Talking,17,38,0,26.14527449
+held_person,all,audio,0,Cycling + Exercise,15,38,0,27.67503116
+held_person,all,audio,1,Lying + Sleeping,36,94,0,62.85929972
+held_person,all,audio,2,Lying + Surfing In Internet,7,14,0,0.153991945
+held_person,all,audio,3,Lying + Watching TV,8,13,0,0
+held_person,all,audio,4,Running + Exercise,5,8,0,0
+held_person,all,audio,5,Sitting + In Car,16,41,0,32.16617092
+held_person,all,audio,6,Sitting + In Meeting,16,26,0,34.96107009
+held_person,all,audio,7,Sitting + Surfing In Internet,19,42,0,13.76162857
+held_person,all,audio,8,Sitting + Watch TV,14,34,0,25.79005059
+held_person,all,audio,9,Standing + Inside,6,10,0,0
+held_person,all,audio,10,Standing + Outside,3,4,1,0
+held_person,all,audio,11,Walking + Indoor,6,11,0,0.1428571429
+held_person,all,audio,12,Walking + Outside,15,32,0,3.85128593
+held_person,all,audio,13,Walking + Shopping,5,7,0,0
+held_person,all,audio,14,Walking + Talking,17,38,0,7.387265381
+held_person,all,no_lat,0,Cycling + Exercise,15,38,0,32.15748208
+held_person,all,no_lat,1,Lying + Sleeping,36,94,0,62.86231637
+held_person,all,no_lat,2,Lying + Surfing In Internet,7,14,0,0
+held_person,all,no_lat,3,Lying + Watching TV,8,13,0,0
+held_person,all,no_lat,4,Running + Exercise,5,8,0,0.2469512195
+held_person,all,no_lat,5,Sitting + In Car,16,41,0,43.95638568
+held_person,all,no_lat,6,Sitting + In Meeting,16,26,0,31.71327458
+held_person,all,no_lat,7,Sitting + Surfing In Internet,19,42,0,6.430880334
+held_person,all,no_lat,8,Sitting + Watch TV,14,34,0,27.50565426
+held_person,all,no_lat,9,Standing + Inside,6,10,0,16.05373901
+held_person,all,no_lat,10,Standing + Outside,3,4,1,0
+held_person,all,no_lat,11,Walking + Indoor,6,11,0,1.115920432
+held_person,all,no_lat,12,Walking + Outside,15,32,0,11.75669223
+held_person,all,no_lat,13,Walking + Shopping,5,7,0,0
+held_person,all,no_lat,14,Walking + Talking,17,38,0,25.91602423
+held_person,all,leaf5,0,Cycling + Exercise,15,38,0,32.93882073
+held_person,all,leaf5,1,Lying + Sleeping,36,94,0,62.46469811
+held_person,all,leaf5,2,Lying + Surfing In Internet,7,14,0,0.6539556724
+held_person,all,leaf5,3,Lying + Watching TV,8,13,0,0.1710526316
+held_person,all,leaf5,4,Running + Exercise,5,8,0,0.1600922131
+held_person,all,leaf5,5,Sitting + In Car,16,41,0,42.74759192
+held_person,all,leaf5,6,Sitting + In Meeting,16,26,0,33.41139103
+held_person,all,leaf5,7,Sitting + Surfing In Internet,19,42,0,11.71768893
+held_person,all,leaf5,8,Sitting + Watch TV,14,34,0,29.20949743
+held_person,all,leaf5,9,Standing + Inside,6,10,0,11.72842845
+held_person,all,leaf5,10,Standing + Outside,3,4,1,0.2173913043
+held_person,all,leaf5,11,Walking + Indoor,6,11,0,12.02849207
+held_person,all,leaf5,12,Walking + Outside,15,32,0,12.59049061
+held_person,all,leaf5,13,Walking + Shopping,5,7,0,0
+held_person,all,leaf5,14,Walking + Talking,17,38,0,21.72802015
+held_person,all,majority,0,Cycling + Exercise,15,38,0,0
+held_person,all,majority,1,Lying + Sleeping,36,94,0,37.1541502
+held_person,all,majority,2,Lying + Surfing In Internet,7,14,0,0
+held_person,all,majority,3,Lying + Watching TV,8,13,0,0
+held_person,all,majority,4,Running + Exercise,5,8,0,0
+held_person,all,majority,5,Sitting + In Car,16,41,0,0
+held_person,all,majority,6,Sitting + In Meeting,16,26,0,0
+held_person,all,majority,7,Sitting + Surfing In Internet,19,42,0,0
+held_person,all,majority,8,Sitting + Watch TV,14,34,0,0
+held_person,all,majority,9,Standing + Inside,6,10,0,0
+held_person,all,majority,10,Standing + Outside,3,4,1,0
+held_person,all,majority,11,Walking + Indoor,6,11,0,0
+held_person,all,majority,12,Walking + Outside,15,32,0,0
+held_person,all,majority,13,Walking + Shopping,5,7,0,0
+held_person,all,majority,14,Walking + Talking,17,38,0,0
+held_person,seen,common_g,0,Cycling + Exercise,13,35,0,34.25627027
+held_person,seen,common_g,1,Lying + Sleeping,35,93,0,65.48861147
+held_person,seen,common_g,2,Lying + Surfing In Internet,6,13,0,0
+held_person,seen,common_g,3,Lying + Watching TV,4,8,0,0
+held_person,seen,common_g,4,Running + Exercise,1,3,0,0
+held_person,seen,common_g,5,Sitting + In Car,13,36,0,46.92734682
+held_person,seen,common_g,6,Sitting + In Meeting,10,18,0,26.45583314
+held_person,seen,common_g,7,Sitting + Surfing In Internet,14,37,0,5.902876058
+held_person,seen,common_g,8,Sitting + Watch TV,13,33,0,29.12591632
+held_person,seen,common_g,9,Standing + Inside,3,5,0,0
+held_person,seen,common_g,10,Standing + Outside,0,0,0,0
+held_person,seen,common_g,11,Walking + Indoor,3,8,0,0
+held_person,seen,common_g,12,Walking + Outside,9,24,0,16.20984658
+held_person,seen,common_g,13,Walking + Shopping,0,0,0,0
+held_person,seen,common_g,14,Walking + Talking,13,31,0,31.05547618
+held_person,seen,native,0,Cycling + Exercise,13,35,0,33.96008367
+held_person,seen,native,1,Lying + Sleeping,35,93,0,68.87952523
+held_person,seen,native,2,Lying + Surfing In Internet,6,13,0,0.3104646114
+held_person,seen,native,3,Lying + Watching TV,4,8,0,0
+held_person,seen,native,4,Running + Exercise,1,3,0,0
+held_person,seen,native,5,Sitting + In Car,13,36,0,46.48024473
+held_person,seen,native,6,Sitting + In Meeting,10,18,0,30.46238706
+held_person,seen,native,7,Sitting + Surfing In Internet,14,37,0,9.860532537
+held_person,seen,native,8,Sitting + Watch TV,13,33,0,28.19670346
+held_person,seen,native,9,Standing + Inside,3,5,0,0
+held_person,seen,native,10,Standing + Outside,0,0,0,0
+held_person,seen,native,11,Walking + Indoor,3,8,0,0
+held_person,seen,native,12,Walking + Outside,9,24,0,13.89426193
+held_person,seen,native,13,Walking + Shopping,0,0,0,0
+held_person,seen,native,14,Walking + Talking,13,31,0,25.19002438
+held_person,seen,shuffle,0,Cycling + Exercise,13,35,0,14.69624176
+held_person,seen,shuffle,1,Lying + Sleeping,35,93,0,43.82494178
+held_person,seen,shuffle,2,Lying + Surfing In Internet,6,13,0,1.028744098
+held_person,seen,shuffle,3,Lying + Watching TV,4,8,0,0
+held_person,seen,shuffle,4,Running + Exercise,1,3,0,0
+held_person,seen,shuffle,5,Sitting + In Car,13,36,0,17.64053045
+held_person,seen,shuffle,6,Sitting + In Meeting,10,18,0,10.49610649
+held_person,seen,shuffle,7,Sitting + Surfing In Internet,14,37,0,6.891532114
+held_person,seen,shuffle,8,Sitting + Watch TV,13,33,0,7.841711812
+held_person,seen,shuffle,9,Standing + Inside,3,5,0,0.25
+held_person,seen,shuffle,10,Standing + Outside,0,0,0,0
+held_person,seen,shuffle,11,Walking + Indoor,3,8,0,0
+held_person,seen,shuffle,12,Walking + Outside,9,24,0,3.184504508
+held_person,seen,shuffle,13,Walking + Shopping,0,0,0,0
+held_person,seen,shuffle,14,Walking + Talking,13,31,0,8.763756828
+held_person,seen,motion,0,Cycling + Exercise,13,35,0,29.8298012
+held_person,seen,motion,1,Lying + Sleeping,35,93,0,46.52136166
+held_person,seen,motion,2,Lying + Surfing In Internet,6,13,0,0.07352941176
+held_person,seen,motion,3,Lying + Watching TV,4,8,0,0
+held_person,seen,motion,4,Running + Exercise,1,3,0,0
+held_person,seen,motion,5,Sitting + In Car,13,36,0,43.71596793
+held_person,seen,motion,6,Sitting + In Meeting,10,18,0,6.907807719
+held_person,seen,motion,7,Sitting + Surfing In Internet,14,37,0,14.75894972
+held_person,seen,motion,8,Sitting + Watch TV,13,33,0,10.78572377
+held_person,seen,motion,9,Standing + Inside,3,5,0,0
+held_person,seen,motion,10,Standing + Outside,0,0,0,0
+held_person,seen,motion,11,Walking + Indoor,3,8,0,0
+held_person,seen,motion,12,Walking + Outside,9,24,0,9.379815608
+held_person,seen,motion,13,Walking + Shopping,0,0,0,0
+held_person,seen,motion,14,Walking + Talking,13,31,0,27.77123585
+held_person,seen,audio,0,Cycling + Exercise,13,35,0,29.85655098
+held_person,seen,audio,1,Lying + Sleeping,35,93,0,65.01430793
+held_person,seen,audio,2,Lying + Surfing In Internet,6,13,0,0.08928571429
+held_person,seen,audio,3,Lying + Watching TV,4,8,0,0
+held_person,seen,audio,4,Running + Exercise,1,3,0,0
+held_person,seen,audio,5,Sitting + In Car,13,36,0,31.94926217
+held_person,seen,audio,6,Sitting + In Meeting,10,18,0,28.71674105
+held_person,seen,audio,7,Sitting + Surfing In Internet,14,37,0,12.65847905
+held_person,seen,audio,8,Sitting + Watch TV,13,33,0,28.24712569
+held_person,seen,audio,9,Standing + Inside,3,5,0,0
+held_person,seen,audio,10,Standing + Outside,0,0,0,0
+held_person,seen,audio,11,Walking + Indoor,3,8,0,0.1923076923
+held_person,seen,audio,12,Walking + Outside,9,24,0,3.937428905
+held_person,seen,audio,13,Walking + Shopping,0,0,0,0
+held_person,seen,audio,14,Walking + Talking,13,31,0,7.711052519
+held_person,seen,no_lat,0,Cycling + Exercise,13,35,0,34.54108101
+held_person,seen,no_lat,1,Lying + Sleeping,35,93,0,65.34289684
+held_person,seen,no_lat,2,Lying + Surfing In Internet,6,13,0,0
+held_person,seen,no_lat,3,Lying + Watching TV,4,8,0,0
+held_person,seen,no_lat,4,Running + Exercise,1,3,0,0
+held_person,seen,no_lat,5,Sitting + In Car,13,36,0,46.87834216
+held_person,seen,no_lat,6,Sitting + In Meeting,10,18,0,25.83389489
+held_person,seen,no_lat,7,Sitting + Surfing In Internet,14,37,0,6.764836613
+held_person,seen,no_lat,8,Sitting + Watch TV,13,33,0,28.74995857
+held_person,seen,no_lat,9,Standing + Inside,3,5,0,0
+held_person,seen,no_lat,10,Standing + Outside,0,0,0,0
+held_person,seen,no_lat,11,Walking + Indoor,3,8,0,0
+held_person,seen,no_lat,12,Walking + Outside,9,24,0,15.86819234
+held_person,seen,no_lat,13,Walking + Shopping,0,0,0,0
+held_person,seen,no_lat,14,Walking + Talking,13,31,0,30.07608776
+held_person,seen,leaf5,0,Cycling + Exercise,13,35,0,34.96778077
+held_person,seen,leaf5,1,Lying + Sleeping,35,93,0,64.13972866
+held_person,seen,leaf5,2,Lying + Surfing In Internet,6,13,0,0.1765188834
+held_person,seen,leaf5,3,Lying + Watching TV,4,8,0,0.1219512195
+held_person,seen,leaf5,4,Running + Exercise,1,3,0,0
+held_person,seen,leaf5,5,Sitting + In Car,13,36,0,44.774834
+held_person,seen,leaf5,6,Sitting + In Meeting,10,18,0,27.84084762
+held_person,seen,leaf5,7,Sitting + Surfing In Internet,14,37,0,13.53812187
+held_person,seen,leaf5,8,Sitting + Watch TV,13,33,0,31.00552755
+held_person,seen,leaf5,9,Standing + Inside,3,5,0,1.703265932
+held_person,seen,leaf5,10,Standing + Outside,0,0,0,0
+held_person,seen,leaf5,11,Walking + Indoor,3,8,0,0.7181457227
+held_person,seen,leaf5,12,Walking + Outside,9,24,0,16.22108791
+held_person,seen,leaf5,13,Walking + Shopping,0,0,0,0
+held_person,seen,leaf5,14,Walking + Talking,13,31,0,25.84930463
+held_person,seen,majority,0,Cycling + Exercise,13,35,0,0
+held_person,seen,majority,1,Lying + Sleeping,35,93,0,42.56292906
+held_person,seen,majority,2,Lying + Surfing In Internet,6,13,0,0
+held_person,seen,majority,3,Lying + Watching TV,4,8,0,0
+held_person,seen,majority,4,Running + Exercise,1,3,0,0
+held_person,seen,majority,5,Sitting + In Car,13,36,0,0
+held_person,seen,majority,6,Sitting + In Meeting,10,18,0,0
+held_person,seen,majority,7,Sitting + Surfing In Internet,14,37,0,0
+held_person,seen,majority,8,Sitting + Watch TV,13,33,0,0
+held_person,seen,majority,9,Standing + Inside,3,5,0,0
+held_person,seen,majority,10,Standing + Outside,0,0,0,0
+held_person,seen,majority,11,Walking + Indoor,3,8,0,0
+held_person,seen,majority,12,Walking + Outside,9,24,0,0
+held_person,seen,majority,13,Walking + Shopping,0,0,0,0
+held_person,seen,majority,14,Walking + Talking,13,31,0,0
+held_person,new_pair,common_g,0,Cycling + Exercise,2,3,0,17.86917683
+held_person,new_pair,common_g,1,Lying + Sleeping,1,1,0,17.7158812
+held_person,new_pair,common_g,2,Lying + Surfing In Internet,1,1,0,0
+held_person,new_pair,common_g,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,common_g,4,Running + Exercise,4,5,0,0
+held_person,new_pair,common_g,5,Sitting + In Car,3,5,0,31.83342144
+held_person,new_pair,common_g,6,Sitting + In Meeting,6,8,0,49.53730031
+held_person,new_pair,common_g,7,Sitting + Surfing In Internet,5,5,0,5.300854225
+held_person,new_pair,common_g,8,Sitting + Watch TV,1,1,0,14.99512996
+held_person,new_pair,common_g,9,Standing + Inside,3,5,0,33.08823529
+held_person,new_pair,common_g,10,Standing + Outside,3,4,1,0
+held_person,new_pair,common_g,11,Walking + Indoor,3,3,0,2
+held_person,new_pair,common_g,12,Walking + Outside,6,8,0,0.3600464576
+held_person,new_pair,common_g,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,common_g,14,Walking + Talking,4,7,0,9.908967181
+held_person,new_pair,native,0,Cycling + Exercise,2,3,0,15.75844731
+held_person,new_pair,native,1,Lying + Sleeping,1,1,0,16.66977474
+held_person,new_pair,native,2,Lying + Surfing In Internet,1,1,0,6.928571429
+held_person,new_pair,native,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,native,4,Running + Exercise,4,5,0,0
+held_person,new_pair,native,5,Sitting + In Car,3,5,0,30.7085357
+held_person,new_pair,native,6,Sitting + In Meeting,6,8,0,52.4340219
+held_person,new_pair,native,7,Sitting + Surfing In Internet,5,5,0,6.167010823
+held_person,new_pair,native,8,Sitting + Watch TV,1,1,0,16.01847608
+held_person,new_pair,native,9,Standing + Inside,3,5,0,32.55417957
+held_person,new_pair,native,10,Standing + Outside,3,4,1,0
+held_person,new_pair,native,11,Walking + Indoor,3,3,0,0.5
+held_person,new_pair,native,12,Walking + Outside,6,8,0,0.8913506797
+held_person,new_pair,native,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,native,14,Walking + Talking,4,7,0,6.159734971
+held_person,new_pair,shuffle,0,Cycling + Exercise,2,3,0,6.568155877
+held_person,new_pair,shuffle,1,Lying + Sleeping,1,1,0,5.874147038
+held_person,new_pair,shuffle,2,Lying + Surfing In Internet,1,1,0,0
+held_person,new_pair,shuffle,3,Lying + Watching TV,4,5,0,1.151315789
+held_person,new_pair,shuffle,4,Running + Exercise,4,5,0,1.111111111
+held_person,new_pair,shuffle,5,Sitting + In Car,3,5,0,20.10318812
+held_person,new_pair,shuffle,6,Sitting + In Meeting,6,8,0,27.19955039
+held_person,new_pair,shuffle,7,Sitting + Surfing In Internet,5,5,0,11.77845927
+held_person,new_pair,shuffle,8,Sitting + Watch TV,1,1,0,1.52020202
+held_person,new_pair,shuffle,9,Standing + Inside,3,5,0,4.317810458
+held_person,new_pair,shuffle,10,Standing + Outside,3,4,1,0
+held_person,new_pair,shuffle,11,Walking + Indoor,3,3,0,1.909090909
+held_person,new_pair,shuffle,12,Walking + Outside,6,8,0,1.199111609
+held_person,new_pair,shuffle,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,shuffle,14,Walking + Talking,4,7,0,7.648328158
+held_person,new_pair,motion,0,Cycling + Exercise,2,3,0,21.12754422
+held_person,new_pair,motion,1,Lying + Sleeping,1,1,0,11.48523174
+held_person,new_pair,motion,2,Lying + Surfing In Internet,1,1,0,0
+held_person,new_pair,motion,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,motion,4,Running + Exercise,4,5,0,46.53905602
+held_person,new_pair,motion,5,Sitting + In Car,3,5,0,30.96987766
+held_person,new_pair,motion,6,Sitting + In Meeting,6,8,0,31.68445474
+held_person,new_pair,motion,7,Sitting + Surfing In Internet,5,5,0,0.1851851852
+held_person,new_pair,motion,8,Sitting + Watch TV,1,1,0,0.5555555556
+held_person,new_pair,motion,9,Standing + Inside,3,5,0,29.09236159
+held_person,new_pair,motion,10,Standing + Outside,3,4,1,1.672619048
+held_person,new_pair,motion,11,Walking + Indoor,3,3,0,3.188727939
+held_person,new_pair,motion,12,Walking + Outside,6,8,0,13.58787819
+held_person,new_pair,motion,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,motion,14,Walking + Talking,4,7,0,19.97345749
+held_person,new_pair,audio,0,Cycling + Exercise,2,3,0,10.85778839
+held_person,new_pair,audio,1,Lying + Sleeping,1,1,0,19.36355018
+held_person,new_pair,audio,2,Lying + Surfing In Internet,1,1,0,0.5555555556
+held_person,new_pair,audio,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,audio,4,Running + Exercise,4,5,0,0
+held_person,new_pair,audio,5,Sitting + In Car,3,5,0,33.09231137
+held_person,new_pair,audio,6,Sitting + In Meeting,6,8,0,52.71755091
+held_person,new_pair,audio,7,Sitting + Surfing In Internet,5,5,0,18.89625343
+held_person,new_pair,audio,8,Sitting + Watch TV,1,1,0,4.397443507
+held_person,new_pair,audio,9,Standing + Inside,3,5,0,0
+held_person,new_pair,audio,10,Standing + Outside,3,4,1,0
+held_person,new_pair,audio,11,Walking + Indoor,3,3,0,0
+held_person,new_pair,audio,12,Walking + Outside,6,8,0,3.549424551
+held_person,new_pair,audio,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,audio,14,Walking + Talking,4,7,0,5.69793004
+held_person,new_pair,no_lat,0,Cycling + Exercise,2,3,0,17.04377907
+held_person,new_pair,no_lat,1,Lying + Sleeping,1,1,0,17.89220089
+held_person,new_pair,no_lat,2,Lying + Surfing In Internet,1,1,0,0
+held_person,new_pair,no_lat,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,no_lat,4,Running + Exercise,4,5,0,0.625
+held_person,new_pair,no_lat,5,Sitting + In Car,3,5,0,29.4463744
+held_person,new_pair,no_lat,6,Sitting + In Meeting,6,8,0,48.28812098
+held_person,new_pair,no_lat,7,Sitting + Surfing In Internet,5,5,0,4.521169907
+held_person,new_pair,no_lat,8,Sitting + Watch TV,1,1,0,13.77861543
+held_person,new_pair,no_lat,9,Standing + Inside,3,5,0,33.28947368
+held_person,new_pair,no_lat,10,Standing + Outside,3,4,1,0
+held_person,new_pair,no_lat,11,Walking + Indoor,3,3,0,3.909090909
+held_person,new_pair,no_lat,12,Walking + Outside,6,8,0,0.7388781522
+held_person,new_pair,no_lat,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,no_lat,14,Walking + Talking,4,7,0,9.055754266
+held_person,new_pair,leaf5,0,Cycling + Exercise,2,3,0,17.6026186
+held_person,new_pair,leaf5,1,Lying + Sleeping,1,1,0,24.54372943
+held_person,new_pair,leaf5,2,Lying + Surfing In Internet,1,1,0,3.136335371
+held_person,new_pair,leaf5,3,Lying + Watching TV,4,5,0,0.2631578947
+held_person,new_pair,leaf5,4,Running + Exercise,4,5,0,0.6066176471
+held_person,new_pair,leaf5,5,Sitting + In Car,3,5,0,32.30362473
+held_person,new_pair,leaf5,6,Sitting + In Meeting,6,8,0,49.41464169
+held_person,new_pair,leaf5,7,Sitting + Surfing In Internet,5,5,0,1.826905135
+held_person,new_pair,leaf5,8,Sitting + Watch TV,1,1,0,7.417707873
+held_person,new_pair,leaf5,9,Standing + Inside,3,5,0,28.83829633
+held_person,new_pair,leaf5,10,Standing + Outside,3,4,1,0.3571428571
+held_person,new_pair,leaf5,11,Walking + Indoor,3,3,0,38.77253796
+held_person,new_pair,leaf5,12,Walking + Outside,6,8,0,2.960078863
+held_person,new_pair,leaf5,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,leaf5,14,Walking + Talking,4,7,0,5.029643621
+held_person,new_pair,majority,0,Cycling + Exercise,2,3,0,0
+held_person,new_pair,majority,1,Lying + Sleeping,1,1,0,2.898550725
+held_person,new_pair,majority,2,Lying + Surfing In Internet,1,1,0,0
+held_person,new_pair,majority,3,Lying + Watching TV,4,5,0,0
+held_person,new_pair,majority,4,Running + Exercise,4,5,0,0
+held_person,new_pair,majority,5,Sitting + In Car,3,5,0,0
+held_person,new_pair,majority,6,Sitting + In Meeting,6,8,0,0
+held_person,new_pair,majority,7,Sitting + Surfing In Internet,5,5,0,0
+held_person,new_pair,majority,8,Sitting + Watch TV,1,1,0,0
+held_person,new_pair,majority,9,Standing + Inside,3,5,0,0
+held_person,new_pair,majority,10,Standing + Outside,3,4,1,0
+held_person,new_pair,majority,11,Walking + Indoor,3,3,0,0
+held_person,new_pair,majority,12,Walking + Outside,6,8,0,0
+held_person,new_pair,majority,13,Walking + Shopping,5,7,0,0
+held_person,new_pair,majority,14,Walking + Talking,4,7,0,0
+held_person,later_all,common_g,0,Cycling + Exercise,10,17,0,39.21655394
+held_person,later_all,common_g,1,Lying + Sleeping,23,40,0,69.66580171
+held_person,later_all,common_g,2,Lying + Surfing In Internet,3,3,0,0
+held_person,later_all,common_g,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,common_g,4,Running + Exercise,2,4,0,0
+held_person,later_all,common_g,5,Sitting + In Car,6,8,0,42.32640109
+held_person,later_all,common_g,6,Sitting + In Meeting,5,6,0,26.7375401
+held_person,later_all,common_g,7,Sitting + Surfing In Internet,7,9,0,12.27522515
+held_person,later_all,common_g,8,Sitting + Watch TV,8,13,0,32.37440528
+held_person,later_all,common_g,9,Standing + Inside,2,2,0,0
+held_person,later_all,common_g,10,Standing + Outside,0,0,0,0
+held_person,later_all,common_g,11,Walking + Indoor,4,6,0,1.052631579
+held_person,later_all,common_g,12,Walking + Outside,8,9,0,14.46140947
+held_person,later_all,common_g,13,Walking + Shopping,2,2,0,0
+held_person,later_all,common_g,14,Walking + Talking,11,15,0,34.57377533
+held_person,later_all,native,0,Cycling + Exercise,10,17,0,37.50407676
+held_person,later_all,native,1,Lying + Sleeping,23,40,0,72.35743156
+held_person,later_all,native,2,Lying + Surfing In Internet,3,3,0,4.386779887
+held_person,later_all,native,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,native,4,Running + Exercise,2,4,0,0
+held_person,later_all,native,5,Sitting + In Car,6,8,0,41.83654729
+held_person,later_all,native,6,Sitting + In Meeting,5,6,0,25.93926723
+held_person,later_all,native,7,Sitting + Surfing In Internet,7,9,0,15.57046273
+held_person,later_all,native,8,Sitting + Watch TV,8,13,0,33.20642494
+held_person,later_all,native,9,Standing + Inside,2,2,0,0
+held_person,later_all,native,10,Standing + Outside,0,0,0,0
+held_person,later_all,native,11,Walking + Indoor,4,6,0,0.2631578947
+held_person,later_all,native,12,Walking + Outside,8,9,0,14.10148714
+held_person,later_all,native,13,Walking + Shopping,2,2,0,0
+held_person,later_all,native,14,Walking + Talking,11,15,0,22.36350165
+held_person,later_all,shuffle,0,Cycling + Exercise,10,17,0,16.36878316
+held_person,later_all,shuffle,1,Lying + Sleeping,23,40,0,43.5758995
+held_person,later_all,shuffle,2,Lying + Surfing In Internet,3,3,0,0
+held_person,later_all,shuffle,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,shuffle,4,Running + Exercise,2,4,0,0.7950191571
+held_person,later_all,shuffle,5,Sitting + In Car,6,8,0,14.67071569
+held_person,later_all,shuffle,6,Sitting + In Meeting,5,6,0,8.994603921
+held_person,later_all,shuffle,7,Sitting + Surfing In Internet,7,9,0,9.228847136
+held_person,later_all,shuffle,8,Sitting + Watch TV,8,13,0,8.138654769
+held_person,later_all,shuffle,9,Standing + Inside,2,2,0,0
+held_person,later_all,shuffle,10,Standing + Outside,0,0,0,0
+held_person,later_all,shuffle,11,Walking + Indoor,4,6,0,0.2631578947
+held_person,later_all,shuffle,12,Walking + Outside,8,9,0,6.438306464
+held_person,later_all,shuffle,13,Walking + Shopping,2,2,0,0
+held_person,later_all,shuffle,14,Walking + Talking,11,15,0,8.041887024
+held_person,later_all,motion,0,Cycling + Exercise,10,17,0,41.3794795
+held_person,later_all,motion,1,Lying + Sleeping,23,40,0,53.56862643
+held_person,later_all,motion,2,Lying + Surfing In Internet,3,3,0,0
+held_person,later_all,motion,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,motion,4,Running + Exercise,2,4,0,18.45140789
+held_person,later_all,motion,5,Sitting + In Car,6,8,0,43.35903361
+held_person,later_all,motion,6,Sitting + In Meeting,5,6,0,13.78097612
+held_person,later_all,motion,7,Sitting + Surfing In Internet,7,9,0,25.47867339
+held_person,later_all,motion,8,Sitting + Watch TV,8,13,0,9.562281068
+held_person,later_all,motion,9,Standing + Inside,2,2,0,0
+held_person,later_all,motion,10,Standing + Outside,0,0,0,0
+held_person,later_all,motion,11,Walking + Indoor,4,6,0,1.539473684
+held_person,later_all,motion,12,Walking + Outside,8,9,0,7.317161312
+held_person,later_all,motion,13,Walking + Shopping,2,2,0,0
+held_person,later_all,motion,14,Walking + Talking,11,15,0,38.43457305
+held_person,later_all,audio,0,Cycling + Exercise,10,17,0,29.80051455
+held_person,later_all,audio,1,Lying + Sleeping,23,40,0,67.37647302
+held_person,later_all,audio,2,Lying + Surfing In Internet,3,3,0,0.5131578947
+held_person,later_all,audio,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,audio,4,Running + Exercise,2,4,0,0
+held_person,later_all,audio,5,Sitting + In Car,6,8,0,32.22029809
+held_person,later_all,audio,6,Sitting + In Meeting,5,6,0,32.24065167
+held_person,later_all,audio,7,Sitting + Surfing In Internet,7,9,0,6.268789702
+held_person,later_all,audio,8,Sitting + Watch TV,8,13,0,31.70265042
+held_person,later_all,audio,9,Standing + Inside,2,2,0,0
+held_person,later_all,audio,10,Standing + Outside,0,0,0,0
+held_person,later_all,audio,11,Walking + Indoor,4,6,0,0.2631578947
+held_person,later_all,audio,12,Walking + Outside,8,9,0,6.0546246
+held_person,later_all,audio,13,Walking + Shopping,2,2,0,0
+held_person,later_all,audio,14,Walking + Talking,11,15,0,5.704570505
+held_person,later_all,no_lat,0,Cycling + Exercise,10,17,0,38.97016881
+held_person,later_all,no_lat,1,Lying + Sleeping,23,40,0,69.85641292
+held_person,later_all,no_lat,2,Lying + Surfing In Internet,3,3,0,0
+held_person,later_all,no_lat,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,no_lat,4,Running + Exercise,2,4,0,0.7142857143
+held_person,later_all,no_lat,5,Sitting + In Car,6,8,0,40.38497301
+held_person,later_all,no_lat,6,Sitting + In Meeting,5,6,0,24.97081244
+held_person,later_all,no_lat,7,Sitting + Surfing In Internet,7,9,0,12.81396268
+held_person,later_all,no_lat,8,Sitting + Watch TV,8,13,0,32.31476151
+held_person,later_all,no_lat,9,Standing + Inside,2,2,0,0
+held_person,later_all,no_lat,10,Standing + Outside,0,0,0,0
+held_person,later_all,no_lat,11,Walking + Indoor,4,6,0,2.067042607
+held_person,later_all,no_lat,12,Walking + Outside,8,9,0,13.16689372
+held_person,later_all,no_lat,13,Walking + Shopping,2,2,0,0
+held_person,later_all,no_lat,14,Walking + Talking,11,15,0,32.69277903
+held_person,later_all,leaf5,0,Cycling + Exercise,10,17,0,41.81050697
+held_person,later_all,leaf5,1,Lying + Sleeping,23,40,0,67.66792943
+held_person,later_all,leaf5,2,Lying + Surfing In Internet,3,3,0,1.820489321
+held_person,later_all,leaf5,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,leaf5,4,Running + Exercise,2,4,0,0.2941176471
+held_person,later_all,leaf5,5,Sitting + In Car,6,8,0,36.86790315
+held_person,later_all,leaf5,6,Sitting + In Meeting,5,6,0,29.48523977
+held_person,later_all,leaf5,7,Sitting + Surfing In Internet,7,9,0,21.52167548
+held_person,later_all,leaf5,8,Sitting + Watch TV,8,13,0,33.37657993
+held_person,later_all,leaf5,9,Standing + Inside,2,2,0,0
+held_person,later_all,leaf5,10,Standing + Outside,0,0,0,0
+held_person,later_all,leaf5,11,Walking + Indoor,4,6,0,22.4026041
+held_person,later_all,leaf5,12,Walking + Outside,8,9,0,14.25754667
+held_person,later_all,leaf5,13,Walking + Shopping,2,2,0,0
+held_person,later_all,leaf5,14,Walking + Talking,11,15,0,23.67675091
+held_person,later_all,majority,0,Cycling + Exercise,10,17,0,0
+held_person,later_all,majority,1,Lying + Sleeping,23,40,0,45.45454545
+held_person,later_all,majority,2,Lying + Surfing In Internet,3,3,0,0
+held_person,later_all,majority,3,Lying + Watching TV,1,2,0,0
+held_person,later_all,majority,4,Running + Exercise,2,4,0,0
+held_person,later_all,majority,5,Sitting + In Car,6,8,0,0
+held_person,later_all,majority,6,Sitting + In Meeting,5,6,0,0
+held_person,later_all,majority,7,Sitting + Surfing In Internet,7,9,0,0
+held_person,later_all,majority,8,Sitting + Watch TV,8,13,0,0
+held_person,later_all,majority,9,Standing + Inside,2,2,0,0
+held_person,later_all,majority,10,Standing + Outside,0,0,0,0
+held_person,later_all,majority,11,Walking + Indoor,4,6,0,0
+held_person,later_all,majority,12,Walking + Outside,8,9,0,0
+held_person,later_all,majority,13,Walking + Shopping,2,2,0,0
+held_person,later_all,majority,14,Walking + Talking,11,15,0,0
+held_person,android_all,common_g,0,Cycling + Exercise,5,13,0,37.33506368
+held_person,android_all,common_g,1,Lying + Sleeping,13,35,0,61.14186223
+held_person,android_all,common_g,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_all,common_g,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,common_g,4,Running + Exercise,1,3,0,0
+held_person,android_all,common_g,5,Sitting + In Car,3,8,0,26.47780503
+held_person,android_all,common_g,6,Sitting + In Meeting,7,10,0,28.4933298
+held_person,android_all,common_g,7,Sitting + Surfing In Internet,11,24,0,6.676119965
+held_person,android_all,common_g,8,Sitting + Watch TV,7,17,0,34.40813733
+held_person,android_all,common_g,9,Standing + Inside,1,1,0,0
+held_person,android_all,common_g,10,Standing + Outside,1,1,0,0
+held_person,android_all,common_g,11,Walking + Indoor,3,6,0,0
+held_person,android_all,common_g,12,Walking + Outside,7,13,0,2.630671457
+held_person,android_all,common_g,13,Walking + Shopping,2,2,0,0
+held_person,android_all,common_g,14,Walking + Talking,6,15,0,32.86651635
+held_person,android_all,native,0,Cycling + Exercise,5,13,0,29.07637826
+held_person,android_all,native,1,Lying + Sleeping,13,35,0,64.1178591
+held_person,android_all,native,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_all,native,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,native,4,Running + Exercise,1,3,0,0
+held_person,android_all,native,5,Sitting + In Car,3,8,0,22.61694578
+held_person,android_all,native,6,Sitting + In Meeting,7,10,0,31.49298636
+held_person,android_all,native,7,Sitting + Surfing In Internet,11,24,0,11.61813505
+held_person,android_all,native,8,Sitting + Watch TV,7,17,0,33.21002022
+held_person,android_all,native,9,Standing + Inside,1,1,0,0
+held_person,android_all,native,10,Standing + Outside,1,1,0,0
+held_person,android_all,native,11,Walking + Indoor,3,6,0,0
+held_person,android_all,native,12,Walking + Outside,7,13,0,2.197251257
+held_person,android_all,native,13,Walking + Shopping,2,2,0,0
+held_person,android_all,native,14,Walking + Talking,6,15,0,23.30895024
+held_person,android_all,shuffle,0,Cycling + Exercise,5,13,0,12.51359603
+held_person,android_all,shuffle,1,Lying + Sleeping,13,35,0,36.95605557
+held_person,android_all,shuffle,2,Lying + Surfing In Internet,4,10,0,1.355301222
+held_person,android_all,shuffle,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,shuffle,4,Running + Exercise,1,3,0,0
+held_person,android_all,shuffle,5,Sitting + In Car,3,8,0,10.55219187
+held_person,android_all,shuffle,6,Sitting + In Meeting,7,10,0,12.85315077
+held_person,android_all,shuffle,7,Sitting + Surfing In Internet,11,24,0,10.60343125
+held_person,android_all,shuffle,8,Sitting + Watch TV,7,17,0,9.207597684
+held_person,android_all,shuffle,9,Standing + Inside,1,1,0,0
+held_person,android_all,shuffle,10,Standing + Outside,1,1,0,0
+held_person,android_all,shuffle,11,Walking + Indoor,3,6,0,0
+held_person,android_all,shuffle,12,Walking + Outside,7,13,0,0.8899400367
+held_person,android_all,shuffle,13,Walking + Shopping,2,2,0,0
+held_person,android_all,shuffle,14,Walking + Talking,6,15,0,8.858540607
+held_person,android_all,motion,0,Cycling + Exercise,5,13,0,39.631377
+held_person,android_all,motion,1,Lying + Sleeping,13,35,0,42.22547241
+held_person,android_all,motion,2,Lying + Surfing In Internet,4,10,0,0.1041666667
+held_person,android_all,motion,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,motion,4,Running + Exercise,1,3,0,0
+held_person,android_all,motion,5,Sitting + In Car,3,8,0,20.36381974
+held_person,android_all,motion,6,Sitting + In Meeting,7,10,0,15.16319871
+held_person,android_all,motion,7,Sitting + Surfing In Internet,11,24,0,17.99465186
+held_person,android_all,motion,8,Sitting + Watch TV,7,17,0,11.98340741
+held_person,android_all,motion,9,Standing + Inside,1,1,0,0
+held_person,android_all,motion,10,Standing + Outside,1,1,0,2.847222222
+held_person,android_all,motion,11,Walking + Indoor,3,6,0,0
+held_person,android_all,motion,12,Walking + Outside,7,13,0,11.45810612
+held_person,android_all,motion,13,Walking + Shopping,2,2,0,0
+held_person,android_all,motion,14,Walking + Talking,6,15,0,30.34314431
+held_person,android_all,audio,0,Cycling + Exercise,5,13,0,17.09951722
+held_person,android_all,audio,1,Lying + Sleeping,13,35,0,59.2865834
+held_person,android_all,audio,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_all,audio,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,audio,4,Running + Exercise,1,3,0,0
+held_person,android_all,audio,5,Sitting + In Car,3,8,0,18.73880859
+held_person,android_all,audio,6,Sitting + In Meeting,7,10,0,36.77242656
+held_person,android_all,audio,7,Sitting + Surfing In Internet,11,24,0,16.7489001
+held_person,android_all,audio,8,Sitting + Watch TV,7,17,0,27.63917225
+held_person,android_all,audio,9,Standing + Inside,1,1,0,0
+held_person,android_all,audio,10,Standing + Outside,1,1,0,0
+held_person,android_all,audio,11,Walking + Indoor,3,6,0,0.25
+held_person,android_all,audio,12,Walking + Outside,7,13,0,5.697482935
+held_person,android_all,audio,13,Walking + Shopping,2,2,0,0
+held_person,android_all,audio,14,Walking + Talking,6,15,0,6.931832874
+held_person,android_all,no_lat,0,Cycling + Exercise,5,13,0,37.16214916
+held_person,android_all,no_lat,1,Lying + Sleeping,13,35,0,60.9445013
+held_person,android_all,no_lat,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_all,no_lat,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,no_lat,4,Running + Exercise,1,3,0,0
+held_person,android_all,no_lat,5,Sitting + In Car,3,8,0,26.33974971
+held_person,android_all,no_lat,6,Sitting + In Meeting,7,10,0,27.11086062
+held_person,android_all,no_lat,7,Sitting + Surfing In Internet,11,24,0,7.895855887
+held_person,android_all,no_lat,8,Sitting + Watch TV,7,17,0,33.72940906
+held_person,android_all,no_lat,9,Standing + Inside,1,1,0,0
+held_person,android_all,no_lat,10,Standing + Outside,1,1,0,0
+held_person,android_all,no_lat,11,Walking + Indoor,3,6,0,0
+held_person,android_all,no_lat,12,Walking + Outside,7,13,0,3.521935478
+held_person,android_all,no_lat,13,Walking + Shopping,2,2,0,0
+held_person,android_all,no_lat,14,Walking + Talking,6,15,0,30.92050449
+held_person,android_all,leaf5,0,Cycling + Exercise,5,13,0,38.28461588
+held_person,android_all,leaf5,1,Lying + Sleeping,13,35,0,61.7919917
+held_person,android_all,leaf5,2,Lying + Surfing In Internet,4,10,0,0.1639344262
+held_person,android_all,leaf5,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,leaf5,4,Running + Exercise,1,3,0,0
+held_person,android_all,leaf5,5,Sitting + In Car,3,8,0,29.4880741
+held_person,android_all,leaf5,6,Sitting + In Meeting,7,10,0,28.8568891
+held_person,android_all,leaf5,7,Sitting + Surfing In Internet,11,24,0,14.79812647
+held_person,android_all,leaf5,8,Sitting + Watch TV,7,17,0,36.53794043
+held_person,android_all,leaf5,9,Standing + Inside,1,1,0,0
+held_person,android_all,leaf5,10,Standing + Outside,1,1,0,0.7142857143
+held_person,android_all,leaf5,11,Walking + Indoor,3,6,0,1.015001052
+held_person,android_all,leaf5,12,Walking + Outside,7,13,0,3.511630184
+held_person,android_all,leaf5,13,Walking + Shopping,2,2,0,0
+held_person,android_all,leaf5,14,Walking + Talking,6,15,0,29.50426424
+held_person,android_all,majority,0,Cycling + Exercise,5,13,0,0
+held_person,android_all,majority,1,Lying + Sleeping,13,35,0,34.82587065
+held_person,android_all,majority,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_all,majority,3,Lying + Watching TV,3,8,0,0
+held_person,android_all,majority,4,Running + Exercise,1,3,0,0
+held_person,android_all,majority,5,Sitting + In Car,3,8,0,0
+held_person,android_all,majority,6,Sitting + In Meeting,7,10,0,0
+held_person,android_all,majority,7,Sitting + Surfing In Internet,11,24,0,0
+held_person,android_all,majority,8,Sitting + Watch TV,7,17,0,0
+held_person,android_all,majority,9,Standing + Inside,1,1,0,0
+held_person,android_all,majority,10,Standing + Outside,1,1,0,0
+held_person,android_all,majority,11,Walking + Indoor,3,6,0,0
+held_person,android_all,majority,12,Walking + Outside,7,13,0,0
+held_person,android_all,majority,13,Walking + Shopping,2,2,0,0
+held_person,android_all,majority,14,Walking + Talking,6,15,0,0
+held_person,android_seen,common_g,0,Cycling + Exercise,5,13,0,38.59505367
+held_person,android_seen,common_g,1,Lying + Sleeping,12,34,0,64.36573118
+held_person,android_seen,common_g,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_seen,common_g,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,common_g,4,Running + Exercise,1,3,0,0
+held_person,android_seen,common_g,5,Sitting + In Car,2,6,0,15.33922672
+held_person,android_seen,common_g,6,Sitting + In Meeting,4,7,0,20.30572766
+held_person,android_seen,common_g,7,Sitting + Surfing In Internet,8,21,0,5.879006323
+held_person,android_seen,common_g,8,Sitting + Watch TV,6,16,0,36.32058255
+held_person,android_seen,common_g,9,Standing + Inside,1,1,0,0
+held_person,android_seen,common_g,10,Standing + Outside,0,0,0,0
+held_person,android_seen,common_g,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,common_g,12,Walking + Outside,3,7,0,3.89102894
+held_person,android_seen,common_g,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,common_g,14,Walking + Talking,6,15,0,34.29712905
+held_person,android_seen,native,0,Cycling + Exercise,5,13,0,29.83511641
+held_person,android_seen,native,1,Lying + Sleeping,12,34,0,67.32036225
+held_person,android_seen,native,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_seen,native,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,native,4,Running + Exercise,1,3,0,0
+held_person,android_seen,native,5,Sitting + In Car,2,6,0,8.524697134
+held_person,android_seen,native,6,Sitting + In Meeting,4,7,0,25.48032562
+held_person,android_seen,native,7,Sitting + Surfing In Internet,8,21,0,11.3460001
+held_person,android_seen,native,8,Sitting + Watch TV,6,16,0,34.66696826
+held_person,android_seen,native,9,Standing + Inside,1,1,0,0
+held_person,android_seen,native,10,Standing + Outside,0,0,0,0
+held_person,android_seen,native,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,native,12,Walking + Outside,3,7,0,2.346109637
+held_person,android_seen,native,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,native,14,Walking + Talking,6,15,0,24.40554832
+held_person,android_seen,shuffle,0,Cycling + Exercise,5,13,0,12.95425255
+held_person,android_seen,shuffle,1,Lying + Sleeping,12,34,0,39.70665828
+held_person,android_seen,shuffle,2,Lying + Surfing In Internet,4,10,0,1.359502903
+held_person,android_seen,shuffle,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,shuffle,4,Running + Exercise,1,3,0,0
+held_person,android_seen,shuffle,5,Sitting + In Car,2,6,0,2.484375516
+held_person,android_seen,shuffle,6,Sitting + In Meeting,4,7,0,9.230621469
+held_person,android_seen,shuffle,7,Sitting + Surfing In Internet,8,21,0,9.057166296
+held_person,android_seen,shuffle,8,Sitting + Watch TV,6,16,0,9.704500235
+held_person,android_seen,shuffle,9,Standing + Inside,1,1,0,0
+held_person,android_seen,shuffle,10,Standing + Outside,0,0,0,0
+held_person,android_seen,shuffle,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,shuffle,12,Walking + Outside,3,7,0,0.1428571429
+held_person,android_seen,shuffle,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,shuffle,14,Walking + Talking,6,15,0,9.178627911
+held_person,android_seen,motion,0,Cycling + Exercise,5,13,0,41.45183396
+held_person,android_seen,motion,1,Lying + Sleeping,12,34,0,45.62004496
+held_person,android_seen,motion,2,Lying + Surfing In Internet,4,10,0,0.1041666667
+held_person,android_seen,motion,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,motion,4,Running + Exercise,1,3,0,0
+held_person,android_seen,motion,5,Sitting + In Car,2,6,0,9.658660949
+held_person,android_seen,motion,6,Sitting + In Meeting,4,7,0,6.613101478
+held_person,android_seen,motion,7,Sitting + Surfing In Internet,8,21,0,20.36413745
+held_person,android_seen,motion,8,Sitting + Watch TV,6,16,0,12.63651884
+held_person,android_seen,motion,9,Standing + Inside,1,1,0,0
+held_person,android_seen,motion,10,Standing + Outside,0,0,0,0
+held_person,android_seen,motion,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,motion,12,Walking + Outside,3,7,0,2.587724563
+held_person,android_seen,motion,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,motion,14,Walking + Talking,6,15,0,31.8572685
+held_person,android_seen,audio,0,Cycling + Exercise,5,13,0,17.60029276
+held_person,android_seen,audio,1,Lying + Sleeping,12,34,0,61.29874282
+held_person,android_seen,audio,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_seen,audio,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,audio,4,Running + Exercise,1,3,0,0
+held_person,android_seen,audio,5,Sitting + In Car,2,6,0,1.276293824
+held_person,android_seen,audio,6,Sitting + In Meeting,4,7,0,35.51022981
+held_person,android_seen,audio,7,Sitting + Surfing In Internet,8,21,0,13.57282384
+held_person,android_seen,audio,8,Sitting + Watch TV,6,16,0,29.70610347
+held_person,android_seen,audio,9,Standing + Inside,1,1,0,0
+held_person,android_seen,audio,10,Standing + Outside,0,0,0,0
+held_person,android_seen,audio,11,Walking + Indoor,2,5,0,0.2941176471
+held_person,android_seen,audio,12,Walking + Outside,3,7,0,5.115888647
+held_person,android_seen,audio,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,audio,14,Walking + Talking,6,15,0,7.1578859
+held_person,android_seen,no_lat,0,Cycling + Exercise,5,13,0,38.27165205
+held_person,android_seen,no_lat,1,Lying + Sleeping,12,34,0,64.09237436
+held_person,android_seen,no_lat,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_seen,no_lat,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,no_lat,4,Running + Exercise,1,3,0,0
+held_person,android_seen,no_lat,5,Sitting + In Car,2,6,0,15.82022927
+held_person,android_seen,no_lat,6,Sitting + In Meeting,4,7,0,19.09847055
+held_person,android_seen,no_lat,7,Sitting + Surfing In Internet,8,21,0,7.557341789
+held_person,android_seen,no_lat,8,Sitting + Watch TV,6,16,0,35.72374621
+held_person,android_seen,no_lat,9,Standing + Inside,1,1,0,0
+held_person,android_seen,no_lat,10,Standing + Outside,0,0,0,0
+held_person,android_seen,no_lat,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,no_lat,12,Walking + Outside,3,7,0,4.798456732
+held_person,android_seen,no_lat,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,no_lat,14,Walking + Talking,6,15,0,32.22292913
+held_person,android_seen,leaf5,0,Cycling + Exercise,5,13,0,39.18808621
+held_person,android_seen,leaf5,1,Lying + Sleeping,12,34,0,63.89349227
+held_person,android_seen,leaf5,2,Lying + Surfing In Internet,4,10,0,0.1823607427
+held_person,android_seen,leaf5,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,leaf5,4,Running + Exercise,1,3,0,0
+held_person,android_seen,leaf5,5,Sitting + In Car,2,6,0,18.03487073
+held_person,android_seen,leaf5,6,Sitting + In Meeting,4,7,0,21.68689213
+held_person,android_seen,leaf5,7,Sitting + Surfing In Internet,8,21,0,16.15397617
+held_person,android_seen,leaf5,8,Sitting + Watch TV,6,16,0,39.32158413
+held_person,android_seen,leaf5,9,Standing + Inside,1,1,0,0
+held_person,android_seen,leaf5,10,Standing + Outside,0,0,0,0
+held_person,android_seen,leaf5,11,Walking + Indoor,2,5,0,1.239548213
+held_person,android_seen,leaf5,12,Walking + Outside,3,7,0,1.29019129
+held_person,android_seen,leaf5,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,leaf5,14,Walking + Talking,6,15,0,30.95697437
+held_person,android_seen,majority,0,Cycling + Exercise,5,13,0,0
+held_person,android_seen,majority,1,Lying + Sleeping,12,34,0,38.20224719
+held_person,android_seen,majority,2,Lying + Surfing In Internet,4,10,0,0
+held_person,android_seen,majority,3,Lying + Watching TV,2,6,0,0
+held_person,android_seen,majority,4,Running + Exercise,1,3,0,0
+held_person,android_seen,majority,5,Sitting + In Car,2,6,0,0
+held_person,android_seen,majority,6,Sitting + In Meeting,4,7,0,0
+held_person,android_seen,majority,7,Sitting + Surfing In Internet,8,21,0,0
+held_person,android_seen,majority,8,Sitting + Watch TV,6,16,0,0
+held_person,android_seen,majority,9,Standing + Inside,1,1,0,0
+held_person,android_seen,majority,10,Standing + Outside,0,0,0,0
+held_person,android_seen,majority,11,Walking + Indoor,2,5,0,0
+held_person,android_seen,majority,12,Walking + Outside,3,7,0,0
+held_person,android_seen,majority,13,Walking + Shopping,0,0,0,0
+held_person,android_seen,majority,14,Walking + Talking,6,15,0,0
+held_person,android_new_pair,common_g,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,common_g,1,Lying + Sleeping,1,1,0,24.27110655
+held_person,android_new_pair,common_g,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,common_g,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,common_g,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,common_g,5,Sitting + In Car,1,2,0,54.59560512
+held_person,android_new_pair,common_g,6,Sitting + In Meeting,3,3,0,47.94187675
+held_person,android_new_pair,common_g,7,Sitting + Surfing In Internet,3,3,0,11.73076923
+held_person,android_new_pair,common_g,8,Sitting + Watch TV,1,1,0,18.39746283
+held_person,android_new_pair,common_g,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,common_g,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,common_g,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,common_g,12,Walking + Outside,4,6,0,0.7631578947
+held_person,android_new_pair,common_g,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,common_g,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,native,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,native,1,Lying + Sleeping,1,1,0,26.14417491
+held_person,android_new_pair,native,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,native,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,native,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,native,5,Sitting + In Car,1,2,0,54.95265162
+held_person,android_new_pair,native,6,Sitting + In Meeting,3,3,0,44.8690619
+held_person,android_new_pair,native,7,Sitting + Surfing In Internet,3,3,0,13.13456682
+held_person,android_new_pair,native,8,Sitting + Watch TV,1,1,0,20.84608284
+held_person,android_new_pair,native,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,native,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,native,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,native,12,Walking + Outside,4,6,0,1.815789474
+held_person,android_new_pair,native,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,native,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,shuffle,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,shuffle,1,Lying + Sleeping,1,1,0,14.95868239
+held_person,android_new_pair,shuffle,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,shuffle,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,shuffle,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,shuffle,5,Sitting + In Car,1,2,0,35.29463902
+held_person,android_new_pair,shuffle,6,Sitting + In Meeting,3,3,0,23.41678935
+held_person,android_new_pair,shuffle,7,Sitting + Surfing In Internet,3,3,0,19.62775784
+held_person,android_new_pair,shuffle,8,Sitting + Watch TV,1,1,0,2.311507937
+held_person,android_new_pair,shuffle,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,shuffle,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,shuffle,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,shuffle,12,Walking + Outside,4,6,0,1.954887218
+held_person,android_new_pair,shuffle,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,shuffle,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,motion,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,motion,1,Lying + Sleeping,1,1,0,16.78206577
+held_person,android_new_pair,motion,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,motion,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,motion,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,motion,5,Sitting + In Car,1,2,0,54.97452547
+held_person,android_new_pair,motion,6,Sitting + In Meeting,3,3,0,39.53671329
+held_person,android_new_pair,motion,7,Sitting + Surfing In Internet,3,3,0,0.3846153846
+held_person,android_new_pair,motion,8,Sitting + Watch TV,1,1,0,0.5555555556
+held_person,android_new_pair,motion,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,motion,10,Standing + Outside,1,1,0,5
+held_person,android_new_pair,motion,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,motion,12,Walking + Outside,4,6,0,26.64843928
+held_person,android_new_pair,motion,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,motion,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,audio,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,audio,1,Lying + Sleeping,1,1,0,30.93734529
+held_person,android_new_pair,audio,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,audio,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,audio,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,audio,5,Sitting + In Car,1,2,0,59.79003023
+held_person,android_new_pair,audio,6,Sitting + In Meeting,3,3,0,40.55560626
+held_person,android_new_pair,audio,7,Sitting + Surfing In Internet,3,3,0,31.62867304
+held_person,android_new_pair,audio,8,Sitting + Watch TV,1,1,0,7.85553662
+held_person,android_new_pair,audio,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,audio,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,audio,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,audio,12,Walking + Outside,4,6,0,6.736842105
+held_person,android_new_pair,audio,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,audio,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,no_lat,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,no_lat,1,Lying + Sleeping,1,1,0,24.59660822
+held_person,android_new_pair,no_lat,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,no_lat,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,no_lat,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,no_lat,5,Sitting + In Car,1,2,0,52.63733006
+held_person,android_new_pair,no_lat,6,Sitting + In Meeting,3,3,0,46.09903128
+held_person,android_new_pair,no_lat,7,Sitting + Surfing In Internet,3,3,0,9.787545788
+held_person,android_new_pair,no_lat,8,Sitting + Watch TV,1,1,0,16.83150183
+held_person,android_new_pair,no_lat,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,no_lat,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,no_lat,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,no_lat,12,Walking + Outside,4,6,0,1.503759398
+held_person,android_new_pair,no_lat,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,no_lat,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,leaf5,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,leaf5,1,Lying + Sleeping,1,1,0,33.34180454
+held_person,android_new_pair,leaf5,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,leaf5,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,leaf5,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,leaf5,5,Sitting + In Car,1,2,0,57.93633293
+held_person,android_new_pair,leaf5,6,Sitting + In Meeting,3,3,0,45.34432234
+held_person,android_new_pair,leaf5,7,Sitting + Surfing In Internet,3,3,0,4.196886447
+held_person,android_new_pair,leaf5,8,Sitting + Watch TV,1,1,0,9.227762434
+held_person,android_new_pair,leaf5,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,leaf5,10,Standing + Outside,1,1,0,1.25
+held_person,android_new_pair,leaf5,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,leaf5,12,Walking + Outside,4,6,0,6.537593985
+held_person,android_new_pair,leaf5,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,leaf5,14,Walking + Talking,0,0,0,0
+held_person,android_new_pair,majority,0,Cycling + Exercise,0,0,0,0
+held_person,android_new_pair,majority,1,Lying + Sleeping,1,1,0,8.695652174
+held_person,android_new_pair,majority,2,Lying + Surfing In Internet,0,0,0,0
+held_person,android_new_pair,majority,3,Lying + Watching TV,1,2,0,0
+held_person,android_new_pair,majority,4,Running + Exercise,0,0,0,0
+held_person,android_new_pair,majority,5,Sitting + In Car,1,2,0,0
+held_person,android_new_pair,majority,6,Sitting + In Meeting,3,3,0,0
+held_person,android_new_pair,majority,7,Sitting + Surfing In Internet,3,3,0,0
+held_person,android_new_pair,majority,8,Sitting + Watch TV,1,1,0,0
+held_person,android_new_pair,majority,9,Standing + Inside,0,0,0,0
+held_person,android_new_pair,majority,10,Standing + Outside,1,1,0,0
+held_person,android_new_pair,majority,11,Walking + Indoor,1,1,0,0
+held_person,android_new_pair,majority,12,Walking + Outside,4,6,0,0
+held_person,android_new_pair,majority,13,Walking + Shopping,2,2,0,0
+held_person,android_new_pair,majority,14,Walking + Talking,0,0,0,0
+held_person,iphone_all,common_g,0,Cycling + Exercise,10,25,0,29.66915329
+held_person,iphone_all,common_g,1,Lying + Sleeping,23,59,0,64.64190854
+held_person,iphone_all,common_g,2,Lying + Surfing In Internet,3,4,0,0
+held_person,iphone_all,common_g,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,common_g,4,Running + Exercise,4,5,0,0
+held_person,iphone_all,common_g,5,Sitting + In Car,13,33,0,49.26858273
+held_person,iphone_all,common_g,6,Sitting + In Meeting,9,16,0,33.73629019
+held_person,iphone_all,common_g,7,Sitting + Surfing In Internet,8,18,0,4.728120009
+held_person,iphone_all,common_g,8,Sitting + Watch TV,7,17,0,17.20824987
+held_person,iphone_all,common_g,9,Standing + Inside,5,9,0,18.18178224
+held_person,iphone_all,common_g,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,common_g,11,Walking + Indoor,3,5,0,1.25
+held_person,iphone_all,common_g,12,Walking + Outside,8,19,0,16.03881366
+held_person,iphone_all,common_g,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,common_g,14,Walking + Talking,11,23,0,22.11033321
+held_person,iphone_all,native,0,Cycling + Exercise,10,25,0,32.60369266
+held_person,iphone_all,native,1,Lying + Sleeping,23,59,0,67.54727854
+held_person,iphone_all,native,2,Lying + Surfing In Internet,3,4,0,2.914679468
+held_person,iphone_all,native,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,native,4,Running + Exercise,4,5,0,0
+held_person,iphone_all,native,5,Sitting + In Car,13,33,0,48.69739383
+held_person,iphone_all,native,6,Sitting + In Meeting,9,16,0,37.99518177
+held_person,iphone_all,native,7,Sitting + Surfing In Internet,8,18,0,6.308831466
+held_person,iphone_all,native,8,Sitting + Watch TV,7,17,0,16.32805136
+held_person,iphone_all,native,9,Standing + Inside,5,9,0,18.53999704
+held_person,iphone_all,native,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,native,11,Walking + Indoor,3,5,0,0.3125
+held_person,iphone_all,native,12,Walking + Outside,8,19,0,14.13801844
+held_person,iphone_all,native,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,native,14,Walking + Talking,11,23,0,20.15045397
+held_person,iphone_all,shuffle,0,Cycling + Exercise,10,25,0,14.07187541
+held_person,iphone_all,shuffle,1,Lying + Sleeping,23,59,0,41.36585039
+held_person,iphone_all,shuffle,2,Lying + Surfing In Internet,3,4,0,0
+held_person,iphone_all,shuffle,3,Lying + Watching TV,5,5,0,0.8933080808
+held_person,iphone_all,shuffle,4,Running + Exercise,4,5,0,0.7081280788
+held_person,iphone_all,shuffle,5,Sitting + In Car,13,33,0,20.29628908
+held_person,iphone_all,shuffle,6,Sitting + In Meeting,9,16,0,14.94173182
+held_person,iphone_all,shuffle,7,Sitting + Surfing In Internet,8,18,0,3.138265173
+held_person,iphone_all,shuffle,8,Sitting + Watch TV,7,17,0,4.625736388
+held_person,iphone_all,shuffle,9,Standing + Inside,5,9,0,2.525495047
+held_person,iphone_all,shuffle,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,shuffle,11,Walking + Indoor,3,5,0,1.114551084
+held_person,iphone_all,shuffle,12,Walking + Outside,8,19,0,3.645495111
+held_person,iphone_all,shuffle,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,shuffle,14,Walking + Talking,11,23,0,8.371198464
+held_person,iphone_all,motion,0,Cycling + Exercise,10,25,0,23.63692643
+held_person,iphone_all,motion,1,Lying + Sleeping,23,59,0,44.82445966
+held_person,iphone_all,motion,2,Lying + Surfing In Internet,3,4,0,0
+held_person,iphone_all,motion,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,motion,4,Running + Exercise,4,5,0,22.71887097
+held_person,iphone_all,motion,5,Sitting + In Car,13,33,0,46.7036133
+held_person,iphone_all,motion,6,Sitting + In Meeting,9,16,0,11.95053724
+held_person,iphone_all,motion,7,Sitting + Surfing In Internet,8,18,0,6.820638334
+held_person,iphone_all,motion,8,Sitting + Watch TV,7,17,0,8.166841002
+held_person,iphone_all,motion,9,Standing + Inside,5,9,0,15.51104779
+held_person,iphone_all,motion,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,motion,11,Walking + Indoor,3,5,0,1.837773617
+held_person,iphone_all,motion,12,Walking + Outside,8,19,0,9.918763475
+held_person,iphone_all,motion,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,motion,14,Walking + Talking,11,23,0,23.39844563
+held_person,iphone_all,audio,0,Cycling + Exercise,10,25,0,31.55918088
+held_person,iphone_all,audio,1,Lying + Sleeping,23,59,0,65.82047975
+held_person,iphone_all,audio,2,Lying + Surfing In Internet,3,4,0,0.4006410256
+held_person,iphone_all,audio,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,audio,4,Running + Exercise,4,5,0,0
+held_person,iphone_all,audio,5,Sitting + In Car,13,33,0,36.56905948
+held_person,iphone_all,audio,6,Sitting + In Meeting,9,16,0,34.10777638
+held_person,iphone_all,audio,7,Sitting + Surfing In Internet,8,18,0,10.43956774
+held_person,iphone_all,audio,8,Sitting + Watch TV,7,17,0,23.27591668
+held_person,iphone_all,audio,9,Standing + Inside,5,9,0,0
+held_person,iphone_all,audio,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,audio,11,Walking + Indoor,3,5,0,0
+held_person,iphone_all,audio,12,Walking + Outside,8,19,0,2.76919474
+held_person,iphone_all,audio,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,audio,14,Walking + Talking,11,23,0,7.659885767
+held_person,iphone_all,no_lat,0,Cycling + Exercise,10,25,0,29.96270538
+held_person,iphone_all,no_lat,1,Lying + Sleeping,23,59,0,64.61552352
+held_person,iphone_all,no_lat,2,Lying + Surfing In Internet,3,4,0,0
+held_person,iphone_all,no_lat,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,no_lat,4,Running + Exercise,4,5,0,0.3637566138
+held_person,iphone_all,no_lat,5,Sitting + In Car,13,33,0,48.89292865
+held_person,iphone_all,no_lat,6,Sitting + In Meeting,9,16,0,33.32758918
+held_person,iphone_all,no_lat,7,Sitting + Surfing In Internet,8,18,0,4.588811981
+held_person,iphone_all,no_lat,8,Sitting + Watch TV,7,17,0,17.00965866
+held_person,iphone_all,no_lat,9,Standing + Inside,5,9,0,17.51479815
+held_person,iphone_all,no_lat,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,no_lat,11,Walking + Indoor,3,5,0,2.463235294
+held_person,iphone_all,no_lat,12,Walking + Outside,8,19,0,15.46494633
+held_person,iphone_all,no_lat,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,no_lat,14,Walking + Talking,11,23,0,21.92260263
+held_person,iphone_all,leaf5,0,Cycling + Exercise,10,25,0,30.5556542
+held_person,iphone_all,leaf5,1,Lying + Sleeping,23,59,0,63.02804375
+held_person,iphone_all,leaf5,2,Lying + Surfing In Internet,3,4,0,1.319857988
+held_person,iphone_all,leaf5,3,Lying + Watching TV,5,5,0,0.3033088235
+held_person,iphone_all,leaf5,4,Running + Exercise,4,5,0,0.2678571429
+held_person,iphone_all,leaf5,5,Sitting + In Car,13,33,0,46.51878296
+held_person,iphone_all,leaf5,6,Sitting + In Meeting,9,16,0,34.97868744
+held_person,iphone_all,leaf5,7,Sitting + Surfing In Internet,8,18,0,7.30120363
+held_person,iphone_all,leaf5,8,Sitting + Watch TV,7,17,0,14.69712155
+held_person,iphone_all,leaf5,9,Standing + Inside,5,9,0,12.86595432
+held_person,iphone_all,leaf5,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,leaf5,11,Walking + Indoor,3,5,0,22.2607255
+held_person,iphone_all,leaf5,12,Walking + Outside,8,19,0,16.33669079
+held_person,iphone_all,leaf5,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,leaf5,14,Walking + Talking,11,23,0,14.6884657
+held_person,iphone_all,majority,0,Cycling + Exercise,10,25,0,0
+held_person,iphone_all,majority,1,Lying + Sleeping,23,59,0,38.68852459
+held_person,iphone_all,majority,2,Lying + Surfing In Internet,3,4,0,0
+held_person,iphone_all,majority,3,Lying + Watching TV,5,5,0,0
+held_person,iphone_all,majority,4,Running + Exercise,4,5,0,0
+held_person,iphone_all,majority,5,Sitting + In Car,13,33,0,0
+held_person,iphone_all,majority,6,Sitting + In Meeting,9,16,0,0
+held_person,iphone_all,majority,7,Sitting + Surfing In Internet,8,18,0,0
+held_person,iphone_all,majority,8,Sitting + Watch TV,7,17,0,0
+held_person,iphone_all,majority,9,Standing + Inside,5,9,0,0
+held_person,iphone_all,majority,10,Standing + Outside,2,3,1,0
+held_person,iphone_all,majority,11,Walking + Indoor,3,5,0,0
+held_person,iphone_all,majority,12,Walking + Outside,8,19,0,0
+held_person,iphone_all,majority,13,Walking + Shopping,3,5,0,0
+held_person,iphone_all,majority,14,Walking + Talking,11,23,0,0
+held_person,iphone_seen,common_g,0,Cycling + Exercise,8,22,0,31.99498882
+held_person,iphone_seen,common_g,1,Lying + Sleeping,23,59,0,66.46226816
+held_person,iphone_seen,common_g,2,Lying + Surfing In Internet,2,3,0,0
+held_person,iphone_seen,common_g,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,common_g,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,common_g,5,Sitting + In Car,11,30,0,54.01303498
+held_person,iphone_seen,common_g,6,Sitting + In Meeting,6,11,0,28.45398872
+held_person,iphone_seen,common_g,7,Sitting + Surfing In Internet,6,16,0,5.880782877
+held_person,iphone_seen,common_g,8,Sitting + Watch TV,7,17,0,18.06673847
+held_person,iphone_seen,common_g,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,common_g,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,common_g,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,common_g,12,Walking + Outside,6,17,0,20.25389175
+held_person,iphone_seen,common_g,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,common_g,14,Walking + Talking,7,16,0,27.40078919
+held_person,iphone_seen,native,0,Cycling + Exercise,8,22,0,35.80211659
+held_person,iphone_seen,native,1,Lying + Sleeping,23,59,0,70.12802855
+held_person,iphone_seen,native,2,Lying + Surfing In Internet,2,3,0,0.9845938375
+held_person,iphone_seen,native,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,native,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,native,5,Sitting + In Car,11,30,0,53.94327697
+held_person,iphone_seen,native,6,Sitting + In Meeting,6,11,0,32.24444174
+held_person,iphone_seen,native,7,Sitting + Surfing In Internet,6,16,0,7.714755109
+held_person,iphone_seen,native,8,Sitting + Watch TV,7,17,0,17.3511622
+held_person,iphone_seen,native,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,native,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,native,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,native,12,Walking + Outside,6,17,0,17.9381414
+held_person,iphone_seen,native,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,native,14,Walking + Talking,7,16,0,26.11432068
+held_person,iphone_seen,shuffle,0,Cycling + Exercise,8,22,0,15.24938831
+held_person,iphone_seen,shuffle,1,Lying + Sleeping,23,59,0,46.57611176
+held_person,iphone_seen,shuffle,2,Lying + Surfing In Internet,2,3,0,0
+held_person,iphone_seen,shuffle,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,shuffle,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,shuffle,5,Sitting + In Car,11,30,0,21.93611034
+held_person,iphone_seen,shuffle,6,Sitting + In Meeting,6,11,0,10.89664178
+held_person,iphone_seen,shuffle,7,Sitting + Surfing In Internet,6,16,0,3.525965651
+held_person,iphone_seen,shuffle,8,Sitting + Watch TV,7,17,0,4.884595618
+held_person,iphone_seen,shuffle,9,Standing + Inside,2,4,0,0.2941176471
+held_person,iphone_seen,shuffle,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,shuffle,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,shuffle,12,Walking + Outside,6,17,0,4.333078329
+held_person,iphone_seen,shuffle,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,shuffle,14,Walking + Talking,7,16,0,8.396141138
+held_person,iphone_seen,motion,0,Cycling + Exercise,8,22,0,23.69379138
+held_person,iphone_seen,motion,1,Lying + Sleeping,23,59,0,47.33566279
+held_person,iphone_seen,motion,2,Lying + Surfing In Internet,2,3,0,0
+held_person,iphone_seen,motion,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,motion,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,motion,5,Sitting + In Car,11,30,0,50.6676278
+held_person,iphone_seen,motion,6,Sitting + In Meeting,6,11,0,6.969490829
+held_person,iphone_seen,motion,7,Sitting + Surfing In Internet,6,16,0,7.966779416
+held_person,iphone_seen,motion,8,Sitting + Watch TV,7,17,0,8.207842839
+held_person,iphone_seen,motion,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,motion,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,motion,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,motion,12,Walking + Outside,6,17,0,12.3485695
+held_person,iphone_seen,motion,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,motion,14,Walking + Talking,7,16,0,24.0436124
+held_person,iphone_seen,audio,0,Cycling + Exercise,8,22,0,34.98239503
+held_person,iphone_seen,audio,1,Lying + Sleeping,23,59,0,67.98460146
+held_person,iphone_seen,audio,2,Lying + Surfing In Internet,2,3,0,0.2631578947
+held_person,iphone_seen,audio,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,audio,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,audio,5,Sitting + In Car,11,30,0,40.25492218
+held_person,iphone_seen,audio,6,Sitting + In Meeting,6,11,0,25.40065373
+held_person,iphone_seen,audio,7,Sitting + Surfing In Internet,6,16,0,11.58333054
+held_person,iphone_seen,audio,8,Sitting + Watch TV,7,17,0,26.20372496
+held_person,iphone_seen,audio,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,audio,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,audio,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,audio,12,Walking + Outside,6,17,0,3.350667989
+held_person,iphone_seen,audio,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,audio,14,Walking + Talking,7,16,0,8.128356265
+held_person,iphone_seen,no_lat,0,Cycling + Exercise,8,22,0,32.57961659
+held_person,iphone_seen,no_lat,1,Lying + Sleeping,23,59,0,66.4239422
+held_person,iphone_seen,no_lat,2,Lying + Surfing In Internet,2,3,0,0
+held_person,iphone_seen,no_lat,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,no_lat,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,no_lat,5,Sitting + In Car,11,30,0,54.04509282
+held_person,iphone_seen,no_lat,6,Sitting + In Meeting,6,11,0,28.05428482
+held_person,iphone_seen,no_lat,7,Sitting + Surfing In Internet,6,16,0,5.665052318
+held_person,iphone_seen,no_lat,8,Sitting + Watch TV,7,17,0,17.76000771
+held_person,iphone_seen,no_lat,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,no_lat,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,no_lat,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,no_lat,12,Walking + Outside,6,17,0,19.60246258
+held_person,iphone_seen,no_lat,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,no_lat,14,Walking + Talking,7,16,0,27.61227616
+held_person,iphone_seen,leaf5,0,Cycling + Exercise,8,22,0,32.77626423
+held_person,iphone_seen,leaf5,1,Lying + Sleeping,23,59,0,64.33425623
+held_person,iphone_seen,leaf5,2,Lying + Surfing In Internet,2,3,0,0.15625
+held_person,iphone_seen,leaf5,3,Lying + Watching TV,2,2,0,0.2380952381
+held_person,iphone_seen,leaf5,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,leaf5,5,Sitting + In Car,11,30,0,50.9709401
+held_person,iphone_seen,leaf5,6,Sitting + In Meeting,6,11,0,29.79490818
+held_person,iphone_seen,leaf5,7,Sitting + Surfing In Internet,6,16,0,9.283403713
+held_person,iphone_seen,leaf5,8,Sitting + Watch TV,7,17,0,15.40398096
+held_person,iphone_seen,leaf5,9,Standing + Inside,2,4,0,1.935697852
+held_person,iphone_seen,leaf5,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,leaf5,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,leaf5,12,Walking + Outside,6,17,0,20.93295782
+held_person,iphone_seen,leaf5,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,leaf5,14,Walking + Talking,7,16,0,19.15381922
+held_person,iphone_seen,majority,0,Cycling + Exercise,8,22,0,0
+held_person,iphone_seen,majority,1,Lying + Sleeping,23,59,0,45.55984556
+held_person,iphone_seen,majority,2,Lying + Surfing In Internet,2,3,0,0
+held_person,iphone_seen,majority,3,Lying + Watching TV,2,2,0,0
+held_person,iphone_seen,majority,4,Running + Exercise,0,0,0,0
+held_person,iphone_seen,majority,5,Sitting + In Car,11,30,0,0
+held_person,iphone_seen,majority,6,Sitting + In Meeting,6,11,0,0
+held_person,iphone_seen,majority,7,Sitting + Surfing In Internet,6,16,0,0
+held_person,iphone_seen,majority,8,Sitting + Watch TV,7,17,0,0
+held_person,iphone_seen,majority,9,Standing + Inside,2,4,0,0
+held_person,iphone_seen,majority,10,Standing + Outside,0,0,0,0
+held_person,iphone_seen,majority,11,Walking + Indoor,1,3,0,0
+held_person,iphone_seen,majority,12,Walking + Outside,6,17,0,0
+held_person,iphone_seen,majority,13,Walking + Shopping,0,0,0,0
+held_person,iphone_seen,majority,14,Walking + Talking,7,16,0,0
+held_person,iphone_new_pair,common_g,0,Cycling + Exercise,2,3,0,19.24717023
+held_person,iphone_new_pair,common_g,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,common_g,2,Lying + Surfing In Internet,1,1,0,0
+held_person,iphone_new_pair,common_g,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,common_g,4,Running + Exercise,4,5,0,0
+held_person,iphone_new_pair,common_g,5,Sitting + In Car,2,3,0,18.9147738
+held_person,iphone_new_pair,common_g,6,Sitting + In Meeting,3,5,0,50.28074949
+held_person,iphone_new_pair,common_g,7,Sitting + Surfing In Internet,2,2,0,0
+held_person,iphone_new_pair,common_g,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,common_g,9,Standing + Inside,3,5,0,33.08823529
+held_person,iphone_new_pair,common_g,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,common_g,11,Walking + Indoor,2,2,0,2.857142857
+held_person,iphone_new_pair,common_g,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,common_g,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,common_g,14,Walking + Talking,4,7,0,10.84674164
+held_person,iphone_new_pair,native,0,Cycling + Exercise,2,3,0,16.770381
+held_person,iphone_new_pair,native,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,native,2,Lying + Surfing In Internet,1,1,0,7.5
+held_person,iphone_new_pair,native,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,native,4,Running + Exercise,4,5,0,0
+held_person,iphone_new_pair,native,5,Sitting + In Car,2,3,0,19.15351476
+held_person,iphone_new_pair,native,6,Sitting + In Meeting,3,5,0,55.61112389
+held_person,iphone_new_pair,native,7,Sitting + Surfing In Internet,2,2,0,0.2631578947
+held_person,iphone_new_pair,native,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,native,9,Standing + Inside,3,5,0,32.55417957
+held_person,iphone_new_pair,native,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,native,11,Walking + Indoor,2,2,0,0.7142857143
+held_person,iphone_new_pair,native,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,native,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,native,14,Walking + Talking,4,7,0,6.935121682
+held_person,iphone_new_pair,shuffle,0,Cycling + Exercise,2,3,0,7.223607023
+held_person,iphone_new_pair,shuffle,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,shuffle,2,Lying + Surfing In Internet,1,1,0,0
+held_person,iphone_new_pair,shuffle,3,Lying + Watching TV,3,3,0,1.769230769
+held_person,iphone_new_pair,shuffle,4,Running + Exercise,4,5,0,1.111111111
+held_person,iphone_new_pair,shuffle,5,Sitting + In Car,2,3,0,10.1217178
+held_person,iphone_new_pair,shuffle,6,Sitting + In Meeting,3,5,0,27.42677656
+held_person,iphone_new_pair,shuffle,7,Sitting + Surfing In Internet,2,2,0,0.9126984127
+held_person,iphone_new_pair,shuffle,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,shuffle,9,Standing + Inside,3,5,0,4.350490196
+held_person,iphone_new_pair,shuffle,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,shuffle,11,Walking + Indoor,2,2,0,2.678571429
+held_person,iphone_new_pair,shuffle,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,shuffle,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,shuffle,14,Walking + Talking,4,7,0,8.247229615
+held_person,iphone_new_pair,motion,0,Cycling + Exercise,2,3,0,23.24859008
+held_person,iphone_new_pair,motion,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,motion,2,Lying + Surfing In Internet,1,1,0,0
+held_person,iphone_new_pair,motion,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,motion,4,Running + Exercise,4,5,0,46.53905602
+held_person,iphone_new_pair,motion,5,Sitting + In Car,2,3,0,21.15771501
+held_person,iphone_new_pair,motion,6,Sitting + In Meeting,3,5,0,28.3875517
+held_person,iphone_new_pair,motion,7,Sitting + Surfing In Internet,2,2,0,0
+held_person,iphone_new_pair,motion,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,motion,9,Standing + Inside,3,5,0,32.20916261
+held_person,iphone_new_pair,motion,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,motion,11,Walking + Indoor,2,2,0,4.676948052
+held_person,iphone_new_pair,motion,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,motion,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,motion,14,Walking + Talking,4,7,0,21.91997029
+held_person,iphone_new_pair,audio,0,Cycling + Exercise,2,3,0,11.52904529
+held_person,iphone_new_pair,audio,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,audio,2,Lying + Surfing In Internet,1,1,0,0.625
+held_person,iphone_new_pair,audio,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,audio,4,Running + Exercise,4,5,0,0
+held_person,iphone_new_pair,audio,5,Sitting + In Car,2,3,0,16.55101128
+held_person,iphone_new_pair,audio,6,Sitting + In Meeting,3,5,0,57.71949372
+held_person,iphone_new_pair,audio,7,Sitting + Surfing In Internet,2,2,0,4.999933374
+held_person,iphone_new_pair,audio,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,audio,9,Standing + Inside,3,5,0,0
+held_person,iphone_new_pair,audio,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,audio,11,Walking + Indoor,2,2,0,0
+held_person,iphone_new_pair,audio,12,Walking + Outside,2,2,0,0.2631578947
+held_person,iphone_new_pair,audio,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,audio,14,Walking + Talking,4,7,0,6.1354289
+held_person,iphone_new_pair,no_lat,0,Cycling + Exercise,2,3,0,18.25575203
+held_person,iphone_new_pair,no_lat,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,no_lat,2,Lying + Surfing In Internet,1,1,0,0
+held_person,iphone_new_pair,no_lat,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,no_lat,4,Running + Exercise,4,5,0,0.625
+held_person,iphone_new_pair,no_lat,5,Sitting + In Car,2,3,0,15.66006904
+held_person,iphone_new_pair,no_lat,6,Sitting + In Meeting,3,5,0,49.22058842
+held_person,iphone_new_pair,no_lat,7,Sitting + Surfing In Internet,2,2,0,0
+held_person,iphone_new_pair,no_lat,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,no_lat,9,Standing + Inside,3,5,0,33.33333333
+held_person,iphone_new_pair,no_lat,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,no_lat,11,Walking + Indoor,2,2,0,5.625
+held_person,iphone_new_pair,no_lat,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,no_lat,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,no_lat,14,Walking + Talking,4,7,0,9.887812268
+held_person,iphone_new_pair,leaf5,0,Cycling + Exercise,2,3,0,18.6997651
+held_person,iphone_new_pair,leaf5,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,leaf5,2,Lying + Surfing In Internet,1,1,0,4.560897436
+held_person,iphone_new_pair,leaf5,3,Lying + Watching TV,3,3,0,0.3846153846
+held_person,iphone_new_pair,leaf5,4,Running + Exercise,4,5,0,0.6066176471
+held_person,iphone_new_pair,leaf5,5,Sitting + In Car,2,3,0,15.84033845
+held_person,iphone_new_pair,leaf5,6,Sitting + In Meeting,3,5,0,51.14761795
+held_person,iphone_new_pair,leaf5,7,Sitting + Surfing In Internet,2,2,0,0
+held_person,iphone_new_pair,leaf5,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,leaf5,9,Standing + Inside,3,5,0,29.36412424
+held_person,iphone_new_pair,leaf5,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,leaf5,11,Walking + Indoor,2,2,0,55.30885781
+held_person,iphone_new_pair,leaf5,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,leaf5,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,leaf5,14,Walking + Talking,4,7,0,5.638867918
+held_person,iphone_new_pair,majority,0,Cycling + Exercise,2,3,0,0
+held_person,iphone_new_pair,majority,1,Lying + Sleeping,0,0,0,0
+held_person,iphone_new_pair,majority,2,Lying + Surfing In Internet,1,1,0,0
+held_person,iphone_new_pair,majority,3,Lying + Watching TV,3,3,0,0
+held_person,iphone_new_pair,majority,4,Running + Exercise,4,5,0,0
+held_person,iphone_new_pair,majority,5,Sitting + In Car,2,3,0,0
+held_person,iphone_new_pair,majority,6,Sitting + In Meeting,3,5,0,0
+held_person,iphone_new_pair,majority,7,Sitting + Surfing In Internet,2,2,0,0
+held_person,iphone_new_pair,majority,8,Sitting + Watch TV,0,0,0,0
+held_person,iphone_new_pair,majority,9,Standing + Inside,3,5,0,0
+held_person,iphone_new_pair,majority,10,Standing + Outside,2,3,1,0
+held_person,iphone_new_pair,majority,11,Walking + Indoor,2,2,0,0
+held_person,iphone_new_pair,majority,12,Walking + Outside,2,2,0,0
+held_person,iphone_new_pair,majority,13,Walking + Shopping,3,5,0,0
+held_person,iphone_new_pair,majority,14,Walking + Talking,4,7,0,0

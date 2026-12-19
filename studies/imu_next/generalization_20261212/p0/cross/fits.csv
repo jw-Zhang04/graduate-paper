@@ -1,0 +1,17 @@
+dataset,direction,round,method,train_windows,B_records,support_vectors,decisions
+phone,0,0,native,776,194,758,1552
+phone,0,0,common_g,776,194,755,1552
+phone,0,1,native,776,194,749,1552
+phone,0,1,common_g,776,194,751,1552
+phone,0,2,native,776,194,764,1552
+phone,0,2,common_g,776,194,754,1552
+phone,1,0,native,776,194,759,1552
+phone,1,0,common_g,776,194,758,1552
+phone,1,1,native,776,194,747,1552
+phone,1,1,common_g,776,194,748,1552
+phone,1,2,native,776,194,763,1552
+phone,1,2,common_g,776,194,753,1552
+fihi,0,0,raw,300,300,300,2400
+fihi,0,0,center,300,300,300,2400
+fihi,0,1,raw,300,300,300,2400
+fihi,0,1,center,300,300,300,2400

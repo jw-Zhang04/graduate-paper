@@ -1,0 +1,13 @@
+direction,rotation,method,seed,predictions,differences
+0,0,motion_native,101,1552,0
+0,0,motion_g,101,1552,0
+0,1,motion_native,108,1552,0
+0,1,motion_g,108,1552,0
+0,2,motion_native,115,1552,0
+0,2,motion_g,115,1552,0
+1,0,motion_native,122,1552,0
+1,0,motion_g,122,1552,0
+1,1,motion_native,131,1552,0
+1,1,motion_g,131,1552,0
+1,2,motion_native,140,1552,0
+1,2,motion_g,140,1552,0

@@ -1,0 +1,13 @@
+sample,width,format,records,complete,split,merged,flagged_records,unflagged_errors,mixed_full_components,groups,undersized,oversized,largest,tp,fp,fn
+dev,84,float32,582,0,582,0,582,0,0,1746,1746,0,1,0,0,1746
+dev,168,float32,582,582,0,0,0,0,0,582,0,0,3,1746,0,0
+dev,257,float32,582,582,0,0,0,0,0,582,0,0,3,1746,0,0
+locked,84,float32,512,0,512,3,512,0,1,1534,1533,0,3,0,3,1536
+locked,168,float32,512,508,0,4,4,0,0,510,0,2,6,1536,18,0
+locked,257,float32,512,512,0,0,0,0,0,512,0,0,3,1536,0,0
+transfer,84,float32,419,0,419,0,419,0,0,1256,1256,0,2,1,0,1256
+transfer,168,float32,419,419,0,0,0,0,0,419,0,0,3,1257,0,0
+transfer,257,float32,419,419,0,0,0,0,0,419,0,0,3,1257,0,0
+prospective,84,float32,666,0,666,0,666,0,0,1998,1998,0,1,0,0,1998
+prospective,168,float32,666,664,2,0,2,0,0,668,4,0,3,1994,0,4
+prospective,257,float32,666,666,0,0,0,0,0,666,0,0,3,1998,0,0

@@ -1,0 +1,117 @@
+label,class_id,fold,part,people,records
+Cycling + Exercise,0,0,dev,3,9
+Cycling + Exercise,0,0,locked,3,6
+Cycling + Exercise,0,1,dev,4,12
+Cycling + Exercise,0,1,locked,4,12
+Cycling + Exercise,0,2,dev,5,15
+Cycling + Exercise,0,2,locked,5,15
+Cycling + Exercise,0,3,dev,4,12
+Cycling + Exercise,0,3,locked,4,10
+Cycling + Exercise,0,4,dev,1,3
+Cycling + Exercise,0,4,locked,1,3
+Lying + Sleeping,1,0,dev,8,24
+Lying + Sleeping,1,0,locked,8,23
+Lying + Sleeping,1,1,dev,8,24
+Lying + Sleeping,1,1,locked,8,23
+Lying + Sleeping,1,2,dev,8,24
+Lying + Sleeping,1,2,locked,8,22
+Lying + Sleeping,1,3,dev,9,27
+Lying + Sleeping,1,3,locked,9,23
+Lying + Sleeping,1,4,dev,6,18
+Lying + Sleeping,1,4,locked,6,17
+Lying + Surfing In Internet,2,0,dev,2,6
+Lying + Surfing In Internet,2,0,locked,2,6
+Lying + Surfing In Internet,2,1,dev,2,6
+Lying + Surfing In Internet,2,1,locked,2,6
+Lying + Surfing In Internet,2,2,dev,1,3
+Lying + Surfing In Internet,2,2,locked,1,3
+Lying + Surfing In Internet,2,3,dev,1,3
+Lying + Surfing In Internet,2,3,locked,1,1
+Lying + Surfing In Internet,2,4,dev,1,3
+Lying + Surfing In Internet,2,4,locked,1,3
+Lying + Watching TV,3,1,dev,2,6
+Lying + Watching TV,3,1,locked,2,6
+Lying + Watching TV,3,3,dev,3,9
+Lying + Watching TV,3,3,locked,3,8
+Running + Exercise,4,2,dev,3,9
+Running + Exercise,4,2,locked,3,9
+Running + Exercise,4,3,dev,4,12
+Running + Exercise,4,3,locked,4,10
+Sitting + In Car,5,0,dev,3,9
+Sitting + In Car,5,0,locked,3,8
+Sitting + In Car,5,1,dev,6,18
+Sitting + In Car,5,1,locked,6,16
+Sitting + In Car,5,2,dev,5,15
+Sitting + In Car,5,2,locked,5,13
+Sitting + In Car,5,3,dev,4,12
+Sitting + In Car,5,3,locked,4,7
+Sitting + In Car,5,4,dev,2,6
+Sitting + In Car,5,4,locked,2,4
+Sitting + In Meeting,6,0,dev,6,18
+Sitting + In Meeting,6,0,locked,6,15
+Sitting + In Meeting,6,1,dev,5,15
+Sitting + In Meeting,6,1,locked,5,13
+Sitting + In Meeting,6,2,dev,2,6
+Sitting + In Meeting,6,2,locked,2,6
+Sitting + In Meeting,6,3,dev,2,6
+Sitting + In Meeting,6,3,locked,2,5
+Sitting + In Meeting,6,4,dev,4,12
+Sitting + In Meeting,6,4,locked,4,10
+Sitting + Surfing In Internet,7,0,dev,2,6
+Sitting + Surfing In Internet,7,0,locked,2,6
+Sitting + Surfing In Internet,7,1,dev,3,9
+Sitting + Surfing In Internet,7,1,locked,3,9
+Sitting + Surfing In Internet,7,2,dev,4,12
+Sitting + Surfing In Internet,7,2,locked,4,10
+Sitting + Surfing In Internet,7,3,dev,7,21
+Sitting + Surfing In Internet,7,3,locked,7,16
+Sitting + Surfing In Internet,7,4,dev,2,6
+Sitting + Surfing In Internet,7,4,locked,2,5
+Sitting + Watch TV,8,0,dev,2,6
+Sitting + Watch TV,8,0,locked,2,6
+Sitting + Watch TV,8,1,dev,4,12
+Sitting + Watch TV,8,1,locked,4,10
+Sitting + Watch TV,8,2,dev,5,15
+Sitting + Watch TV,8,2,locked,5,15
+Sitting + Watch TV,8,3,dev,5,15
+Sitting + Watch TV,8,3,locked,5,13
+Sitting + Watch TV,8,4,dev,2,6
+Sitting + Watch TV,8,4,locked,2,6
+Standing + Inside,9,1,dev,1,3
+Standing + Inside,9,1,locked,1,3
+Standing + Inside,9,2,dev,1,3
+Standing + Inside,9,2,locked,1,3
+Standing + Inside,9,3,dev,1,3
+Standing + Inside,9,3,locked,1,3
+Standing + Inside,9,4,dev,1,3
+Standing + Inside,9,4,locked,1,3
+Standing + Outside,10,1,dev,4,12
+Standing + Outside,10,1,locked,4,8
+Walking + Indoor,11,1,dev,1,3
+Walking + Indoor,11,1,locked,1,3
+Walking + Indoor,11,2,dev,2,6
+Walking + Indoor,11,2,locked,2,5
+Walking + Indoor,11,3,dev,1,3
+Walking + Indoor,11,3,locked,1,1
+Walking + Outside,12,1,dev,8,24
+Walking + Outside,12,1,locked,8,20
+Walking + Outside,12,2,dev,2,6
+Walking + Outside,12,2,locked,2,5
+Walking + Outside,12,3,dev,2,6
+Walking + Outside,12,3,locked,2,6
+Walking + Outside,12,4,dev,1,3
+Walking + Outside,12,4,locked,1,3
+Walking + Shopping,13,1,dev,1,3
+Walking + Shopping,13,1,locked,1,3
+Walking + Shopping,13,2,dev,1,3
+Walking + Shopping,13,2,locked,1,2
+Walking + Talking,14,0,dev,3,9
+Walking + Talking,14,0,locked,3,9
+Walking + Talking,14,1,dev,4,12
+Walking + Talking,14,1,locked,4,8
+Walking + Talking,14,2,dev,5,15
+Walking + Talking,14,2,locked,5,15
+Walking + Talking,14,3,dev,4,12
+Walking + Talking,14,3,locked,4,10
+Walking + Talking,14,4,dev,1,3
+Walking + Talking,14,4,locked,1,3

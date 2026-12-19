@@ -1,6 +1,21 @@
-# 期刊研究｜多模态活动识别中的预处理评价
+# 期刊研究｜辅助信号的训练来源与加速度预处理评价
 
-**研究问题。** 研究者用公开录制比较加速度预处理，希望选出更适合识别动作与情境的方案。同一个加速度窗配上训练见过的音频，两种方案各多得多少分？按同段或另段验证选出的方案，在整段留出的材料上各得多少分？[现行论文框架](studies/imu_next/paper_outline_zh.md)说明研究对象、证据和适用条件。[独立复核与原始材料](studies/journal_confirmation_20261203/novelty_review/README.md)收录文献、复算和对照。
+**Publication scope** · [Current manuscript](studies/imu_next/partial_choice_20261212/manuscript_core_zh.md) · [Window expansion](studies/imu_next/mean_recovery/width/README.md)
+
+This update includes research notes, code, figures and summary results. Raw inputs, local caches, new prediction archives and detailed participant-level tables are excluded. Links to local-only artifacts and replay commands requiring those files need the original research workspace.
+
+**同一段声音给两种加速度处理各加多少分？** 研究分三步。先测训练来源改变了多少验证分差，再检验去均值删除的方向信息能解释多少变化，最后检查选择结果和自然留人代价。
+
+| 阅读目的 | 入口 |
+|---|---|
+| 快速接手 | [一页交接](期刊线交接.md) · [现行框架与模型分工](studies/imu_next/paper_outline_zh.md) |
+| 阅读论文 | [中文主稿](studies/imu_next/partial_choice_20261212/manuscript_core_zh.md) · [补充材料](studies/imu_next/partial_choice_20261212/manuscript_supplement_zh.md) |
+| 核对证据 | [同窗改判与反例](studies/imu_next/mean_recovery/paired/README.md) · [方向恢复与泛化](studies/imu_next/mean_recovery/README.md) · [内层选型](studies/imu_next/generalization_20261212/selected.csv) · [统计推导](studies/imu_next/stat_review/math.md) · [跨传感器实验](studies/imu_next/reviewer_followup/README.md) |
+
+## 历史实验与文档导航
+
+<details>
+<summary>2026-12-03 早期结论和复算入口（队列与候选不同）</summary>
 
 **训练时听过的声音，会给两种加速度处理各加多少分？** 在 ExtraSensory 的 55 人、1,236 个相同测试窗上，8 树模型中，复用训练音频使保留发布尺度与统一 g 的宏 F1 分别提高 33.38 和 26.44 个百分点。两种处理都受益，加分差距改变了排名。按平台标准化的 SVM 中，两种处理各提高 5.89 点，排名保持不变。[历轮实验复盘与逐类结果](studies/cross_study_brainstorm_20261202/reassessment_20261203/README.md)
 
@@ -16,7 +31,7 @@
 
 后续用固定版本的十份输入重跑 Pro 的两个评分脚本，另从原始加速度重训按平台标准化的 RBF，并逐一删人重算平台构成交叉点。两份外部意见分别针对 233ad1b 和 67b5cb0。[意见原文、原包及本地复算入口](studies/journal_confirmation_20261203/novelty_review/README.md) · [按时间查找历轮审查](studies/deep_review_20261202/INDEX.md)
 
-## 实验与文档导航
+</details>
 
 | 要回答的问题 | 阅读入口 |
 |---|---|

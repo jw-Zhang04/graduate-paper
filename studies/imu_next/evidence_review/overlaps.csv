@@ -1,0 +1,16 @@
+first,second,people_shared,recording_shared,bouts_shared,second_rows_in_shared_bouts
+dev,locked,50,0,66,113
+dev,transfer,49,0,0,0
+dev,expanded,50,0,102,169
+dev,fresh,48,0,0,0
+dev,repeat,43,0,0,0
+locked,transfer,49,0,0,0
+locked,expanded,50,0,105,159
+locked,fresh,48,0,96,96
+locked,repeat,43,0,0,0
+transfer,expanded,53,0,63,101
+transfer,fresh,49,0,90,90
+transfer,repeat,44,0,0,0
+expanded,fresh,49,0,84,84
+expanded,repeat,44,0,0,0
+fresh,repeat,44,0,0,0

@@ -1,0 +1,5 @@
+comparison,people,mean_acc,median_acc,improved,declined,tied
+people,44,5.370038193,3.693957115,33,9,2
+recordings,44,4.636554668,2.652046784,32,7,5
+vs_random,44,2.735133815,1.539961014,29,7,8
+all_vs_C,44,-1.652925795,-0.6558641975,14,24,6

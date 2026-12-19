@@ -1,0 +1,16 @@
+measure,value
+prior_union,1096
+min_prior_gap,600
+within_person_min_gap,600
+locked_dev_min,600
+locked_dev_median,16800
+locked_dev_q25,3096.75
+locked_dev_q75,70950.25
+locked_same_bout,113
+locked_same_latitude,68
+dev_multiple,24
+locked_multiple,36
+dev_old_proxy,333
+locked_old_proxy,286
+largest_acceleration_discrepancy,6.956562037e-06
+largest_mfcc0_discrepancy,4.999999987e-07

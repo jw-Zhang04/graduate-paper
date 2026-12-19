@@ -1,0 +1,7 @@
+group,sensor,panels,positions,unique_xyz,cross_panel_xyz,panels_touching_others
+train,total_acc,778,398336,398336,0,0
+test,total_acc,303,155136,155136,0,0
+train,body_acc,778,398336,398336,0,0
+test,body_acc,303,155136,155136,0,0
+train,body_gyro,778,398336,398336,0,0
+test,body_gyro,303,155136,155136,0,0

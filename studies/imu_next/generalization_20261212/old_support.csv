@@ -1,0 +1,91 @@
+mode,fold,class_id,label,train_people,train_n,test_people,test_n
+known,-1,0,Cycling + Exercise,17,51,17,46
+known,-1,1,Lying + Sleeping,39,117,39,108
+known,-1,2,Lying + Surfing In Internet,7,21,7,19
+known,-1,3,Lying + Watching TV,5,15,5,14
+known,-1,4,Running + Exercise,7,21,7,19
+known,-1,5,Sitting + In Car,20,60,20,48
+known,-1,6,Sitting + In Meeting,19,57,19,49
+known,-1,7,Sitting + Surfing In Internet,18,54,18,46
+known,-1,8,Sitting + Watch TV,18,54,18,50
+known,-1,9,Standing + Inside,4,12,4,12
+known,-1,10,Standing + Outside,4,12,4,8
+known,-1,11,Walking + Indoor,4,12,4,9
+known,-1,12,Walking + Outside,13,39,13,34
+known,-1,13,Walking + Shopping,2,6,2,5
+known,-1,14,Walking + Talking,17,51,17,45
+unseen,0,0,Cycling + Exercise,14,42,3,6
+unseen,0,1,Lying + Sleeping,31,93,8,23
+unseen,0,2,Lying + Surfing In Internet,5,15,2,6
+unseen,0,3,Lying + Watching TV,5,15,0,0
+unseen,0,4,Running + Exercise,7,21,0,0
+unseen,0,5,Sitting + In Car,17,51,3,8
+unseen,0,6,Sitting + In Meeting,13,39,6,15
+unseen,0,7,Sitting + Surfing In Internet,16,48,2,6
+unseen,0,8,Sitting + Watch TV,16,48,2,6
+unseen,0,9,Standing + Inside,4,12,0,0
+unseen,0,10,Standing + Outside,4,12,0,0
+unseen,0,11,Walking + Indoor,4,12,0,0
+unseen,0,12,Walking + Outside,13,39,0,0
+unseen,0,13,Walking + Shopping,2,6,0,0
+unseen,0,14,Walking + Talking,14,42,3,9
+unseen,1,0,Cycling + Exercise,13,39,4,12
+unseen,1,1,Lying + Sleeping,31,93,8,23
+unseen,1,2,Lying + Surfing In Internet,5,15,2,6
+unseen,1,3,Lying + Watching TV,3,9,2,6
+unseen,1,4,Running + Exercise,7,21,0,0
+unseen,1,5,Sitting + In Car,14,42,6,16
+unseen,1,6,Sitting + In Meeting,14,42,5,13
+unseen,1,7,Sitting + Surfing In Internet,15,45,3,9
+unseen,1,8,Sitting + Watch TV,14,42,4,10
+unseen,1,9,Standing + Inside,3,9,1,3
+unseen,1,10,Standing + Outside,0,0,4,8
+unseen,1,11,Walking + Indoor,3,9,1,3
+unseen,1,12,Walking + Outside,5,15,8,20
+unseen,1,13,Walking + Shopping,1,3,1,3
+unseen,1,14,Walking + Talking,13,39,4,8
+unseen,2,0,Cycling + Exercise,12,36,5,15
+unseen,2,1,Lying + Sleeping,31,93,8,22
+unseen,2,2,Lying + Surfing In Internet,6,18,1,3
+unseen,2,3,Lying + Watching TV,5,15,0,0
+unseen,2,4,Running + Exercise,4,12,3,9
+unseen,2,5,Sitting + In Car,15,45,5,13
+unseen,2,6,Sitting + In Meeting,17,51,2,6
+unseen,2,7,Sitting + Surfing In Internet,14,42,4,10
+unseen,2,8,Sitting + Watch TV,13,39,5,15
+unseen,2,9,Standing + Inside,3,9,1,3
+unseen,2,10,Standing + Outside,4,12,0,0
+unseen,2,11,Walking + Indoor,2,6,2,5
+unseen,2,12,Walking + Outside,11,33,2,5
+unseen,2,13,Walking + Shopping,1,3,1,2
+unseen,2,14,Walking + Talking,12,36,5,15
+unseen,3,0,Cycling + Exercise,13,39,4,10
+unseen,3,1,Lying + Sleeping,30,90,9,23
+unseen,3,2,Lying + Surfing In Internet,6,18,1,1
+unseen,3,3,Lying + Watching TV,2,6,3,8
+unseen,3,4,Running + Exercise,3,9,4,10
+unseen,3,5,Sitting + In Car,16,48,4,7
+unseen,3,6,Sitting + In Meeting,17,51,2,5
+unseen,3,7,Sitting + Surfing In Internet,11,33,7,16
+unseen,3,8,Sitting + Watch TV,13,39,5,13
+unseen,3,9,Standing + Inside,3,9,1,3
+unseen,3,10,Standing + Outside,4,12,0,0
+unseen,3,11,Walking + Indoor,3,9,1,1
+unseen,3,12,Walking + Outside,11,33,2,6
+unseen,3,13,Walking + Shopping,2,6,0,0
+unseen,3,14,Walking + Talking,13,39,4,10
+unseen,4,0,Cycling + Exercise,16,48,1,3
+unseen,4,1,Lying + Sleeping,33,99,6,17
+unseen,4,2,Lying + Surfing In Internet,6,18,1,3
+unseen,4,3,Lying + Watching TV,5,15,0,0
+unseen,4,4,Running + Exercise,7,21,0,0
+unseen,4,5,Sitting + In Car,18,54,2,4
+unseen,4,6,Sitting + In Meeting,15,45,4,10
+unseen,4,7,Sitting + Surfing In Internet,16,48,2,5
+unseen,4,8,Sitting + Watch TV,16,48,2,6
+unseen,4,9,Standing + Inside,3,9,1,3
+unseen,4,10,Standing + Outside,4,12,0,0
+unseen,4,11,Walking + Indoor,4,12,0,0
+unseen,4,12,Walking + Outside,12,36,1,3
+unseen,4,13,Walking + Shopping,2,6,0,0
+unseen,4,14,Walking + Talking,16,48,1,3

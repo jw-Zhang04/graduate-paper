@@ -1,0 +1,10 @@
+sample,width,mode,candidates,records,complete,split,merged,flagged_records,unflagged_errors,mixed_full_components,groups,undersized,oversized,largest,tp,fp,fn
+history,84,exact,1036,844,0,844,0,844,0,0,3376,3376,0,1,0,0,5064
+history,84,unlimited,1036,844,0,844,62,844,0,0,3310,3309,1,62,5,1891,5059
+history,84,bounded,1036,844,0,844,0,844,0,0,3371,3371,0,2,5,0,5059
+history,168,exact,1036,844,0,844,0,844,0,0,3376,3376,0,1,0,0,5064
+history,168,unlimited,1036,844,778,11,56,66,0,0,800,21,1,222,5021,24200,43
+history,168,bounded,1036,844,831,11,2,13,0,0,854,22,1,8,5021,16,43
+history,344,exact,1036,844,844,0,0,0,0,0,844,0,0,4,5064,0,0
+history,344,unlimited,1036,844,796,0,48,48,0,0,797,0,1,192,5064,18048,0
+history,344,bounded,1036,844,844,0,0,0,0,0,844,0,0,4,5064,0,0

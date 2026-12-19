@@ -1,0 +1,5 @@
+policy,fold0,fold1,fold2,draws,original_route_n,avoid_native_n,leave_one_person_changed_n
+same_same,native,native,native,2000,2000,0,0
+same_other,rms,rms,common_g,2000,1303,2000,0
+other_same,native,native,native,2000,2000,0,0
+other_other,rms,common_g,common_g,2000,1434,1967,0
