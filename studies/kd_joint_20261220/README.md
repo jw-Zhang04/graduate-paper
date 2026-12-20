@@ -1,8 +1,12 @@
 # 轻量活动识别中，哪些教师概率需要逐样本保留？
 
-[两项贡献](CONTRIBUTIONS.md) · [统一框架与证明](phase8/FRAMEWORK.md) · [完整结果](phase8/README.md) · [复算与训练](phase8/REPRODUCE.md) · [投稿计划](REVIEW_PLAN.md)
+[两项贡献](CONTRIBUTIONS.md) · [统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [投稿计划](REVIEW_PLAN.md)
 
-**当前建议**　多分类惯性任务保留每窗真类概率，把其他动作的分配比例按真类共享。六轴教师指导三轴学生，固定 30 轮，四库 61 人先在人内平均教师和种子，再按人等权。共享 H 在七组均值上均超过完整 E，40/61 人提高。
+**当前结论**　按真实训练人员分组，较等规模且匹配目标改动量的随机组更能削弱学生对熟悉人员固定混淆偏好的追随。该行为在 UTD-MHAD 的原 CNN 和第二种轻量学生 GRU 上均复现，分类增量随设置而变。[外部检验与真实 AdamW 单步](phase9/README.md)
+
+**应用判断**　共享方案 H 保留每窗真类概率，其余按真类共享。UTD-MHAD 外部 8 人固定 30 轮的 H−E 为 CNN −0.289、GRU +0.775 个宏 F1 点。原 CNN 未复现预期正方向。MotionSense 的 GRU 在 H 下比只用硬标签低 2.157 点。实际选型须同时保留硬标签基线和完整蒸馏，按人验证。
+
+**原四库开发结果**　六轴教师指导三轴学生，固定 30 轮，61 人先在人内平均教师和种子，再按人等权。共享 H 在七组均值上均超过完整 E，40/61 人提高。概率质量需另评，41/61 人在完整 E 下的负对数似然更低。
 
 | 方法 | 宏 F1 | 相对 E 的变化 |
 |---|---:|---:|
@@ -13,6 +17,8 @@
 
 [总体配对结果](phase8/results/overall.csv) · [分组区间](phase8/results/summary.csv) · [图](phase8/boundary.pdf)。差值以未舍入值计算。P 和 Q 用于验证机制，均未稳定超过 H。四库均属当前算法的开发证据。
 
+**分组重训** [独立复核与配对重训](review_b25eccd/README.md)发现，两库 38 人换次录制后，按真实人员分组比等规模随机分组更能抑制学生追随固定偏好。三库 55 人跨人分类只多 0.088 点，匹配目标 KL 后少 0.095 点。[图](review_b25eccd/grouping.pdf)
+
 ## 证据索引
 
 | 研究问题 | 对应实验 |
@@ -21,9 +27,10 @@
 | 早期发现能否迁移？ | [REALDISP 原假设验证](phase3/README.md) · [PAMAP2](external/pamap2/README.md) · [图像任务与复审](review_9b2d8d0/README.md) |
 | 固定偏好和片段细节怎样影响模仿？ | [人员与片段分解](phase4/README.md) · [同人复录](phase5/README.md) · [竞争动作随机干预](phase6/README.md) |
 | 如何从机制推导方法？ | [固定偏好奖励与投影](phase7/README.md) · [分类边界与净纠错](phase8/README.md) |
+| 能否跨数据和学生重复？ | [独立试次与第二种学生](phase9/README.md) · [真实网络一步](phase9/step/README.md) · [复算](phase9/REPRODUCE.md) |
 
 ## 历史资料与口径
 
-[最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [早期复算](review_20261220/README.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
+[上一版审稿记录](history/review_before_phase9.md) · [最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [早期复算](review_20261220/README.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
 
 初期的 1.40 点是全向量共享 D 相对 E 的四库等权差，当前 0.657 点是保留逐窗真类概率的 H 相对 E 的人员等权差。两者对应不同实验。视频主表另见[本科 #112](../../docs/本科112_研究贡献.md)。

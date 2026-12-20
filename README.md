@@ -12,9 +12,9 @@
 
 ## 多分类惯性活动识别延伸
 
-[研究总览与阶段索引](studies/kd_joint_20261220/README.md) · [两项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md) · [机制与算法](studies/kd_joint_20261220/phase8/FRAMEWORK.md) · [实验报告](studies/kd_joint_20261220/phase8/README.md)
+[研究总览与阶段索引](studies/kd_joint_20261220/README.md) · [两项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md) · [机制与算法](studies/kd_joint_20261220/phase8/FRAMEWORK.md) · [外部验证](studies/kd_joint_20261220/phase9/README.md) · [审稿自查](studies/kd_joint_20261220/phase9/REVIEW.md)
 
-四库 61 人等权，保留每窗真类概率、共享其他动作比例的方案比完整蒸馏高 0.66 个宏 F1 点。视频与惯性分开报告。原多模态预处理研究独立开展。
+四个开发库 61 人等权，共享非真类比例比完整蒸馏高 0.66 个宏 F1 点。外部 UTD-MHAD 的 CNN 和 GRU 均复现了真实人员约束对固定偏好响应的抑制，分类增量随架构而变。视频与惯性分开报告。原多模态预处理研究独立开展。
 
 ## 历史材料
 

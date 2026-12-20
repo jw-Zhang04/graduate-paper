@@ -39,7 +39,7 @@ def protect(teacher, shared, y, person, rival, donor=None):
     # Minimize over each row exactly for fixed column multipliers, then update the dual.
     target = columns(h)
     c = np.ones_like(target)
-    for _ in range(5000):
+    for step in range(5000+32):
         a = c[g]
         q = rest*a
         s = q.sum(1)
@@ -49,7 +49,19 @@ def protect(teacher, shared, y, person, rival, donor=None):
         q[i,r] = t
         q[i,y] = h[i,y]
         actual = columns(q)
-        if abs(actual-target).max() < 1e-10:
+        err = abs(actual-target).max(1)
+        if err.max() < 1e-10:
             return q
-        c *= target/actual
-    raise ArithmeticError("Capped KL projection did not converge")
+        scale = target/actual
+        if step>=5000:
+            # Only free entries respond to a Newton step in log column multipliers.
+            free = q.copy()
+            free[i,y] = 0.
+            free[i[t==cap],r[t==cap]] = 0.
+            for j in np.flatnonzero(err>=1e-10):
+                x = free[g==j]
+                jac = np.diag(x.sum(0))-x.T@(x/x.sum(1,keepdims=True))
+                d = np.linalg.lstsq(jac,target[j]-actual[j],rcond=1e-12)[0]
+                scale[j] = np.exp(d/max(1.,abs(d).max()))
+        c *= scale
+    raise ArithmeticError(f"Capped KL projection: column residual {err.max():.3g} exceeds tolerance")

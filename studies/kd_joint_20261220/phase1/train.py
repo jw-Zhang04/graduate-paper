@@ -101,7 +101,7 @@ def init_workers(acc, y, person, fold, hints, test):
     tensors = torch.from_numpy(acc), torch.from_numpy(y), person, fold, hints, torch.from_numpy(test)
 
 
-def run(job, arms=ARMS):
+def run(job, arms=ARMS, *, student=None, grid=GRID):
     import torch
     from torch import nn
     from torch.nn.functional import cross_entropy, log_softmax
@@ -118,12 +118,12 @@ def run(job, arms=ARMS):
         k = hints[held].shape[1]
         targets, source = make_targets(y.numpy(), person[fit], hints[held],
                                        np.random.default_rng([184, tag, seed]))
-        for arm in ("Rb", "Hu", "Hf", "P", "Q", "M"):
+        for arm in ("Rb", "Hu", "Hf", "P", "Q", "M", "R", "Pm", "Rm"):
             if arm in arms:
                 targets[arm] = hints[held,arm]
     rng = np.random.default_rng([239, seed, tag])
     orders = [torch.tensor_split(torch.from_numpy(rng.permutation(len(y))), (len(y)+95)//96)
-              for _ in range(GRID[-1])]
+              for _ in range(grid[-1])]
     train_args = y.numpy(), person[fit]
     valid = ~fit
     if pick is not None and len(test)==0:
@@ -132,9 +132,12 @@ def run(job, arms=ARMS):
     rows, predictions = [], []
     for arm in arms:
         torch.manual_seed(seed*101 + tag)
-        conv = nn.Sequential(nn.Conv1d(3, 12, 7, 2, 3, bias=False), nn.BatchNorm1d(12), nn.ReLU(),
-                             nn.Conv1d(12, 24, 5, 2, 2, bias=False), nn.BatchNorm1d(24), nn.ReLU())
-        head = nn.Linear(48, k)
+        if student is None:
+            conv = nn.Sequential(nn.Conv1d(3, 12, 7, 2, 3, bias=False), nn.BatchNorm1d(12), nn.ReLU(),
+                                 nn.Conv1d(12, 24, 5, 2, 2, bias=False), nn.BatchNorm1d(24), nn.ReLU())
+            head = nn.Linear(48, k)
+        else:
+            conv, head = student(k)
         opt = torch.optim.AdamW([*conv.parameters(), *head.parameters()], lr=.003, weight_decay=.01)
         smoothing = float(arm[2:]) if arm.startswith("LS") else 0.
         target = None if arm == "CE" or smoothing else torch.tensor(targets[arm], dtype=torch.float32)
@@ -155,7 +158,7 @@ def run(job, arms=ARMS):
                     loss = .5*loss - 2*(target[idx]*log_softmax(logits/2, 1)).sum(1).mean()
                 loss.backward()
                 opt.step()
-            if epoch not in GRID:
+            if epoch not in grid:
                 continue
             conv.eval()
             with torch.no_grad():
@@ -168,10 +171,10 @@ def run(job, arms=ARMS):
                         rows.append((h, v, seed, arm, epoch, *train, *score))
                 else:
                     rows.append((held[0], seed, arm, epoch, *train))
-                    if epoch in (chosen, GRID[-1]):
+                    if epoch in (chosen, grid[-1]):
                         saved[epoch] = forward(test).numpy()
         if pick is not None:
-            predictions.append([saved[chosen], saved[GRID[-1]]])
+            predictions.append([saved[chosen], saved[grid[-1]]])
     return rows, predictions, source
 
 

@@ -1,9 +1,12 @@
-# 复审与投稿计划
+# 投稿与复审入口
 
-[初期复审原文](history/initial_plan.md) · [联合分析](history/joint_review.md) · [后续审稿意见与复算](review_9b2d8d0/AUDIT.md)
+[当前审稿结论与投稿安排](phase9/REVIEW.md)集中维护两项贡献、12 条质疑及证据边界。研究已进入机制论文写作阶段。
 
-**当前定位**　围绕[两项贡献](CONTRIBUTIONS.md)写轻量惯性活动识别的机制研究。实验主体与本科视频分开报告。以保留每窗真类概率的共享方案 H 说明应用收益，用 P 和 Q 检验奖励固定偏好、改变竞争动作分数之后能否带来净纠错。
+| 写作位置 | 使用的材料 |
+|---|---|
+| 方法 | [约束推导和反例](phase8/FRAMEWORK.md) |
+| 开发结果 | [四库主表](phase8/README.md)与[随机分组重训](review_b25eccd/README.md) |
+| 外部检验 | [固定 30 轮结果](phase9/README.md)与[真实优化器更新](phase9/step/README.md) |
+| 补充材料 | [训练上限诊断](phase9/horizon.md)、[复算与方向分解](phase9/REPRODUCE.md) |
 
-**证据边界**　[四库实验](phase8/README.md)均已参与方法开发。REALDISP 只对第三阶段原假设构成独立验证。竞争者实际匹配率、同人复录上的 Q−P 属事后定位。尚无证据支持 Q 稳定超过 H。
-
-**下一项关键验证**　冻结现有方法和主指标，在未参与设计的受试者及独立录制上，检验逐片段竞争预判能否超过同人同动作的平均倾向，并在 H 之上带来净纠错。
+[初期计划](history/initial_plan.md) · [早期复审](review_9b2d8d0/AUDIT.md) · [第九阶段前的计划和审稿记录](history/review_before_phase9.md)
