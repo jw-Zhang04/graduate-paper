@@ -2,6 +2,8 @@
 
 [两项贡献](CONTRIBUTIONS.md) · [统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [投稿计划](REVIEW_PLAN.md)
 
+**[本科第一阶段 · MotionSense 强学生配对重训](motion_kd/README.md)**　训练人员全部录制、四折六种子。完整蒸馏相对硬标签的未见人宏 F1 差为等步数 −0.81 点、各自早停 −0.03 点。恢复其他动作的详细分配后，六个种子均值均更像教师，宏 F1 均下降。以下机制实验使用独立保留的复录和原学生，分开解释。
+
 **当前结论**　按真实训练人员分组，较等规模且匹配目标改动量的随机组更能削弱学生对熟悉人员固定混淆偏好的追随。该行为在 UTD-MHAD 的原 CNN 和第二种轻量学生 GRU 上均复现，分类增量随设置而变。[外部检验与真实 AdamW 单步](phase9/README.md)
 
 **应用判断**　共享方案 H 保留每窗真类概率，其余按真类共享。UTD-MHAD 外部 8 人固定 30 轮的 H−E 为 CNN −0.289、GRU +0.775 个宏 F1 点。原 CNN 未复现预期正方向。MotionSense 的 GRU 在 H 下比只用硬标签低 2.157 点。实际选型须同时保留硬标签基线和完整蒸馏，按人验证。
@@ -23,6 +25,8 @@
 
 | 研究问题 | 对应实验 |
 |---|---|
+| 为什么强学生的分类降幅集中在两个人，模仿指标也下降？ | [MotionSense 第二阶段归因与训练干预](motion_kd/causes/README.md) · [按动作分解图](motion_kd/causes/actions.pdf) |
+| 只用三轴加速度和动作标签，能把未见人分类做到什么水平？ | [四库精简分折重训与权重](base_ce/compact/README.md) · [五库原始基线](base_ce/README.md) · [UTD 复核](base_ce/split_check/README.md) |
 | 真类概率与其他类别分配各有什么作用？ | [同人录制与换分](phase1/README.md) · [更换教师](phase2/README.md) · [恢复顺序](phase2/order/README.md) |
 | 早期发现能否迁移？ | [REALDISP 原假设验证](phase3/README.md) · [PAMAP2](external/pamap2/README.md) · [图像任务与复审](review_9b2d8d0/README.md) |
 | 固定偏好和片段细节怎样影响模仿？ | [人员与片段分解](phase4/README.md) · [同人复录](phase5/README.md) · [竞争动作随机干预](phase6/README.md) |

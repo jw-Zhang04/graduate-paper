@@ -21,7 +21,9 @@ ARMS = ("CE","D","H","E")
 PAIRED = SEEDS[:3]
 
 
-def windows(write=True):
+def windows(write=True, *, uncapped=False):
+    if write and uncapped:
+        raise ValueError("The original PAMAP2 index is capped. Use write=False for all windows.")
     rows, waves, counts = [],[],[]
     with ZipFile(ROOT/"data/PAMAP2_Dataset.zip") as archive:
         for h,p in enumerate(PEOPLE):
@@ -44,7 +46,7 @@ def windows(write=True):
                 counts.append((p,a,(labels==a).sum(),len(ids)))
                 if len(ids)<2:
                     continue
-                for i in _ten(len(ids)):
+                for i in (range(len(ids)) if uncapped else _ten(len(ids))):
                     k=ids[i]
                     assert (y[k:k+200]==a).all() and not clock[k:k+199].any()
                     rows.append((p,h,a,k,time[k]))
@@ -58,10 +60,10 @@ def windows(write=True):
     d["y"] = d.activity.map(dict(zip(labels,range(len(labels)))))
     cells = pd.DataFrame(counts,columns="person activity rows eligible".split())
     cells["selected"] = np.where(cells.activity.isin(labels)&(cells.eligible>=2),
-                                 cells.eligible.clip(upper=10),0)
+                                 cells.eligible if uncapped else cells.eligible.clip(upper=10),0)
     np.testing.assert_array_equal(cells.selected,d.groupby(["person","activity"]).size()
                                   .reindex(pd.MultiIndex.from_frame(cells[["person","activity"]]),fill_value=0))
-    assert sorted(d.person.unique())==list(PEOPLE) and len(d)<=720 and np.isfinite(x).all()
+    assert sorted(d.person.unique())==list(PEOPLE) and (uncapped or len(d)<=720) and np.isfinite(x).all()
     assert d.sort_values("start").groupby("person").start.diff().dropna().ge(200).all()
     _,group = np.unique(x.reshape(len(x),-1),axis=0,return_inverse=True)
     assert d.groupby(group).person.nunique().max()==1

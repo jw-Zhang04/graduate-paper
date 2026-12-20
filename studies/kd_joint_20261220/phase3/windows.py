@@ -11,7 +11,7 @@ OUT = HERE/"results"
 RAW = HERE.parents[2]/"data"/"REALDISP.zip"
 
 
-def recording(z, filename, person, fold):
+def recording(z, filename, person, fold, *, uncapped=False):
     # UCI columns 94..99 are acceleration then gyro for S8 (right lower arm).
     with z.open(filename) as src:
         rec = pd.read_csv(src,sep="\t",header=None,usecols=[0,1,*range(93,99),119])
@@ -30,7 +30,7 @@ def recording(z, filename, person, fold):
     index, data, cells = [],[],[]
     for label in range(1,34):
         n = len(starts[label])
-        count = min(n,4) if n>=2 else 0
+        count = n if uncapped else (min(n,4) if n>=2 else 0)
         cells.append((person,fold,label,int((labels==label).sum()),n,count))
         for i in np.linspace(0,n-1,count).round().astype(int):
             a = starts[label][i]

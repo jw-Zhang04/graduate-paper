@@ -1,6 +1,16 @@
-# 本科 #112 · 轻量视频活动识别中的知识蒸馏
+# 本科 #112 与期刊延伸 · 轻量人体活动识别中的知识蒸馏
 
-本科论文以 RLVS 打斗／暴力短片识别为主实验，OWF 为冻结模型的跨来源检验，Hockey Fight 为补充对照。UCI HAR 保留作按人划分的前期基线。
+## 最新研究 · MotionSense
+
+1. [基础模型与人员划分](studies/kd_joint_20261220/base_ce/compact/README.md)　充分使用训练人员录制，按人验证选步。
+2. [第一阶段 · 教师信息与分类收益](studies/kd_joint_20261220/motion_kd/README.md)　完整蒸馏相对硬标签的宏 F1 差为等步数 −0.81 点、各自早停 −0.03 点。
+3. [第二阶段 · 两名受试者的错误归因](studies/kd_joint_20261220/motion_kd/causes/README.md)　站立主导了模仿指标的下降，新增错误来自坐姿和动态动作。[逐动作图](studies/kd_joint_20261220/motion_kd/causes/actions.pdf)
+
+## 视频研究与本科拟题
+
+本科 #112 目前以 RLVS 打斗／暴力短片识别为主实验。OWF 和 Hockey Fight 保留原协议的跨来源与补充结果，UCI HAR 为按人划分的前期基线。
+
+**[从本科到期刊的研究主线](studies/kd_joint_20261220/CONTRIBUTIONS.md)**　教师给每个样本的额外信息，有多少能转化为正确分类？视频先比较类别共享、分档和逐片分数。多分类惯性识别进一步固定真类概率，检验教师如何分配剩余概率，以及学生模仿这些差异后能否多认对动作。
 
 ## 从哪里开始
 
@@ -12,7 +22,7 @@
 
 ## 多分类惯性活动识别延伸
 
-[研究总览与阶段索引](studies/kd_joint_20261220/README.md) · [两项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md) · [机制与算法](studies/kd_joint_20261220/phase8/FRAMEWORK.md) · [外部验证](studies/kd_joint_20261220/phase9/README.md) · [审稿自查](studies/kd_joint_20261220/phase9/REVIEW.md)
+[研究总览与阶段索引](studies/kd_joint_20261220/README.md) · [机制与算法](studies/kd_joint_20261220/phase8/FRAMEWORK.md) · [外部验证](studies/kd_joint_20261220/phase9/README.md) · [审稿自查](studies/kd_joint_20261220/phase9/REVIEW.md)
 
 四个开发库 61 人等权，共享非真类比例比完整蒸馏高 0.66 个宏 F1 点。外部 UTD-MHAD 的 CNN 和 GRU 均复现了真实人员约束对固定偏好响应的抑制，分类增量随架构而变。视频与惯性分开报告。原多模态预处理研究独立开展。
 
