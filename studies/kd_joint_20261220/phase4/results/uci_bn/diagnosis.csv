@@ -1,0 +1,9 @@
+epoch,bn,split,nll,accuracy
+25,original,train,0.12515116,95.15711
+25,original,validation,0.6451118,89.51805
+25,refreshed,train,0.07633189,95.987366
+25,refreshed,validation,0.36054498,92.3418
+30,original,train,0.94175416,86.83258
+30,original,validation,1.732777,70.04319
+30,refreshed,train,0.5641069,89.45661
+30,refreshed,validation,0.79094857,78.18496

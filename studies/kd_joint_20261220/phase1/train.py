@@ -109,12 +109,18 @@ def run(job, arms=ARMS):
     acc, labels, person, fold, hints, test = tensors
     fit = ~np.isin(fold, held)
     x, y = acc[fit], labels[fit]
-    k = hints[held].shape[1]
-    tag = held[0] if len(held) == 1 else 10 + 10*held[0] + held[1]
-    targets, source = make_targets(y.numpy(), person[fit], hints[held],
-                                   np.random.default_rng([184, tag, seed]))
-    if "Rb" in arms:
-        targets["Rb"] = hints[held,"Rb"]
+    if hints is None and arms == ("CE",):
+        # Cross-fitted hard-label students do not receive teacher probabilities.
+        k, targets, source = int(y.max()) + 1, {}, None
+        tag = sum(1 << h for h in held)
+    else:
+        tag = held[0] if len(held) == 1 else 10 + 10*held[0] + held[1]
+        k = hints[held].shape[1]
+        targets, source = make_targets(y.numpy(), person[fit], hints[held],
+                                       np.random.default_rng([184, tag, seed]))
+        for arm in ("Rb", "Hu", "Hf", "P", "Q", "M"):
+            if arm in arms:
+                targets[arm] = hints[held,arm]
     rng = np.random.default_rng([239, seed, tag])
     orders = [torch.tensor_split(torch.from_numpy(rng.permutation(len(y))), (len(y)+95)//96)
               for _ in range(GRID[-1])]
