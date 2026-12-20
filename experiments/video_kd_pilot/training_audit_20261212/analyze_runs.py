@@ -27,11 +27,12 @@ def check_ledger(root,stage,scores):
         count=dict(replay=29,primary=480,inner=240,drop=240,mechanism=600,hybrid=240,mapping=720,
                    cross=96,strict=48,precision=48,random=12,strong=144,purge=96,
                    fixed_time=240,jitter=240,aligned=240,dense16=240,repeat16=240,
-                   classmean=240,fresh=240,loo_more=120,loo_test=288,inner_loo=120,pro=240 if root==OUT else 48)[stage]
+                   classmean=240,fresh=240,shared0=240,shared1=240,
+                   loo_more=120,loo_test=288,inner_loo=120,pro=240 if root==OUT else 48)[stage]
     assert len(records)==count,(stage,len(records),count)
     if stage=="mapping":
         assert root==OUT and records.groupby(["scheme","fold","seed","order"]).arm.nunique().eq(6).all()
-    elif stage in ("loo_more","loo_test","inner_loo","classmean"):
+    elif stage in ("loo_more","loo_test","inner_loo","classmean","shared0","shared1"):
         n=4 if stage=="loo_test" else 1
         assert root==OUT and records.groupby(["scheme","fold","seed","order"]).arm.nunique().eq(n).all()
     elif stage not in ("random","pro","mechanism","replay"):

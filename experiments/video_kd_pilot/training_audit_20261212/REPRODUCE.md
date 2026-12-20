@@ -37,6 +37,30 @@ $env:PYTHONUTF8 = '1'
 
 每个 predictions_阶段.npz 用“划分字母＋折号”作前缀。rows 对应 partitions.csv 的从零起算行号，runs 对应 runs_阶段.csv 的行号，margins 为这些模型在各指定轮次、各评价片上的正类 logit 减负类 logit。epochs 标明保存的轮数。正分差判正类，平局判负类。NLL 由分差直接计算。所有固定预测区间均不包含更换训练语料、换来源的变动。
 
+## 12 月 20 日的共享表与逐片一位标记
+
+在仓库根目录设置好上面的变量后，以下命令用 CPU 从归档的教师分数重建共享表、与已发布的字节流逐项比对，再从折外预测复算结果。无需原视频或训练权重。
+
+~~~powershell
+& $py -B "$a/assignment_results.py" --shared
+~~~
+
+输出在 results/corrected。shared_means.csv、shared_effects.csv、shared_seeds.csv、shared_verification.csv、shared_errors.csv 的字段与下一节相同。shared0 是仅类别共享，shared1 是类别加高低档共享，kd 是复用的本片精确分数。shared_errors.csv 从 shared1 比到 kd，其中 mean_sure_wrong 指 shared1 的高置信错误次数。
+
+如需重训，在修正划分、教师分数和原输入准备好后运行
+
+~~~powershell
+& $py -B "$a/shared_targets.py" prepare
+& $py -B "$a/shared_targets.py" shared0
+& $py -B "$a/shared_targets.py" shared1
+& $py -B "$a/shared_targets.py" check
+& $py -B "$a/assignment_results.py" --shared
+~~~
+
+prepare 读取 hints.csv.gz，并用 pro_targets.csv.gz 的档位独立核对结果。训练阶段读取本组的二进制提示、已有清单、视频帧和真类标签。check 单独读取原教师分数及训练记录，用第 15 轮权重重算第 16 轮首批损失。一次性重建所有离线曲线时，最后运行 build_report.py。
+
+**提示文件格式。** [shared0.bin](results/corrected/shared0.bin) 和 [shared1.bin](results/corrected/shared1.bin) 均依次存 F0、F1、…、J3 的 20 个训练折，无文件头。按 [partitions.csv](results/corrected/partitions.csv) 原行序取该折的训练成员，每折有 n 条。每项为小端 float32 的温度 2 正类概率。先按类别 0、1，类内按低、高档（零位组无此维），最后按原图、翻转排列。零位组每折 16 字节。一位组每折 32 字节表后紧跟向上取整的 n/8 字节。每个字节从最低位起依次对应训练片，低档为 0、高档为 1，尾部补零。表中包含本片贡献，同一类别和档位内所有片共享相同的两个值。
+
 ## 12 月 20 日的同类均值与新供体
 
 在上面设置变量后，仅复算[四种监督的配对结果](ASSIGNMENT.md)可直接运行以下一行。用仓库内的清单、供体表、训练记录和折外预测即可，无需 GPU、原视频或本地学生权重。
@@ -116,6 +140,11 @@ classmean 为全部 12 个种子的同类其他片均值。fresh 为后六种子
 & $py -B "$a/assignment.py" classmean
 & $py -B "$a/assignment.py" fresh
 & $py -B "$a/assignment_results.py"
+& $py -B "$a/shared_targets.py" prepare
+& $py -B "$a/shared_targets.py" shared0
+& $py -B "$a/shared_targets.py" shared1
+& $py -B "$a/shared_targets.py" check
+& $py -B "$a/assignment_results.py" --shared
 & $py -B "$a/build_report.py"
 & $py -B "$a/validate.py"
 & $py -B "$a/verify_archive.py"

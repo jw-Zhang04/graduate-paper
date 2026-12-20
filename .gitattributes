@@ -1,2 +1,4 @@
 # Preserve the archived source and experiment records byte-for-byte on Windows.
 /studies/har_cnn_20261126/** -text
+/studies/har_policy_20261127/** -text
+/studies/har_distillation_20261220/cloud/** -text

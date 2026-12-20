@@ -1,0 +1,13 @@
+sibling_in_train,method,windows,recordings,correct,accuracy_pct
+False,native,68,17,26,38.23529411764706
+False,common_g,68,17,25,36.76470588235294
+False,context_only,68,17,12,17.647058823529413
+False,native_acc_only,68,17,29,42.64705882352941
+False,common_g_acc_only,68,17,26,38.23529411764706
+False,invariant_plus_context,68,17,6,8.823529411764707
+True,native,1176,766,1132,96.25850340136054
+True,common_g,1176,766,1105,93.9625850340136
+True,context_only,1176,766,1176,100.0
+True,native_acc_only,1176,766,832,70.74829931972789
+True,common_g_acc_only,1176,766,842,71.59863945578232
+True,invariant_plus_context,1176,766,1170,99.48979591836735

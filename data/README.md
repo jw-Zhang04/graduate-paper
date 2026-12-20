@@ -13,6 +13,7 @@
 | UCI HAR | `data/UCI-HAR.zip` | [Reyes-Ortiz 等，UCI](https://doi.org/10.24432/C54S4K) | UCI 数据页标注 CC BY 4.0 |
 | MotionSense | `data/MotionSense_A_DeviceMotion.zip` | [Malekzadeh 等，设备运动数据 ZIP](https://raw.githubusercontent.com/mmalekzadeh/motion-sense/master/data/A_DeviceMotion_data.zip) | [作者仓库的 MIT 许可](https://github.com/mmalekzadeh/motion-sense/blob/master/LICENSE) |
 | PAMAP2 | `data/PAMAP2_Dataset.zip` | [Reiss 与 Stricker，原始 ZIP](https://archive.ics.uci.edu/ml/machine-learning-databases/00231/PAMAP2_Dataset.zip) | [UCI 数据页，CC BY 4.0](https://doi.org/10.24432/C5NW2H) |
+| REALDISP | `data/REALDISP.zip` | [Banos、Toth、Amft，UCI 原包](https://archive.ics.uci.edu/static/public/305/realdisp+activity+recognition+dataset.zip) · [第三阶段切窗与复现](../studies/kd_joint_20261220/phase3/REPRODUCE.md) | [UCI 数据页，CC BY 4.0](https://doi.org/10.24432/C5GP6D) |
 | OPPORTUNITY | `data/OPPORTUNITY.zip` | [Roggen 等，UCI](https://archive.ics.uci.edu/dataset/226/opportunity+activity+recognition) | UCI 数据页标注 CC BY 4.0 |
 
 ### GitHub 数据快照约定

@@ -1,0 +1,74 @@
+{
+ "pam": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/wrist_eligibility/pamap_metrics.csv"
+ ],
+ "pac": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/wrist_eligibility/pamap_activity.csv"
+ ],
+ "opp": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/wrist_eligibility/external/metrics.csv"
+ ],
+ "opc": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/wrist_eligibility/external/class_metrics.csv"
+ ],
+ "ucim": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/uci_motion_kd/results/scores.csv"
+ ],
+ "uci": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/uci_kd_thesis/results/overall.csv"
+ ],
+ "uci_person": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/uci_kd_thesis/results/by_person.csv"
+ ],
+ "uci_class": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/uci_kd_thesis/results/by_class.csv"
+ ],
+ "video": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/video_kd_pilot/confidence_tiers/transfer/pair_folds.csv"
+ ],
+ "gyro": [
+  "f91848d4d0a91082a056c484e0c45fc9342c5f92",
+  "experiments/gyro_trigger/results.csv"
+ ],
+ "siblings": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/classifier/sibling_correct.csv"
+ ],
+ "old_choice": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/outer_audio_source_20261203/choices.csv"
+ ],
+ "old_out": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/outer_audio_source_20261203/outer_policy.csv"
+ ],
+ "wide": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/mean_recovery/width/classes.csv"
+ ],
+ "meta": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/mean_recovery/paired/classes.csv"
+ ],
+ "new_choice": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/mean_recovery/paired/choices.csv"
+ ],
+ "new_out": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/mean_recovery/paired/outer.csv"
+ ],
+ "levels": [
+  "d6006439596ff2e131fdbb0ae03f39bb9699617c",
+  "studies/imu_next/mean_recovery/width/levels.csv"
+ ]
+}

@@ -61,6 +61,10 @@ def fold_data(d, table, hints, pixels, s, f, inner=False):
         assert np.isfinite(margin).all()
         z = torch.tensor(margin, device="cuda", dtype=torch.float32)
         tensors[name] = torch.stack([-z/2, z/2], dim=-1)
+    return student_inputs(d, pixels, tr, va, tensors)
+
+
+def student_inputs(d, pixels, tr, va, tensors):
     def arrays(ids):
         part = d.iloc[ids]
         return torch.from_numpy(pixels[part["index"].to_numpy()]).cuda(), torch.tensor(part.label.to_numpy(), device="cuda")

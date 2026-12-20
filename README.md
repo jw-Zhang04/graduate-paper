@@ -4,7 +4,7 @@
 
 ## 从哪里开始
 
-**[论文问题与主表](docs/本科112_研究贡献.md)**　轻量学生需要知道教师给每条视频的精确分数吗？在 12 个配对种子上，同类均值细分为高低两档后，第 30 轮 macro-F1 从 75.95% 升至 76.26%。恢复本片精确值后为 76.16%，AUC 只再高 0.01 个百分点，学生对共同错判的视频更自信。[两批种子的结果与损失分解](experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · [按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
+**[论文问题与主表](docs/本科112_研究贡献.md)**　轻量学生需要知道教师给每条视频的精确分数吗？12 个种子下，按类共享教师分数、每片增加一位高低档标记、恢复逐片精确分数的第 30 轮 macro-F1 分别为 76.23%、76.09%、76.16%。一位标记没有提高最终平均 F1。精确分数的排序略好，未校准的概率损失更高。[共享表与原均值规则的差别](experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · [按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
 
 **[训练、过拟合与重新分组复核](experiments/video_kd_pilot/training_audit_20261212/README.md)**　逐片蒸馏通常让学生更好地区分正负短片的先后，默认分类的提升很小。全帧筛查发现 7 对连续重叠，5 对在原四折跨边界。保守合并后，KD 相对硬标签 CE 的 AUC 平均高 0.41 点，10/12 个种子、4/5 套划分和 16/20 个折同向。macro-F1 平均高 0.18 点，6/12 个种子同向。两种训练都有概率过拟合。[教师分数与学生训练](experiments/video_kd_pilot/training_audit_20261212/MECHANISMS.md) · [前期 UCI HAR 的按人复核](experiments/video_kd_pilot/training_audit_20261212/UCI.md)
 
@@ -16,9 +16,21 @@
 
 **[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [由硬标签学生给同档片排难度的消融](experiments/video_kd_pilot/confidence_tiers/student_order/README.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
 
-## 独立的可穿戴传感器研究
+## 视频与惯性传感器蒸馏
 
-[多传感器教师的优势能否传给单传感器学生](studies/har_distillation_20261220/README.md) · USC-HAD 云端实验复核、等时长与同维度对照、与现有期刊线的区别。此项探索独立于本科 #112。
+**[研究问题与两项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md)**　同类样本需要各自的教师分数吗？固定学生和训练预算，分开检验分数与样本的对应、需要保留的细节。再把学生输出变化逐一对到新增错误与纠正的旧错上。下面各阶段是回答这一问题的证据。
+
+**[期刊延伸第三阶段独立验证](studies/kd_joint_20261220/phase3/README.md)**　REALDISP 17 人按人留出。树教师下 17 人的类内变化方向都更接近教师，宏 F1 平均低 0.76 点。深度教师下平均低 0.66 点。纠正旧错的收益被新增错误抵消。[主图](studies/kd_joint_20261220/phase3/realdisp.png) · [复现](studies/kd_joint_20261220/phase3/REPRODUCE.md)
+
+**[第二阶段补充实验](studies/kd_joint_20261220/phase2/order/README.md)**　完整逐窗分数相对按类共享的宏 F1 两升两降。分别从真类置信度、其他类别相对分数开始恢复，检查两种信息的效果是否依赖起点。
+
+**[期刊延伸第二阶段结果](studies/kd_joint_20261220/phase2/README.md)**　为什么学生更像教师却没认对更多动作？树教师下，两个库的模仿增量有 82% 和 69% 来自其他动作之间的分数变化。换深度教师后相似度优势很小。硬标签学生和部分深度教师出现后期过拟合，已分别按留人验证选轮。[结果与过拟合图](studies/kd_joint_20261220/phase2/mechanism.png)
+
+**[期刊延伸第一阶段结果](studies/kd_joint_20261220/phase1/README.md)**　USC-HAD 与 MotionSense 的六种子实验中，保留本窗真类概率、按类别共享其他动作比例的学生在未见用户上平均宏 F1 最高。恢复完整概率后，预测更像教师，平均分类收益没有同步提高。[独立复审与修订计划](studies/kd_joint_20261220/REVIEW_PLAN.md) · [训练曲线和逐人变化](studies/kd_joint_20261220/phase1/paired.png)
+
+**[两条蒸馏研究如何合并](studies/kd_joint_20261220/README.md)**　本科保留 RLVS 视频为主实验。四个惯性库补充检验多分类中教师怎样分配其他动作的概率。类别共享相对逐样本蒸馏的最终宏 F1 在视频上高 0.07 点，在四个惯性库平均高 1.40 点。两域分别报告。
+
+[多传感器教师的优势能否传给单传感器学生](studies/har_distillation_20261220/README.md)　USC-HAD 更换教师输入的实验提供动机。原有多模态融合评价协议研究继续独立。
 
 ## 早期传感器研究与学习材料
 
