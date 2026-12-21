@@ -1,0 +1,4 @@
+width,factor,parameters,conv_head_MAC
+base,1.0,6854,126304
+wide,2.0,25222,448448
+small,0.5,1990,38672

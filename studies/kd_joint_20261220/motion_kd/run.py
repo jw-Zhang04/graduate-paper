@@ -25,7 +25,12 @@ def targets(d, acc):
     pd.testing.assert_frame_equal(ids,d[ids.columns])
     np.testing.assert_array_equal(acc,raw[:,:,:3])
     assert raw.shape==(13952,100,6) and np.isfinite(raw).all()
+    return build_targets(d,raw,OUT)
+
+
+def build_targets(d,raw,dest):
     # Every recording is available within the training people only.
+    k = d.y.nunique()
     hints, ref, ledger = ce.train.teachers(d,teacher_features(raw),person_cv=True)
     rows, arrays = [], {"reference":ref}
     y, u, fold = d.y.to_numpy(), d.person.to_numpy(), d.fold.to_numpy()
@@ -36,13 +41,13 @@ def targets(d, acc):
         assert not np.intersect1d(u[train],u[~train]).size
         rows.append(("-".join(map(str,held)),j,nfit,nscore," ".join(map(str,np.unique(u[train])))))
     pd.DataFrame(rows,columns="excluded scored_fold fit_windows scored_windows fit_people".split()).to_csv(
-        OUT/"teachers.csv",index=False)
+        dest/"teachers.csv",index=False)
     diagnostics = []
     for held,e in hints.items():
         use = ~np.isin(fold,held)
         a = y[use]
-        w = ce.weights(u[use],a,6)
-        shared = np.stack([np.average(e[a==c],weights=w[a==c],axis=0) for c in range(6)])
+        w = ce.weights(u[use],a,k)
+        shared = np.stack([np.average(e[a==c],weights=w[a==c],axis=0) for c in range(k)])
         m = shared[a]
         idx = np.arange(len(a)), a
         p = e[idx]
@@ -53,16 +58,37 @@ def targets(d, acc):
         for arm,t in (("D",m),("H",h),("E",e)):
             assert np.isfinite(t).all() and t.min()>0
             np.testing.assert_allclose(t.sum(1),1,rtol=0,atol=1e-12)
-            for c in range(6):
+            for c in range(k):
                 avg = np.average(t[a==c],weights=w[a==c],axis=0)
                 err = max(err,float(abs(avg-shared[c]).max()))
             arrays[key(held,arm)] = t.astype("float32")
         assert err<1e-12
         diagnostics.append((key(held,""),len(a),len(np.unique(u[use])),err))
     pd.DataFrame(diagnostics,columns="held windows people max_mean_error".split()).to_csv(
-        OUT/"targets.csv",index=False)
-    np.savez_compressed(OUT/"targets.npz",**arrays)
+        dest/"targets.csv",index=False)
+    np.savez_compressed(dest/"targets.npz",**arrays)
     return arrays
+
+
+def votes(d, source=OUT):
+    # A teacher excluding folds h and j scored BOTH folds in one fit (phase1/train.py).
+    ledger = pd.read_csv(source/"teachers.csv", dtype=str, keep_default_na=False)
+    fit = {(r.excluded, int(r.scored_fold)): r.fit_people for r in ledger.itertuples()}
+    counts = np.zeros((len(d), d.y.nunique()), dtype=int)
+    with np.load(source/"targets.npz") as archive:
+        ref = archive["reference"].astype(float)
+        for j in range(4):
+            ix = d.index[d.fold != j]
+            for h in set(range(4)) - {j}:
+                participants = fit[str(h), j]
+                assert participants == fit[str(j), h]
+                assert set(map(int, participants.split())) == set(d.person[~d.fold.isin([h, j])])
+            pred = archive[f"E{j}"]
+            assert np.all((pred == pred.max(1, keepdims=True)).sum(1) == 1)
+            counts[ix, pred.argmax(1)] += 1
+    assert (counts.sum(1) == 3).all()
+    counts[d.index, d.y] = 0
+    return ref, counts.max(1), counts.argmax(1)
 
 
 def key(held,arm):

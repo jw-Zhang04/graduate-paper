@@ -5,10 +5,10 @@ from torch.nn import functional as F
 
 
 class Student(nn.Module):
-    def __init__(self, arm, classes):
+    def __init__(self, arm, classes, *, width=1):
         super().__init__()
         self.motion = arm == "motion"
-        widths = [5, 16, 24, 32] if self.motion else [3, 12, 24]
+        widths = [5, *(int(width*n) for n in (16, 24, 32))] if self.motion else [3, 12, 24]
         layers = []
         for i, (a, b) in enumerate(zip(widths, widths[1:])):
             k = 5 if i else 7
@@ -43,7 +43,7 @@ def augment(x):
 
 def load(path):
     info = torch.load(path, map_location="cpu", weights_only=True)
-    net = Student(info["arm"], info["classes"])
+    net = Student(info["arm"], info["classes"], width=info.get("width", 1))
     net.load_state_dict(info.pop("state"))
     return net.eval(), info
 

@@ -37,7 +37,7 @@ def weights(person, labels, k):
     return 1/count[inv]
 
 
-def job(args, *, soft=None, save_dir=None):
+def job(args, *, soft=None, save_dir=None, label_smoothing=0.):
     import torch
     from model import Student, augment
     ds, held, seed, pool, stop, anchor = args
@@ -49,6 +49,7 @@ def job(args, *, soft=None, save_dir=None):
     assert labels.unique().numel()==k and not np.intersect1d(person[use],person[np.isin(fold,held)]).size
     w = torch.from_numpy(weights(person[use],labels.numpy(),k).astype("float32"))
     if soft is not None:
+        assert not label_smoothing
         assert soft.shape == (len(x),k) and save_dir is not None
         target = torch.from_numpy(soft.astype("float32"))
     tag = 99 if not held else held[0] if len(held)==1 else 10+10*held[0]+held[1]
@@ -65,7 +66,8 @@ def job(args, *, soft=None, save_dir=None):
         ix = torch.from_numpy(next(order))
         opt.zero_grad(set_to_none=True)
         logits = net(augment(x[ix]))
-        loss = torch.nn.functional.cross_entropy(logits,labels[ix],reduction="none")
+        loss = torch.nn.functional.cross_entropy(logits,labels[ix],reduction="none",
+                                                 label_smoothing=label_smoothing)
         if soft is not None:
             # T=2, equal CE/KD mixture. The teacher entropy is constant in the student.
             loss = .5*loss - 2*(target[ix]*torch.log_softmax(logits/2,1)).sum(1)

@@ -1,5 +1,13 @@
 # 轻量活动识别中，哪些教师概率需要逐样本保留？
 
+**[两库机制验证｜额外的逐窗分数传给哪一层](motion_kd/capacity/README.md)**　MotionSense 与 WISDM 手机五动作分别训练。固定真类分数，加宽学生后训练拟合更好，高权重下跨人识别的损失仍在。分别控制特征提取和最后分类的监督，检查两条路径及其交互。[文献、公式与最近工作](motion_kd/capacity/evidence.md)
+
+**[多因素排查与整网交互](motion_kd/factors/README.md)**　[8 篇综述和 32 项因素](motion_kd/factors/factors.md)。提高软监督权重使非真类细节的分类代价变大。对增强窗口重新评分可挽回部分损失，同窗多次评分的均值也保留了改善。完整蒸馏仍未稳定超过简单基线。
+
+**[跨动作监督与分类边界](motion_kd/cross_action/README.md)**　走路和上楼的训练目标保持不变，恢复另外四类的逐窗分数仍会改变二者的判别。下楼窗中的两类概率分配在实际单步更新中起作用。整网分类中，走路误报下楼减少，下楼漏报增加。
+
+**[MotionSense 整网干预与净纠错](motion_kd/reliability/README.md)**　复核教师判错与判对两组的监督怎样影响新用户。包含等量训练干预、次选动作检验、分类层梯度复算和整网标签平滑。
+
 [两项贡献](CONTRIBUTIONS.md) · [统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [投稿计划](REVIEW_PLAN.md)
 
 **[本科第一阶段 · MotionSense 强学生配对重训](motion_kd/README.md)**　训练人员全部录制、四折六种子。完整蒸馏相对硬标签的未见人宏 F1 差为等步数 −0.81 点、各自早停 −0.03 点。恢复其他动作的详细分配后，六个种子均值均更像教师，宏 F1 均下降。以下机制实验使用独立保留的复录和原学生，分开解释。
