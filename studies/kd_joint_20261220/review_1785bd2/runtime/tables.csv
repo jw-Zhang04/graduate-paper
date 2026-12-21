@@ -1,0 +1,18 @@
+table,key,rows,columns,keys_equal,matched_missing,numeric_differences,max_abs_difference,max_column,over_1e_10
+adjusted,view arm group,48,13,True,0,55,3.552713678800501e-15,high,0
+balance,ds fold seed,48,10,True,0,288,1.734723475976807e-16,avg_tv,0
+changes,view arm,16,14,True,0,12,2.220446049250313e-16,net_all,0
+decomposition,view term,18,8,True,0,20,3.469446951953614e-18,lo,0
+decomposition_people,view person,72,8,True,0,161,1.3877787807814457e-17,action,0
+factors,view pair,58,12,True,0,44,4.440892098500626e-16,lo,0
+fresh_check,ds fold seed arm,240,6,True,0,0,0.0,,0
+fresh_levels,view arm,79,20,True,38,53,1.1102230246251565e-16,NLL,0
+fresh_paired,view pair metric,6526,22,True,0,26913,3.552713678800501e-15,lo,0
+fresh_scores,view person fold seed arm,14112,28,True,16416,29116,2.220446049250313e-16,NLL,0
+geometry,ds fold seed contrast,480,9,True,0,2179,4.884981308350689e-15,share_KL,0
+interaction,view term,30,5,True,0,29,6.661338147750939e-16,lo,0
+levels,view arm,84,8,True,84,0,0.0,,0
+paired,view pair metric,1260,15,True,0,1150,8.881784197001252e-16,lo,0
+rivals,view arm,16,13,True,0,18,6.938893903907228e-18,high,0
+robustness,view setting term,81,8,True,154,63,1.7763568394002505e-15,high,0
+sensitivity,view term,36,8,True,0,35,4.440892098500626e-16,lo,0

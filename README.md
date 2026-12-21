@@ -1,6 +1,10 @@
 # 本科 #112 与期刊延伸 · 轻量人体活动识别中的知识蒸馏
 
-## 最新研究 · MotionSense
+## 轻量惯性活动识别
+
+**[三库留人验证与训练机制](studies/kd_joint_20261220/selection/README.md)**　同一个三轴学生，分别在 MotionSense、WISDM 和 KU-HAR 上检验。仅凭训练人选择教师监督，能否比调好标签平滑多认对动作？[外部复算包的独立核对](studies/kd_joint_20261220/review_1785bd2/README.md) · [数据与复算入口](studies/kd_joint_20261220/selection/reproduce.md)
+
+### MotionSense 的前两阶段
 
 1. [基础模型与人员划分](studies/kd_joint_20261220/base_ce/compact/README.md)　充分使用训练人员录制，按人验证选步。
 2. [第一阶段 · 教师信息与分类收益](studies/kd_joint_20261220/motion_kd/README.md)　完整蒸馏相对硬标签的宏 F1 差为等步数 −0.81 点、各自早停 −0.03 点。

@@ -2,7 +2,7 @@
 
 ## 本科 #112 视频数据
 
-[video_har](video_har/) 保存三库原包 `rlvs.zip`、`owf.zip`、`hockey.zip`。当前训练及评分按清单的 `dataset` 与 `index` 读取 `rlvs_full_rgb.npy`、`owf_rgb.npy`、`hockey_rgb.npy`；`rlvs_rgb.npy` 是先导子集缓存，旧实验和全量准备脚本仍引用它。素材组、折号、冻结权重和逐片预测在实验目录。[当前划分](../experiments/video_kd_pilot/grouped_v2/manifest.csv) · [实验索引](../docs/112_实验进展.md)
+本地目录 `video_har/` 保存三库原包 `rlvs.zip`、`owf.zip`、`hockey.zip`。当前训练及评分按清单的 `dataset` 与 `index` 读取 `rlvs_full_rgb.npy`、`owf_rgb.npy`、`hockey_rgb.npy`；`rlvs_rgb.npy` 是先导子集缓存，旧实验和全量准备脚本仍引用它。素材组、折号、冻结权重和逐片预测在实验目录。[当前划分](../experiments/video_kd_pilot/grouped_v2/manifest.csv) · [实验索引](../docs/112_实验进展.md)
 
 ## 下载和存放
 
@@ -12,6 +12,8 @@
 | --- | --- | --- | --- |
 | UCI HAR | `data/UCI-HAR.zip` | [Reyes-Ortiz 等，UCI](https://doi.org/10.24432/C54S4K) | UCI 数据页标注 CC BY 4.0 |
 | MotionSense | `data/MotionSense_A_DeviceMotion.zip` | [Malekzadeh 等，设备运动数据 ZIP](https://raw.githubusercontent.com/mmalekzadeh/motion-sense/master/data/A_DeviceMotion_data.zip) | [作者仓库的 MIT 许可](https://github.com/mmalekzadeh/motion-sense/blob/master/LICENSE) |
+| WISDM 507 | `data/WISDM_507.zip`，内部以 `wisdm-dataset/raw/phone/` 存放原始流 | [Gary Weiss，UCI 数据页](https://archive.ics.uci.edu/dataset/507/wisdm+smartphone+and+smartwatch+activity+and+biometrics+dataset) | CC BY 4.0 |
+| KU-HAR v5 | 将 `1.Raw_time_domian_data.zip` 保存为 `data/KU-HAR_v5_raw.zip`，说明为 `data/KU-HAR_v5_description.txt` | [Nahid、Sikder、Rafi，Mendeley Data 第 5 版](https://data.mendeley.com/datasets/45f952y38r/5) | CC BY 4.0 |
 | PAMAP2 | `data/PAMAP2_Dataset.zip` | [Reiss 与 Stricker，原始 ZIP](https://archive.ics.uci.edu/ml/machine-learning-databases/00231/PAMAP2_Dataset.zip) | [UCI 数据页，CC BY 4.0](https://doi.org/10.24432/C5NW2H) |
 | REALDISP | `data/REALDISP.zip` | [Banos、Toth、Amft，UCI 原包](https://archive.ics.uci.edu/static/public/305/realdisp+activity+recognition+dataset.zip) · [第三阶段切窗与复现](../studies/kd_joint_20261220/phase3/REPRODUCE.md) | [UCI 数据页，CC BY 4.0](https://doi.org/10.24432/C5GP6D) |
 | OPPORTUNITY | `data/OPPORTUNITY.zip` | [Roggen 等，UCI](https://archive.ics.uci.edu/dataset/226/opportunity+activity+recognition) | UCI 数据页标注 CC BY 4.0 |
