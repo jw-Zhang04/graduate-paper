@@ -1,0 +1,6 @@
+dataset,arm,valid,disagree,own,reverse,both_wrong_teacher_windows,events,distinct,people,wrong_own,wrong_reverse,pos,neg,ties
+MOT,E,10709,346,413,132,9,13,5,5,11,0,5,0,0
+MOT,I,10709,346,188,89,9,12,5,5,6,1,4,1,0
+WISDM,E,21268,819,962,285,19,40,13,11,26,7,8,2,1
+WISDM,I,21268,819,481,267,19,20,12,10,7,8,3,6,1
+HB,E,11426,217,230,22,39,52,19,9,38,7,7,2,0
