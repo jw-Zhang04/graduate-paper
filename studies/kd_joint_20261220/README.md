@@ -1,16 +1,17 @@
 # 轻量人体活动识别中，哪些教师信息能跨用户复用？
 
-**[当前结论与审稿边界](mechanism_20261222/README.md)** · [两项贡献与本科衔接](CONTRIBUTIONS.md) · [交互图](mechanism_20261222/index.html) · [数据范围与复算](mechanism_20261222/reproduce.md)
+**[当前结论与审稿边界](mechanism_20261222/README.md)** · [两项创新与历次实验回顾](CONTRIBUTIONS.md) · [三库路径交互图](mechanism_20261222/index.html) · [数据范围与复算](mechanism_20261222/reproduce.md)
 
-固定教师给真实动作的概率，学生更容易学习配回本人的平均混淆差异。恢复这类差异后，两个开发库的跨人分类成绩反复下降。换强教师后，训练偏好仍在，分类代价可能接近零。
+固定教师给真实动作的概率后，学生更容易学习配回本人的平均混淆差异。在 [HARBox 新人群](harbox_20261222/README.md)上，训练偏好再次出现，实配与均衡重排的新用户宏 F1 仅相差约 0.04–0.06 点。树教师下恢复整套人员差异，五库平均下降 0.819 点。三个能同人更换教师的库中，改用深度教师后，这项代价平均缩小 0.689 点。
 
 | 想核对的问题 | 资料 |
 |---|---|
-| 如何区分人员差异、窗间变化和配给谁？ | [同步四格](mechanism_20261222/factorial/README.md) · [重新分组](mechanism_20261222/regroup/README.md) · [早期重排](reviewer_20261222/README.md) |
-| 强教师和训练选择能否改变结论？ | [MotionSense 强教师](mechanism_20261222/motion_teacher/README.md) · [独立选步](mechanism_20261222/motion_teacher/choice/README.md) · [训练复核](training_check/README.md) |
-| 新来源能复现什么？ | [AICOS-HAR](independent_20261222/README.md) · [四库动作分摊](independent_20261222/actions.md) |
+| 如何区分人员差异、窗间变化和配给谁？ | [同步四格](mechanism_20261222/factorial/README.md) · [重新分组](mechanism_20261222/regroup/README.md) · [反向约束](mechanism_20261222/strength/README.md) · [原强度换人](mechanism_20261222/full_strength/README.md) · [早期重排](reviewer_20261222/README.md) |
+| 强教师和训练选择能否改变结论？ | [MotionSense 强教师](mechanism_20261222/motion_teacher/README.md) · [六档选步](mechanism_20261222/motion_teacher/budget/README.md) · [标签平滑与解耦蒸馏](mechanism_20261222/motion_teacher/budget/comparators/README.md) · [训练复核](training_check/README.md) |
+| 新来源能复现什么？ | [HARBox 双教师与重排](harbox_20261222/README.md) · [跨库配对表](harbox_20261222/results/combined.csv) · [AICOS-HAR](independent_20261222/README.md) · [四库动作分摊](independent_20261222/actions.md) |
 | 走路、楼梯与跑步为何互相混淆？ | [三库统一五类](action_triangle/README.md) · [跨动作控制](stairs_control/README.md) · [全动作与切换](action_review/README.md) |
 | 哪些做法已有先例？ | [文献对照](mechanism_20261222/literature.md) · [方法与反例](reviewer_20261222/mechanisms.md) |
+| 训练响应能用来选学生吗？走路误报下楼增加了多少？ | [Dot 与云端审查的独立复核](review_cae01d3/README.md) · [原分组与换组复算](review_cae01d3/results/paired.csv) · [延长训练后的改判](mechanism_20261222/motion_teacher/budget/walk.md) |
 
 ## 原窗三库主表
 
@@ -46,7 +47,7 @@ WISDM 主表用手机加速度独立切出的 21,407 个测试窗。[早期两�
 <details>
 <summary>早期开发与外部验证（不同学生和划分）</summary>
 
-[统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [投稿计划](REVIEW_PLAN.md)
+[统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [当时的复审计划](REVIEW_PLAN.md)
 
 **早期行为结果**　按真实训练人员分组，较等规模且匹配目标改动量的随机组更能削弱学生对熟悉人员固定混淆偏好的追随。该行为在 UTD-MHAD 的原 CNN 和第二种轻量学生 GRU 上均复现，分类增量随设置而变。[外部检验与真实 AdamW 单步](phase9/README.md)
 
@@ -71,4 +72,4 @@ WISDM 主表用手机加速度独立切出的 21,407 个测试窗。[早期两�
 
 [上一版审稿记录](history/review_before_phase9.md) · [最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [早期复算](review_20261220/README.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
 
-初期的 1.40 点是全向量共享 D 相对 E 的四库等权差，第八阶段的 0.657 点是保留逐窗真类概率的 H 相对 E 的人员等权差。两者对应不同实验。视频主表另见[本科 #112](../../docs/本科112_研究贡献.md)。
+初期的 1.40 点是全向量共享 D 相对 E 的四库等权差，第八阶段的 0.657 点是保留逐窗真类概率的 H 相对 E 的人员等权差。两者对应不同实验。历史视频主表另见[原本科 #112 方案](../../docs/本科112_研究贡献.md)。

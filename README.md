@@ -1,40 +1,22 @@
-# 本科 #112 与期刊延伸 · 轻量人体活动识别中的知识蒸馏
+# 轻量惯性人体活动识别与知识蒸馏
 
-## 轻量惯性活动识别
+六轴教师同时看到加速度和角速度。部署时，轻量学生只看三轴加速度。**教师对每个人的动作混淆有不同判断。学生能学到多少？学到以后能让新用户少犯多少错？**
 
-**[最新机制研究与审稿结论](studies/kd_joint_20261220/mechanism_20261222/README.md)** · [实验索引](studies/kd_joint_20261220/README.md) · [新来源复现](studies/kd_joint_20261220/independent_20261222/README.md) · [数据及复算范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)
+**[两项创新与历次实验回顾](studies/kd_joint_20261220/CONTRIBUTIONS.md)** · [按问题查实验](studies/kd_joint_20261220/README.md) · [机制证据与反例](studies/kd_joint_20261220/mechanism_20261222/README.md) · [复算与数据范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)
 
-**[三库留人验证与训练机制](studies/kd_joint_20261220/selection/README.md)**　同一个三轴学生，分别在 MotionSense、WISDM 和 KU-HAR 上检验。仅凭训练人选择教师监督，能否比调好标签平滑多认对动作？[外部复算包的独立核对](studies/kd_joint_20261220/review_1785bd2/README.md) · [数据与复算入口](studies/kd_joint_20261220/selection/reproduce.md)
+学生通常更容易学到配回本人的混淆差异。这项训练优势没有稳定转化为新用户的分类优势。树教师下，恢复整套人员均值差异，五库等权宏 F1 下降 0.819 点。只在同一批人上比较两类教师，换用深度教师后，三库平均降幅从 0.903 点缩至 0.214 点。[跨库配对表](studies/kd_joint_20261220/harbox_20261222/results/combined.csv)
 
-### MotionSense 的前两阶段
+| 想核对的结论 | 实验入口 |
+|---|---|
+| 分开操纵人员均值、逐窗变化和接收人 | [四格对照](studies/kd_joint_20261220/mechanism_20261222/factorial/README.md) · [原强度换配](studies/kd_joint_20261220/mechanism_20261222/full_strength/README.md) |
+| 训练响应、跨录制复现和实际改判 | [训练路径](studies/kd_joint_20261220/mechanism_20261222/path/README.md) · [跨录制](studies/kd_joint_20261220/mechanism_20261222/transfer/README.md) · [走路、楼梯与跑步](studies/kd_joint_20261220/action_triangle/mechanism.md) |
+| 换人群、换教师和延长训练 | [AICOS-HAR](studies/kd_joint_20261220/independent_20261222/README.md) · [HARBox](studies/kd_joint_20261220/harbox_20261222/README.md) · [独立选步与基线](studies/kd_joint_20261220/mechanism_20261222/motion_teacher/budget/comparators/README.md) |
 
-1. [基础模型与人员划分](studies/kd_joint_20261220/base_ce/compact/README.md)　充分使用训练人员录制，按人验证选步。
-2. [第一阶段 · 教师信息与分类收益](studies/kd_joint_20261220/motion_kd/README.md)　完整蒸馏相对硬标签的宏 F1 差为等步数 −0.81 点、各自早停 −0.03 点。
-3. [第二阶段 · 两名受试者的错误归因](studies/kd_joint_20261220/motion_kd/causes/README.md)　站立主导了模仿指标的下降，新增错误来自坐姿和动态动作。[逐动作图](studies/kd_joint_20261220/motion_kd/causes/actions.pdf)
+## 前期研究
 
-## 视频研究与本科拟题
+本科与期刊研究共用上述惯性 HAR 主线。#112 正式题名以学校确认为准。RLVS 视频研究提供了分数交换和逐次纠错的分析思路，保留原协议和原题名供追溯。视频结果单列。
 
-本科 #112 目前以 RLVS 打斗／暴力短片识别为主实验。OWF 和 Hockey Fight 保留原协议的跨来源与补充结果，UCI HAR 为按人划分的前期基线。
-
-**[从本科到期刊的研究主线](studies/kd_joint_20261220/CONTRIBUTIONS.md)**　教师给每个样本的额外信息，有多少能转化为正确分类？视频先比较类别共享、分档和逐片分数。多分类惯性识别进一步固定真类概率，检验教师如何分配剩余概率，以及学生模仿这些差异后能否多认对动作。
-
-## 从哪里开始
-
-**[论文问题与主表](docs/本科112_研究贡献.md)**　轻量学生需要知道教师给每条视频的精确分数吗？12 个种子下，按类共享教师分数、每片增加一位高低档标记、恢复逐片精确分数的第 30 轮 macro-F1 分别为 76.23%、76.09%、76.16%。一位标记没有提高最终平均 F1。精确分数的排序略好，未校准的概率损失更高。[共享表与原均值规则的差别](experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · [按轮次、种子查看](experiments/video_kd_pilot/training_audit_20261212/training-report.html)
-
-**[训练、过拟合与重新分组复核](experiments/video_kd_pilot/training_audit_20261212/README.md)**　逐片蒸馏通常让学生更好地区分正负短片的先后，默认分类的提升很小。全帧筛查发现 7 对连续重叠，5 对在原四折跨边界。保守合并后，KD 相对硬标签 CE 的 AUC 平均高 0.41 点，10/12 个种子、4/5 套划分和 16/20 个折同向。macro-F1 平均高 0.18 点，6/12 个种子同向。两种训练都有概率过拟合。[教师分数与学生训练](experiments/video_kd_pilot/training_audit_20261212/MECHANISMS.md) · [前期 UCI HAR 的按人复核](experiments/video_kd_pilot/training_audit_20261212/UCI.md)
-
-**[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [由硬标签学生给同档片排难度的消融](experiments/video_kd_pilot/confidence_tiers/student_order/README.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
-
-## 多分类惯性活动识别延伸
-
-[研究总览与阶段索引](studies/kd_joint_20261220/README.md) · [机制与算法](studies/kd_joint_20261220/phase8/FRAMEWORK.md) · [外部验证](studies/kd_joint_20261220/phase9/README.md) · [审稿自查](studies/kd_joint_20261220/phase9/REVIEW.md)
-
-四个开发库 61 人等权，共享非真类比例比完整蒸馏高 0.66 个宏 F1 点。外部 UTD-MHAD 的 CNN 和 GRU 均复现了真实人员约束对固定偏好响应的抑制，分类增量随架构而变。视频与惯性分开报告。原多模态预处理研究独立开展。
-
-## 历史材料
-
-[旧视频复核](experiments/video_kd_pilot/confidence_tiers/review_dec12/README.md) · [多传感器教师实验](studies/har_distillation_20261220/README.md) · [初期合并建议](studies/kd_joint_20261220/history/joint_review.md)
+[视频研究贡献](docs/本科112_研究贡献.md) · [视频实验索引](docs/112_实验进展.md) · [重叠分组与过拟合复核](experiments/video_kd_pilot/training_audit_20261212/README.md) · [共享与分档](experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · [预训练教师](experiments/video_kd_pilot/pretrained_teacher/README.md) · [多传感器教师](studies/har_distillation_20261220/README.md)
 
 <details>
 <summary>早期传感器研究与学习材料</summary>
