@@ -88,13 +88,13 @@ def predict(net, x):
     return z
 
 
-def fit(table, raw, held, member, reference=None):
+def fit(table, raw, held, member, reference=None, *, fold_size=12, destination=TEACH):
     key = "".join(map(str, held))
     seed = 101 * member + 10 * len(held) + int(key)
     torch.manual_seed(seed)
     fit = ~table.fold.isin(held).to_numpy()
     fit_people = sorted(map(int, table.person[fit].unique()))
-    assert len(fit_people) == (4 - len(held)) * 12 and set(fit_people).isdisjoint(table.person[~fit])
+    assert len(fit_people) == (4 - len(held)) * fold_size and set(fit_people).isdisjoint(table.person[~fit])
     x = raw[fit].contiguous()
     y = torch.as_tensor(table.y.to_numpy()[fit], device=x.device)
     w = torch.as_tensor(
@@ -128,7 +128,7 @@ def fit(table, raw, held, member, reference=None):
         member=member,
         state={k: v.cpu() for k, v in model.state_dict().items()},
     )
-    path = TEACH / f"held{key}_{member}"
+    path = destination / f"held{key}_{member}"
     torch.save(blob, path.with_suffix(".pt"))
     pred = dict(index=np.flatnonzero(~fit), logits=z)
     if reference is not None:
