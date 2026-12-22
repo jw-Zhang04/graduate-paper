@@ -10,6 +10,7 @@
 | 强教师和训练选择能否改变结论？ | [MotionSense 强教师](mechanism_20261222/motion_teacher/README.md) · [六档选步](mechanism_20261222/motion_teacher/budget/README.md) · [标签平滑与解耦蒸馏](mechanism_20261222/motion_teacher/budget/comparators/README.md) · [训练复核](training_check/README.md) |
 | 新来源能复现什么？ | [HARBox 双教师与重排](harbox_20261222/README.md) · [跨库配对表](harbox_20261222/results/combined.csv) · [AICOS-HAR](independent_20261222/README.md) · [四库动作分摊](independent_20261222/actions.md) |
 | 走路、楼梯与跑步为何互相混淆？ | [三库统一五类](action_triangle/README.md) · [跨动作控制](stairs_control/README.md) · [全动作与切换](action_review/README.md) |
+| 换教师后，哪些监督改变了走路和下楼的取舍？ | [双教师判决复核](review_48511f8/README.md) · [真类概率与其余动作比例交叉实验](mechanism_20261222/teacher_mix/README.md) |
 | 哪些做法已有先例？ | [文献对照](mechanism_20261222/literature.md) · [方法与反例](reviewer_20261222/mechanisms.md) |
 | 训练响应能用来选学生吗？走路误报下楼增加了多少？ | [Dot 与云端审查的独立复核](review_cae01d3/README.md) · [原分组与换组复算](review_cae01d3/results/paired.csv) · [延长训练后的改判](mechanism_20261222/motion_teacher/budget/walk.md) |
 
