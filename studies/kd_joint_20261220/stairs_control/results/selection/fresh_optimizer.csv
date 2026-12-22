@@ -1,0 +1,4 @@
+h,seed,arm,step,state_tensors,windows,max_abs_logit_error
+0,9101,E25,300,20,5346,0.0
+0,9101,E25,600,20,5346,0.0
+0,9101,PG50,600,20,5346,0.0

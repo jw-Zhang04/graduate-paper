@@ -1,6 +1,22 @@
 # 轻量人体活动识别中，哪些教师信息能跨用户复用？
 
-**三库均未显示稳定的分类增益。** 在同一轻量学生上，允许选择教师监督后，KU-HAR 的平均收益集中在两人，另两库接近持平。固定高强度蒸馏后，减弱教师对不同训练人员的固定偏好，三库平均都能挽回部分损失。两项比较的基准不同。
+**[当前结论与审稿边界](mechanism_20261222/README.md)** · [两项贡献与本科衔接](CONTRIBUTIONS.md) · [交互图](mechanism_20261222/index.html) · [数据范围与复算](mechanism_20261222/reproduce.md)
+
+固定教师给真实动作的概率，学生更容易学习配回本人的平均混淆差异。恢复这类差异后，两个开发库的跨人分类成绩反复下降。换强教师后，训练偏好仍在，分类代价可能接近零。
+
+| 想核对的问题 | 资料 |
+|---|---|
+| 如何区分人员差异、窗间变化和配给谁？ | [同步四格](mechanism_20261222/factorial/README.md) · [重新分组](mechanism_20261222/regroup/README.md) · [早期重排](reviewer_20261222/README.md) |
+| 强教师和训练选择能否改变结论？ | [MotionSense 强教师](mechanism_20261222/motion_teacher/README.md) · [独立选步](mechanism_20261222/motion_teacher/choice/README.md) · [训练复核](training_check/README.md) |
+| 新来源能复现什么？ | [AICOS-HAR](independent_20261222/README.md) · [四库动作分摊](independent_20261222/actions.md) |
+| 走路、楼梯与跑步为何互相混淆？ | [三库统一五类](action_triangle/README.md) · [跨动作控制](stairs_control/README.md) · [全动作与切换](action_review/README.md) |
+| 哪些做法已有先例？ | [文献对照](mechanism_20261222/literature.md) · [方法与反例](reviewer_20261222/mechanisms.md) |
+
+## 原窗三库主表
+
+以下教师按原窗评分。后续同步实验改为对每次增强重新打分，且常用完整减投影的方向。此表第二行采用相反方向。[原主表独立复核](review_7d3a564/README.md)
+
+下表分开报告实际选型和强蒸馏下的干预效果。减弱平均差异能挽回部分损失，含教师的选型方案尚未稳定超过无教师基线。
 
 | 未见人员宏 F1 差值（百分点） | KU-HAR | MotionSense | WISDM |
 |---|---:|---:|---:|

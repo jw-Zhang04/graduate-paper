@@ -2,6 +2,8 @@
 
 ## 轻量惯性活动识别
 
+**[最新机制研究与审稿结论](studies/kd_joint_20261220/mechanism_20261222/README.md)** · [实验索引](studies/kd_joint_20261220/README.md) · [新来源复现](studies/kd_joint_20261220/independent_20261222/README.md) · [数据及复算范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)
+
 **[三库留人验证与训练机制](studies/kd_joint_20261220/selection/README.md)**　同一个三轴学生，分别在 MotionSense、WISDM 和 KU-HAR 上检验。仅凭训练人选择教师监督，能否比调好标签平滑多认对动作？[外部复算包的独立核对](studies/kd_joint_20261220/review_1785bd2/README.md) · [数据与复算入口](studies/kd_joint_20261220/selection/reproduce.md)
 
 ### MotionSense 的前两阶段

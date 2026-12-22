@@ -1,0 +1,13 @@
+setting,metric,minimum,maximum,negative,positive,total
+KU_tree,F1,-0.8891646,0.0226001,255,1,256
+KU_tree,stair_run,0.4020354,2.0265176,0,256,256
+KU_tree,stair_recall,-3.0068930,-0.9399671,256,0,256
+MOT_tree,F1,-1.3349384,-0.3590128,256,0,256
+MOT_tree,stair_run,0.4504250,1.2458898,0,256,256
+MOT_tree,stair_recall,-2.1235726,0.0356745,253,3,256
+WISDM_tree,F1,-1.8413101,-1.1569243,256,0,256
+WISDM_tree,stair_run,1.1805556,1.7480753,0,256,256
+WISDM_tree,stair_recall,-2.8562387,-0.8892530,256,0,256
+WISDM_deep,F1,-1.3782108,-0.1258019,256,0,256
+WISDM_deep,stair_run,0.0303440,0.6265172,0,256,256
+WISDM_deep,stair_recall,-1.2139773,0.3679428,247,9,256
