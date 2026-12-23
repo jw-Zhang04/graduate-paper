@@ -1,11 +1,13 @@
-# 轻量人体活动识别中，哪些教师信息能跨用户复用？
+# 轻量惯性人体活动识别蒸馏实验索引
 
-**[当前结论与审稿边界](mechanism_20261222/README.md)** · [两项创新与历次实验回顾](CONTRIBUTIONS.md) · [三库路径交互图](mechanism_20261222/index.html) · [数据范围与复算](mechanism_20261222/reproduce.md)
+**[总体框架与两项贡献](CONTRIBUTIONS.md)** · [机制证据与反例](mechanism_20261222/README.md) · [数据范围与复算](mechanism_20261222/reproduce.md) · [三库路径交互图](mechanism_20261222/index.html)
 
-固定教师给真实动作的概率后，学生更容易学习配回本人的平均混淆差异。在 [HARBox 新人群](harbox_20261222/README.md)上，训练偏好再次出现，实配与均衡重排的新用户宏 F1 仅相差约 0.04–0.06 点。树教师下恢复整套人员差异，五库平均下降 0.819 点。三个能同人更换教师的库中，改用深度教师后，这项代价平均缩小 0.689 点。
+## 按问题查证据
 
-| 想核对的问题 | 资料 |
+| 问题 | 资料 |
 |---|---|
+| 能否保住原纠错、少把对的改错？ | [训练保护、等量减弱与双学生](mechanism_20261222/correction/README.md) · [原定判据](mechanism_20261222/correction/protocol.md) · [换教师的纠错与改错](mechanism_20261222/correction/teachers.csv) |
+| 训练响应出现在哪些参数，能否跨录制？ | [同一网络状态](mechanism_20261222/gradient.md) · [分类头与编码器](mechanism_20261222/path/README.md) · [跨录制](mechanism_20261222/transfer/README.md) · [实际改判](mechanism_20261222/transfer/score.md) |
 | 如何区分人员差异、窗间变化和配给谁？ | [同步四格](mechanism_20261222/factorial/README.md) · [重新分组](mechanism_20261222/regroup/README.md) · [反向约束](mechanism_20261222/strength/README.md) · [原强度换人](mechanism_20261222/full_strength/README.md) · [早期重排](reviewer_20261222/README.md) |
 | 强教师和训练选择能否改变结论？ | [MotionSense 强教师](mechanism_20261222/motion_teacher/README.md) · [六档选步](mechanism_20261222/motion_teacher/budget/README.md) · [标签平滑与解耦蒸馏](mechanism_20261222/motion_teacher/budget/comparators/README.md) · [训练复核](training_check/README.md) |
 | 新来源能复现什么？ | [HARBox 双教师与重排](harbox_20261222/README.md) · [跨库配对表](harbox_20261222/results/combined.csv) · [AICOS-HAR](independent_20261222/README.md) · [四库动作分摊](independent_20261222/actions.md) |
@@ -14,63 +16,74 @@
 | 哪些做法已有先例？ | [文献对照](mechanism_20261222/literature.md) · [方法与反例](reviewer_20261222/mechanisms.md) |
 | 训练响应能用来选学生吗？走路误报下楼增加了多少？ | [Dot 与云端审查的独立复核](review_cae01d3/README.md) · [原分组与换组复算](review_cae01d3/results/paired.csv) · [延长训练后的改判](mechanism_20261222/motion_teacher/budget/walk.md) |
 
-## 原窗三库主表
+## 历次实验怎样改变了判断
 
-以下教师按原窗评分。后续同步实验改为对每次增强重新打分，且常用完整减投影的方向。此表第二行采用相反方向。[原主表独立复核](review_7d3a564/README.md)
+不同阶段使用各自的人群、划分、训练预算和统计单位。相同人群的复算和重训不增加样本。“本地”表示资料未公开。
 
-下表分开报告实际选型和强蒸馏下的干预效果。减弱平均差异能挽回部分损失，含教师的选型方案尚未稳定超过无教师基线。
+| 研究阶段 | 做过的比较与留下的判断 |
+|---|---|
+| 轻量模型起点 | [1D CNN](../har_cnn_20261126/README.md)、[六方向先导](../../experiments/exploration_20261127/README.md)、[特征蒸馏](../../experiments/uci_feature_kd/)与[UCI 正式九人测试](../../experiments/uci_kd_thesis/正式测试结果.md)。1,126 参数学生的硬标签、标签平滑、经典蒸馏分别为 89.98、91.07、89.76。九人合并窗口计分，CPU 耗时仅属于这版模型。 |
+| 人员覆盖、传感器和场景 | [等时长标注](../../experiments/motionsense_fixed_duration/README.md)从两人扩至四人让两种训练都受益。[两库联合](../../experiments/uci_motion_kd/README.md)扩展佩戴场景，未提升 UCI 蒸馏结果。[示范动作](../../experiments/activity_budget/README.md)、[重力方向](../../experiments/gravity_transfer/README.md)、[按需读取陀螺仪](../../experiments/gyro_trigger/README.md)的收益随场景变化。[单腕切窗](../../experiments/wrist_eligibility/README.md)促成按部署输入确定测试资格。 |
+| 早期旁支（本地） | 小旋转增强、少标注和 PAMAP2 多部位教师检验了过拟合与低成本基线。连续识别的末端读出、提前确认、提频、FOG 与误报匹配检验事件级代价。拼接窗追溯、重采样及陀螺仪辅助核验加速度单位检验数据质量。这些实验各有任务和分母，不计入跨人蒸馏复现次数。[前期实验与本地索引](../../experiments/README.md) |
+| 视频二分类 | [RLVS、OWF、Hockey Fight](../../docs/112_实验进展.md)比较教师、温度、阈值、轮次、[分档与同档排序](../../experiments/video_kd_pilot/confidence_tiers/student_order/README.md)。[纠正素材重叠后](../../experiments/video_kd_pilot/training_audit_20261212/README.md)，RLVS 完整蒸馏相对硬标签 AUC +0.41 点，宏 F1 +0.18 点。由此开始区分排序、概率损失、改对和改错。 |
+| 多分类阶段 1–4 | [USC-HAD 与 MotionSense](phase1/README.md)、[换教师](phase2/README.md)、[REALDISP](phase3/README.md)、[PAMAP2](external/pamap2/README.md)分开真类置信度与错误动作分配。[四库七个条件](phase4/README.md)从共享比例 H 恢复到完整教师 E，模仿均增强，宏 F1 均值均下降，61 人等权 −0.657 点。早期 [D−E 的 +1.40 点](history/joint_review.md)使用另一组库和库等权。 |
+| 外部反例与复现 | [MNIST](external/mnist/README.md)逐样本分配有分类价值，[CIFAR-10](external/cifar10/README.md)平均只增 0.04 点。[公开 HAR 配方](external/har_published/README.md)重估批归一化统计量后分数提高，仍未重现原增益。因而收窄到跨人惯性识别。 |
+| 阶段 5–8 | [熟悉人员复录](phase5/README.md)、[竞争动作干预](phase6/README.md)、[损失分解](phase7/README.md)与[投影及判决边界](phase8/FRAMEWORK.md)形成两项贡献的原型。在 P 上限制指定竞争者得到 Q，实际最强竞争者仍会变。 |
+| 阶段 9 与独立试次 | [真实分组相对匹配随机组](review_b25eccd/README.md)在 [UTD-MHAD](phase9/README.md) 的 CNN 和 GRU 上均让同一批 8/8 人的偏好响应降低，未见人 F1 分别 +0.940、+0.010 点。[单步更新](phase9/step/README.md)中 Q 相对 P 对指定对手 78/78 条轨迹改善，换实际最强对手仅 18/78。 |
+| 重建基线与定位失效 | [四库精简重训](base_ce/compact/README.md)把硬标签从 70.41 提至 71.77。[MotionSense 重训](motion_kd/README.md)中完整蒸馏相对硬标签等步数 −0.81 点，各自早停 −0.03 点。[两人归因](motion_kd/causes/README.md)发现模仿指标和新增错误可由不同动作主导。 |
+| 原窗机制与选型 | [容量和路径](motion_kd/capacity/README.md)、[温度、权重与评分时机](motion_kd/factors/README.md)、[错窗](motion_kd/reliability/README.md)和[跨动作干预](motion_kd/cross_action/README.md)表明，只削弱教师错窗不够。[三库同预算选择](selection/README.md)相对无教师选择为 +0.75、−0.01、+0.14 点。首库收益集中于两人。[WISDM 切窗复核](review_1785bd2/acc_only/README.md)改为仅凭加速度确定测试窗。 |
+| 动作与录制 | [原生类别及切换](action_review/README.md)区分短暂起步漏检和类别混淆。[方向与切换](wisdm_direction/README.md)和强教师楼梯干预表明，同一动作的得失会因对手和库而异。 |
+| 同步增强与新人群 | [同步评分与选步](reviewer_20261222/README.md)减轻评分错位。AICOS-HAR 的 22 人中 14 人恢复组均后下降。[HARBox](harbox_20261222/cohort.md)拟合前排除重复涉及的 16 个编号，留 92 个编号、11,426 窗。深度教师只高于全训练人学生 1.028 点，未过预定 2 点门槛。 |
+| 对应关系与网络路径 | [自由解](mechanism_20261222/geometry.md)和受限网络路径分开了训练目标本身的性质与共享参数的响应。训练响应稳定，分类代价有条件。 |
+| 教师与动作 | 交叉替换分开了真类概率和其余动作的比例。走路误报下楼和下楼召回能同时上升。 |
+| 保护已有判断 | 投影学生较完整蒸馏减少了对硬标签学生正确判断的破坏。定向保护未胜过等量减弱。双学生保住更多原纠错，平均宏 F1 仍未超过投影。 |
+
+<details>
+<summary>展开原窗三库主表、早期对照与复算入口</summary>
+
+原窗评分与后期同步增强分开。下表第二行采用投影减完整的方向，后期 E−P 方向相反。
 
 | 未见人员宏 F1 差值（百分点） | KU-HAR | MotionSense | WISDM |
 |---|---:|---:|---:|
 | 含教师选项的方案相对硬标签与标签平滑选择，同等学生候选数 | +0.75 | −0.01 | +0.14 |
 | 减弱人员偏好相对完整蒸馏，固定温度 2、权重 50% | +0.63 | +0.91 | +1.32 |
 
-[三库研究报告](selection/README.md) · [两项贡献](CONTRIBUTIONS.md) · [研究约定](selection/protocol.md) · [原始数据与复算](selection/reproduce.md) · [差值与区间](selection/results/contrasts.csv) · [主表图](selection/results/comparison.pdf) · [机制图](selection/results/mechanism.pdf)
+[三库研究报告](selection/README.md) · [研究约定](selection/protocol.md) · [原始数据与复算](selection/reproduce.md) · [差值与区间](selection/results/contrasts.csv) · [主表图](selection/results/comparison.pdf) · [机制图](selection/results/mechanism.pdf)
 
 WISDM 主表用手机加速度独立切出的 21,407 个测试窗。[早期两库复核](review_1785bd2/README.md)的 +1.48 点采用双传感器共同覆盖的窗口。[切窗核对](review_1785bd2/acc_only/README.md)说明了两版差异。
 
-## 证据索引
+补充材料按原阶段保留。
 
-| 研究问题 | 对应实验 |
-|---|---|
-| 教师监督通过哪一层影响分类？ | [容量与参数干预](motion_kd/capacity/README.md) · [文献与公式](motion_kd/capacity/evidence.md) |
-| 哪些条件会加重分类损失？ | [权重和增强](motion_kd/factors/README.md) · [综述与因素](motion_kd/factors/factors.md) |
-| 其他动作会改变走路和上楼的边界吗？ | [跨动作监督](motion_kd/cross_action/README.md) · [净纠错](motion_kd/reliability/README.md) |
-| 充分训练后蒸馏还有用吗？ | [MotionSense 配对重训](motion_kd/README.md) |
-| 为什么强学生的分类降幅集中在两个人，模仿指标也下降？ | [MotionSense 第二阶段归因与训练干预](motion_kd/causes/README.md) · [按动作分解图](motion_kd/causes/actions.pdf) |
-| 只用三轴加速度和动作标签，能把未见人分类做到什么水平？ | [四库精简分折重训与权重](base_ce/compact/README.md) · [五库原始基线](base_ce/README.md) · [UTD 复核](base_ce/split_check/README.md) |
-| 真类概率与其他类别分配各有什么作用？ | [同人录制与换分](phase1/README.md) · [更换教师](phase2/README.md) · [恢复顺序](phase2/order/README.md) |
-| 早期发现能否迁移？ | [REALDISP 原假设验证](phase3/README.md) · [PAMAP2](external/pamap2/README.md) · [图像任务与复审](review_9b2d8d0/README.md) |
-| 固定偏好和片段细节怎样影响模仿？ | [人员与片段分解](phase4/README.md) · [同人复录](phase5/README.md) · [竞争动作随机干预](phase6/README.md) |
-| 如何从机制推导方法？ | [固定偏好奖励与投影](phase7/README.md) · [分类边界与净纠错](phase8/README.md) |
-| 能否跨数据和学生重复？ | [独立试次与第二种学生](phase9/README.md) · [真实网络一步](phase9/step/README.md) · [复算](phase9/REPRODUCE.md) |
+- [五库硬标签](base_ce/README.md) · [UTD 划分](base_ce/split_check/README.md) · [参数干预](motion_kd/capacity/evidence.md) · [蒸馏因素](motion_kd/factors/factors.md) · [分动作归因图](motion_kd/causes/actions.pdf)
+- [判决边界与净纠错](phase8/README.md) · [阶段九复算](phase9/REPRODUCE.md)
 
-<details>
-<summary>早期开发与外部验证（不同学生和划分）</summary>
+[第八阶段总表](phase8/results/overall.csv) · [分组区间](phase8/results/summary.csv) · [判决边界](phase8/boundary.pdf) · [第九阶段自审](phase9/REVIEW.md) · [当时的复审计划](REVIEW_PLAN.md) · [分组重训](review_b25eccd/grouping.pdf)
 
-[统一框架与证明](phase8/FRAMEWORK.md) · [开发结果](phase8/README.md) · [外部验证](phase9/README.md) · [审稿式自审](phase9/REVIEW.md) · [当时的复审计划](REVIEW_PLAN.md)
-
-**早期行为结果**　按真实训练人员分组，较等规模且匹配目标改动量的随机组更能削弱学生对熟悉人员固定混淆偏好的追随。该行为在 UTD-MHAD 的原 CNN 和第二种轻量学生 GRU 上均复现，分类增量随设置而变。[外部检验与真实 AdamW 单步](phase9/README.md)
-
-**应用判断**　共享方案 H 保留每窗真类概率，其余按真类共享。UTD-MHAD 外部 8 人固定 30 轮的 H−E 为 CNN −0.289、GRU +0.775 个宏 F1 点。原 CNN 未复现预期正方向。MotionSense 的 GRU 在 H 下比只用硬标签低 2.157 点。实际选型须同时保留硬标签基线和完整蒸馏，按人验证。
-
-**原四库开发结果**　六轴教师指导三轴学生，固定 30 轮，61 人先在人内平均教师和种子，再按人等权。共享 H 在七组均值上均超过完整 E，40/61 人提高。概率质量需另评，41/61 人在完整 E 下的负对数似然更低。
-
-| 方法 | 宏 F1 | 相对 E 的变化 |
-|---|---:|---:|
-| 完整教师 E | 63.866 | — |
-| 去掉固定偏好奖励 P | 64.470 | +0.604 |
-| 再限制指定竞争动作 Q | 64.465 | +0.599 |
-| 共享非真类比例 H | 64.523 | +0.657 |
-
-[总体配对结果](phase8/results/overall.csv) · [分组区间](phase8/results/summary.csv) · [图](phase8/boundary.pdf)。差值以未舍入值计算。P 和 Q 用于验证机制，均未稳定超过 H。四库均属当前算法的开发证据。
-
-**分组重训** [独立复核与配对重训](review_b25eccd/README.md)发现，两库 38 人换次录制后，按真实人员分组比等规模随机分组更能抑制学生追随固定偏好。三库 55 人跨人分类只多 0.088 点，匹配目标 KL 后少 0.095 点。[图](review_b25eccd/grouping.pdf)
+原四库 61 人中，H 比 E 宏 F1 高的有 40 人，E 概率损失更低的有 41 人。P、Q 未稳定超过 H。真实分组较等规模随机组更能削弱偏好响应，三库 55 人分类只多 0.088 点，匹配目标 KL 后少 0.095 点。
 
 </details>
 
-## 历史资料与口径
+<details>
+<summary>展开原始视频与第九阶段的固定 30 轮主表</summary>
 
-[上一版审稿记录](history/review_before_phase9.md) · [最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [早期复算](review_20261220/README.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
+CE 只使用硬标签。D 按真类共享整个教师概率，H 保留每个样本的真类概率并按真类共享其余分配比例，E 用完整逐样本监督。二分类只有一个对手，给定真类概率后 H 与 E 相同。视频的 D 按视图分别建表，高低分档是另一项干预。下表固定 30 轮，差值用未舍入值计算。分解受[恢复顺序](phase2/order/README.md)影响，各行只在内部配对。
 
-初期的 1.40 点是全向量共享 D 相对 E 的四库等权差，第八阶段的 0.657 点是保留逐窗真类概率的 H 相对 E 的人员等权差。两者对应不同实验。历史视频主表另见[原本科 #112 方案](../../docs/本科112_研究贡献.md)。
+| 数据与学生 | CE | D | H | E | D−CE | H−D | E−H |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [RLVS 视频](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/shared_means.csv) | 75.983 | 76.227 | 同 E | 76.158 | +0.245 | −0.070 | 无自由度 |
+| [MotionSense · CNN](phase9/results/MOT/CNN/levels.csv) | 80.802 | 81.039 | 82.130 | 81.422 | +0.237 | +1.091 | −0.708 |
+| [MotionSense · GRU](phase9/results/MOT/GRU/levels.csv) | 81.665 | 79.032 | 79.508 | 78.861 | −2.634 | +0.477 | −0.647 |
+| [UTD-MHAD · CNN](phase9/results/UTD/CNN/levels.csv) | 63.696 | 64.466 | 65.062 | 65.351 | +0.770 | +0.597 | +0.289 |
+| [UTD-MHAD · GRU](phase9/results/UTD/GRU/levels.csv) | 51.053 | 53.030 | 53.215 | 52.439 | +1.977 | +0.184 | −0.775 |
+
+- **视频**　[硬标签与完整蒸馏](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/means_primary.csv)使用 924 条开发片、54 个素材组、五套四折、12 个种子，每种方法 240 个模型等权。E 相对 CE 高 0.18 点，相对 D 低 0.07 点。后一个比较中，AUC 增量几乎全部来自两片默认判决都未改变的片对。55,440 次重复判断中纠正 2,242 次，新增 2,308 次错误。[片对复算](video_pairs.csv)
+- **多分类**　表中列全[第九阶段](phase9/README.md)的四个固定轮次组合。六轴教师指导只看三轴加速度的学生。MotionSense 24 人用于开发，UTD-MHAD 8 人用于外部检验。同一人先平均种子，再按人等权，两种架构复用同一批人。
+- **先保留真类概率，再恢复其他动作的分配**　从 D 到 H，四组平均宏 F1 都升高，MotionSense 两种学生各有 18/24 人提高，UTD 各有 6/8 人提高。四个按人配对的 95% 描述区间均跨零。从 H 到 E，四组的非真类条件余弦都提高，三组宏 F1 下降。UTD 的 CNN 两项同时提高。MotionSense 的 GRU 即使选 H 也落后 CE 2.157 点。[开发库 CNN](phase9/results/MOT/CNN/summary.csv) · [GRU](phase9/results/MOT/GRU/summary.csv) · [外部 CNN](phase9/results/UTD/CNN/summary.csv) · [GRU](phase9/results/UTD/GRU/summary.csv)
+
+</details>
+
+## 历史记录与外部复核
+
+[上一版审稿记录](history/review_before_phase9.md) · [最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
+
+[初始复核](review_20261220/README.md)、[图像复审](review_9b2d8d0/README.md)、[错窗复审](review_64d687d/README.md)、[盲审复核](review_blind/README.md)、[运行差异](review_1785bd2/runtime/README.md)、[原窗主表](review_7d3a564/README.md)和[同步实验复核](review_cae01d3/README.md)。 早期视频资料见[原本科 #112 方案](../../docs/本科112_研究贡献.md)。

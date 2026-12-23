@@ -1,11 +1,14 @@
 # 数据范围与复算顺序
 
-[总审查](README.md) · [原始数据与许可](../../../data/README.md) · [分折与窗口](../selection/reproduce.md) · [AICOS-HAR](../independent_20261222/reproduce.md)
+[研究框架](../CONTRIBUTIONS.md) · [机制审查](README.md) · [原始数据与许可](../../../data/README.md) · [分折与窗口](../selection/reproduce.md) · [AICOS-HAR](../independent_20261222/reproduce.md)
 
 ## 直接查数
 
 | 问题 | 文件 | 筛选和计算 |
 |---|---|---|
+| 保留纠错与破坏已有判断 | [估计与区间](correction/estimates.csv) · [逐人](correction/people.csv.gz) · [窗次](correction/counts.csv) | tree4 含 AICOS、不含 HARBox。deep2 为 MotionSense、WISDM 同一批人。base 为 P 或 CE，retained 为保留率，harm_left 包含新错，vs_ 前缀为宏 F1 差 |
+| 三库换教师 | [宏 F1 分摊与共同窗口](correction/teachers.csv) | 按库深度减树，三库等权。fix、harm、swap 均带符号，其余是原始窗次 |
+| 双教师交叉 | [监督交叉与投影](teacher_mix/README.md) · [逐人](teacher_mix/ep_people.csv.gz) | TT、DT、TD、DD 先列真类来源，再列非真类比例来源。首选对手的复算示例见实验第 2 节 |
 | 人员差异与真实对应 | [分差](results/contrasts.csv) · [换组](regroup/results/change.csv) | 取 F1 的 E-P、V-R。每个重排先单独计分，再在同一人同一种子内平均 |
 | 哪部分参数足以响应 | [训练](path/results/training_summary.csv) · [外测](path/results/test_summary.csv) | 01 仅分类头变化，10 仅编码器变化，11 完整训练 |
 | 强教师资格与学生选步 | [教师](motion_teacher/teacher_summary.csv) · [选步](motion_teacher/choice/selected.csv) · [分差](motion_teacher/choice/contrasts.csv) | own 各自选择，common 用 CE 选择。50-25 在同人同种子内作差 |
@@ -32,7 +35,7 @@ print(v.query("panel == 'strong' and regime == '50' and pair == 'E-P'")[
 
 ## 重训依赖
 
-本批提交以结果表和关键留出预测为主。保留两库深度教师的参数、训练记录和评分，以及跨试次分析参照。原始传感器包、训练增强流、重复学生权重和训练完成标记留在本地。其他页面描述的这些路径为完整运行后的布局。直接查表不需要 GPU。完整重训需原始包、既有研究依赖与 CUDA，建议在单独副本操作，部分脚本会写回结果。
+保留结果表和关键留出预测。保留两库深度教师的参数、训练记录和评分，以及跨试次分析参照。原始传感器包、训练增强流、重复学生权重和训练完成标记留在本地。其他页面描述的这些路径为完整运行后的布局。直接查表不需要 GPU。完整重训需原始包、既有研究依赖与 CUDA，建议在单独副本操作，部分脚本会写回结果。
 
 本轮环境为 Python 3.11、PyTorch 2.7.1+cu126、RTX 4060。以下是脚本依赖顺序，路径相对本目录。先按[原主表](../selection/reproduce.md)、[WISDM 教师](../stairs_control/reproduce.md)、[同步视图](../reviewer_20261222/views/README.md)生成输入与原始端点。旧版重排另见[原窗方案](../reviewer_20261222/assignment/README.md)。
 
@@ -41,5 +44,16 @@ print(v.query("panel == 'strong' and regime == '50' and pair == 'E-P'")[
 3. MotionSense 深度教师在 motion_teacher 下依次用 residual.py、quality.py、students.py、students.py measure。路径实验用 students.py path。compare.py、compare.py path、cross.py、swap.py 依赖已生成的相应参照和模型。
 4. 在 motion_teacher/choice 下依次运行 inner.py、train.py inner、choose.py、train.py outer、analyze.py。核对已锁定的选择，不按外测重选。
 5. 四格补训用 `factorial/complete.py`，汇总用 `factorial/account.py`。前者重放旧端点并检查一致性，后者需要完整的本地运行文件。上面的只读示例可独立使用。
+6. [交叉实验](teacher_mix/README.md)另用两套原始评分构造混合目标。[纠错检验](correction/README.md)直接用原始 P、E，不依赖混合目标。
 
-这些记录说明已完成实验的来源。整理发布时没有重新训练。
+## 复算保留纠错实验
+
+从仓库根目录用项目 Python 运行，评分只需 NumPy、pandas 和已保存分数，会改写该实验的四张结果表。
+
+~~~powershell
+$d = 'studies/kd_joint_20261220/mechanism_20261222/correction'
+& .\.venv\Scripts\python.exe -B "$d/analyze.py"
+~~~
+
+- [评分](correction/analyze.py)读取 [训练核对表](correction/training.csv)和同目录六份 NPZ。键为 fold外折_种子_方法，行序与各库 evaluation 过滤外折后的原序一致。三库原始 P、E、CE 来自上面的 original，AICOS 三个参照随新分数保存。更换教师的旧判决来自 [full_strength](full_strength/README.md)。脚本逐人核对原 F1、纠错恒等式和宏 F1 分摊。
+- 只在重训时先运行同目录 [train.py](correction/train.py)。需要 CUDA、项目输入和本地 archives/HAR_20261222_local/experiment_data 中的 reviewer_views、mechanism_motion_teacher_slim、independent_20261222 三个 tar.zst 包。脚本会覆盖预测和训练核对表。按批归一化的训练权重匹配目标改动量，重放 P、E 后逐值核对。每组首格 eager 为真，其他格未做此项额外检查。
