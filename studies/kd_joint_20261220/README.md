@@ -6,6 +6,11 @@
 
 | 问题 | 资料 |
 |---|---|
+| 两步投影何时必要？ | [全局最优性、等价条件与代价](mechanism_20261222/projection/joint/theory.md) · [联合、保序和两步投影的实测比较](mechanism_20261222/projection/joint/README.md) |
+| 固定每窗真类后，错类分配本身有用吗？ | [四格检验与等强度候选重命名](mechanism_20261222/projection/joint/use/README.md) · [同人更换教师](mechanism_20261222/projection/joint/use/matched.csv) |
+| 跨人员的一步参数更新能否挑出值得保留的知识？ | [实际更新、单独复核与完整重训](mechanism_20261222/projection/cross_update/README.md) · [数学推导与文献](mechanism_20261222/projection/cross_update/method.md) |
+| 保持人员均值时，筛选逐窗教师知识能超过标签平滑吗？ | [选择、等量减弱、打乱与无教师对照](mechanism_20261222/projection/selective/README.md) · [最优选择与反例](mechanism_20261222/projection/selective/method.md) |
+| 人员均值投影还能怎样改进？ | [两步投影 P2 与同配方对照](mechanism_20261222/projection/README.md) · [固定真类时的下界与两步投影证明](mechanism_20261222/projection/math.md) · [配对结果](mechanism_20261222/projection/effects.csv) |
 | 能否保住原纠错、少把对的改错？ | [训练保护、等量减弱与双学生](mechanism_20261222/correction/README.md) · [原定判据](mechanism_20261222/correction/protocol.md) · [换教师的纠错与改错](mechanism_20261222/correction/teachers.csv) |
 | 训练响应出现在哪些参数，能否跨录制？ | [同一网络状态](mechanism_20261222/gradient.md) · [分类头与编码器](mechanism_20261222/path/README.md) · [跨录制](mechanism_20261222/transfer/README.md) · [实际改判](mechanism_20261222/transfer/score.md) |
 | 如何区分人员差异、窗间变化和配给谁？ | [同步四格](mechanism_20261222/factorial/README.md) · [重新分组](mechanism_20261222/regroup/README.md) · [反向约束](mechanism_20261222/strength/README.md) · [原强度换人](mechanism_20261222/full_strength/README.md) · [早期重排](reviewer_20261222/README.md) |

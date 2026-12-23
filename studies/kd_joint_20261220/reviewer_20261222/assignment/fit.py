@@ -75,7 +75,8 @@ def test_grad(cpu, state, args, weights, y, q, tag, criterion=loss):
     return z.detach(), torch.cat([v.flatten() for v in grad])
 
 
-def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss):
+def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss,
+          moments=None):
     k = t.y.nunique()
     init, items, rng = streams(x, h, s, n, k) if presentations is None else presentations
     first = next(iter(Q))
@@ -144,6 +145,11 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
         assert torch.isfinite(last), label
         assert net.conv[1].num_batches_tracked.item() == n, label
         assert all(st["step"].item() == n for st in opt.state.values())
+        if moments is not None:
+            moments[label] = {
+                key: (opt.state[p]["exp_avg"].cpu(), opt.state[p]["exp_avg_sq"].cpu())
+                for key, p in net.named_parameters()
+            }
         weights = {a: b.cpu() for a, b in net.state_dict().items()}
         if verify and label == first:
             assert all(torch.equal(weights[a], v) for a, v in reference.items())

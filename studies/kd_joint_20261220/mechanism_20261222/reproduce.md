@@ -6,6 +6,11 @@
 
 | 问题 | 文件 | 筛选和计算 |
 |---|---|---|
+| 两步投影是否必要 | [报告与命令](projection/joint/README.md) · [主比较](projection/joint/effects.csv) · [保序代价](projection/joint/ordinal/geometry.csv) · [保序补充](projection/joint/ordinal/effects.csv) | 先读 P2−J，再用 O−J 和 P2−O 区分次序与间距。KL 在混合前计算，真类概率差在混合后计算 |
+| 真类固定时的错类知识 | [报告与命令](projection/joint/use/README.md) · [差值](projection/joint/use/effects.csv) · [同人更换教师](projection/joint/use/matched.csv) | Rival−LS10 与 P2−C 检验相对均分的收益，Rival−RotR 与 P2−RotP 检验同等强度下名称的作用 |
+| 跨人员实际更新 | [报告与命令](projection/cross_update/README.md) · [一步复核](projection/cross_update/audit.csv) · [按折与种子配对](projection/cross_update/paired.csv) · [最终差值](projection/cross_update/effects.csv) | 一步看 Cross 的 audit_hard。正式外测看 metric 为 F1 的 Cross−LS10 和 Cross−Dose，主效果按人后按库等权 |
+| 逐窗选择能否超过标签平滑 | [报告与复算命令](projection/selective/README.md) · [配对差](projection/selective/effects.csv) · [逐人数据](projection/selective/people.csv.gz) | 主比较用 F1 的 Select−LS10。以 LS10 为参照，prior_net 和 other_net 之和等于准确率差，均按全部窗口计 |
+| 人员均值投影 P 与两步投影 P2 | [推导与结果](projection/README.md) · [绝对成绩](projection/levels.csv) · [配对差](projection/effects.csv) | metric 为 F1 时查 P2−P、P2−LS10。P2−Fold 只改变投影分组，harmed 为相对 CE 改错率的差，负值表示减少 |
 | 保留纠错与破坏已有判断 | [估计与区间](correction/estimates.csv) · [逐人](correction/people.csv.gz) · [窗次](correction/counts.csv) | tree4 含 AICOS、不含 HARBox。deep2 为 MotionSense、WISDM 同一批人。base 为 P 或 CE，retained 为保留率，harm_left 包含新错，vs_ 前缀为宏 F1 差 |
 | 三库换教师 | [宏 F1 分摊与共同窗口](correction/teachers.csv) | 按库深度减树，三库等权。fix、harm、swap 均带符号，其余是原始窗次 |
 | 双教师交叉 | [监督交叉与投影](teacher_mix/README.md) · [逐人](teacher_mix/ep_people.csv.gz) | TT、DT、TD、DD 先列真类来源，再列非真类比例来源。首选对手的复算示例见实验第 2 节 |
