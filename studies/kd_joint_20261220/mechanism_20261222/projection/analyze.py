@@ -98,11 +98,11 @@ def panel_scores(panel):
     return pd.concat(frames)
 
 
-def contrasts(people, metric, pairs):
+def contrasts(people, metric, pairs, groups=GROUPS):
     rng = np.random.default_rng(20261223)
     values = people.pivot(index=["panel", "h", "person", "seed"], columns="arm", values=metric)
     out = []
-    for panel, names in GROUPS.items():
+    for panel, names in groups.items():
         means, draws = [], []
         for name in names:
             f = values.loc[name]

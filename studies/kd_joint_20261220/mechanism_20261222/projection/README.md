@@ -1,5 +1,9 @@
 # 人员均值投影 P 的改进与检验
 
+[逐窗配对与传感器对照](pairing/README.md)在相同人员和真实动作中交换教师建议，分别检验配回原窗的价值和加入角速度的效果。[动作表](pairing/index.html)可查看每类命中和误报的贡献。
+
+[训练来源与新用户判决](relations/README.md)按训练动作切换教师监督，并把训练人选出的动作对放回 P2 均值约束下重训。Rel 的四库宏 F1 比 P2 高 0.085 点，比 LS10 低 0.148 点。相比同等强度的减量和候选重命名，具体选择的收益只有两库为正。
+
 [研究框架](../../CONTRIBUTIONS.md) · [三种投影的数学证明](joint/theory.md) · [配对重训与图表](joint/README.md) · [有效知识利用](joint/use/README.md)
 
 [混合后的间距与真类保护](postmix/README.md)给出了保留真类方向监督方差的最优折线。后续[五种方法配对重训](postmix/retrain/README.md)中，保护版与 P2 的四库宏 F1 相差 −0.006 点，低于 LS10 约 0.239 点。可在[动作交互表](postmix/retrain/index.html)中逐库查看。下文保留从 P 到 P2 的原始比较。

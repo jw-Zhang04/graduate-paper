@@ -6,6 +6,8 @@
 
 | 问题 | 资料 |
 |---|---|
+| 哪些训练动作会改变其他动作的判决？能在训练人中提前选对吗？ | [KU-HAR 与 MotionSense 来源实验、四库筛选](mechanism_20261222/projection/relations/README.md) · [按动作对选择的约束](mechanism_20261222/projection/relations/method.md) |
+| 教师知识需要精确配回原窗吗？ | [四库配对与角速度对照](mechanism_20261222/projection/pairing/README.md) · [按动作查看误报和漏报](mechanism_20261222/projection/pairing/index.html) |
 | 逐窗保护提高新用户识别了吗？ | [配对重训与净纠错](mechanism_20261222/projection/postmix/retrain/README.md) · [逐库逐动作交互表](mechanism_20261222/projection/postmix/retrain/index.html) |
 | 混入硬标签后，能保住难度间距与真类概率吗？ | [最优折线与真实训练流复核](mechanism_20261222/projection/postmix/README.md) · [方差边界与逐窗保护证明](mechanism_20261222/projection/postmix/theory.md) |
 | 两步投影何时必要？ | [全局最优性、等价条件与代价](mechanism_20261222/projection/joint/theory.md) · [联合、保序和两步投影的实测比较](mechanism_20261222/projection/joint/README.md) |
