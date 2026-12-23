@@ -7,6 +7,8 @@
 | 问题 | 文件 | 筛选和计算 |
 |---|---|---|
 | 两步投影是否必要 | [报告与命令](projection/joint/README.md) · [主比较](projection/joint/effects.csv) · [保序代价](projection/joint/ordinal/geometry.csv) · [保序补充](projection/joint/ordinal/effects.csv) | 先读 P2−J，再用 O−J 和 P2−O 区分次序与间距。KL 在混合前计算，真类概率差在混合后计算 |
+| 混合后的间距与保护 | [证明](projection/postmix/theory.md) · [复算方法](projection/postmix/README.md) · [144 格汇总](projection/postmix/geometry.csv) | 仅统计训练目标。M 保持最低真类概率，V 列还保留 P2 总量方差，cap 列再限制单窗损失 |
+| 逐窗保护重训 | [结果与命令](projection/postmix/retrain/README.md) · [动作表](projection/postmix/retrain/actions.csv) · [楼梯分摊](projection/postmix/retrain/stairs.csv) | 144 格各训 Cap、MV、M、P2、LS10。native 为原生类别，five 仅合并真值和预测标签 |
 | 真类固定时的错类知识 | [报告与命令](projection/joint/use/README.md) · [差值](projection/joint/use/effects.csv) · [同人更换教师](projection/joint/use/matched.csv) | Rival−LS10 与 P2−C 检验相对均分的收益，Rival−RotR 与 P2−RotP 检验同等强度下名称的作用 |
 | 跨人员实际更新 | [报告与命令](projection/cross_update/README.md) · [一步复核](projection/cross_update/audit.csv) · [按折与种子配对](projection/cross_update/paired.csv) · [最终差值](projection/cross_update/effects.csv) | 一步看 Cross 的 audit_hard。正式外测看 metric 为 F1 的 Cross−LS10 和 Cross−Dose，主效果按人后按库等权 |
 | 逐窗选择能否超过标签平滑 | [报告与复算命令](projection/selective/README.md) · [配对差](projection/selective/effects.csv) · [逐人数据](projection/selective/people.csv.gz) | 主比较用 F1 的 Select−LS10。以 LS10 为参照，prior_net 和 other_net 之和等于准确率差，均按全部窗口计 |

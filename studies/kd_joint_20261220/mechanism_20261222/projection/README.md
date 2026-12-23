@@ -2,6 +2,8 @@
 
 [研究框架](../../CONTRIBUTIONS.md) · [三种投影的数学证明](joint/theory.md) · [配对重训与图表](joint/README.md) · [有效知识利用](joint/use/README.md)
 
+[混合后的间距与真类保护](postmix/README.md)给出了保留真类方向监督方差的最优折线。后续[五种方法配对重训](postmix/retrain/README.md)中，保护版与 P2 的四库宏 F1 相差 −0.006 点，低于 LS10 约 0.239 点。可在[动作交互表](postmix/retrain/index.html)中逐库查看。下文保留从 P 到 P2 的原始比较。
+
 本页记录从 P 到 P2 的改进。后续实验沿用同一批人员、四折和六个种子。各子目录同名 NPZ 保存不同方法的逐窗预测，复算时需保留原目录结构。核对报告和逐人表无需 GPU。完整重训还依赖本地训练归档。
 
 2026-12-23 · [方法与证明](math.md) · [训练前约定](protocol.md) · [绝对成绩](levels.csv) · [配对差](effects.csv) · [训练核对](training.csv)

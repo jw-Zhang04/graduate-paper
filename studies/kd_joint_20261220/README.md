@@ -6,6 +6,8 @@
 
 | 问题 | 资料 |
 |---|---|
+| 逐窗保护提高新用户识别了吗？ | [配对重训与净纠错](mechanism_20261222/projection/postmix/retrain/README.md) · [逐库逐动作交互表](mechanism_20261222/projection/postmix/retrain/index.html) |
+| 混入硬标签后，能保住难度间距与真类概率吗？ | [最优折线与真实训练流复核](mechanism_20261222/projection/postmix/README.md) · [方差边界与逐窗保护证明](mechanism_20261222/projection/postmix/theory.md) |
 | 两步投影何时必要？ | [全局最优性、等价条件与代价](mechanism_20261222/projection/joint/theory.md) · [联合、保序和两步投影的实测比较](mechanism_20261222/projection/joint/README.md) |
 | 固定每窗真类后，错类分配本身有用吗？ | [四格检验与等强度候选重命名](mechanism_20261222/projection/joint/use/README.md) · [同人更换教师](mechanism_20261222/projection/joint/use/matched.csv) |
 | 跨人员的一步参数更新能否挑出值得保留的知识？ | [实际更新、单独复核与完整重训](mechanism_20261222/projection/cross_update/README.md) · [数学推导与文献](mechanism_20261222/projection/cross_update/method.md) |
