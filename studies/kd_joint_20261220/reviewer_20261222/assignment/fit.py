@@ -76,7 +76,7 @@ def test_grad(cpu, state, args, weights, y, q, tag, criterion=loss):
 
 
 def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss,
-          moments=None):
+          moments=None, head_inputs=None):
     k = t.y.nunique()
     init, items, rng = streams(x, h, s, n, k) if presentations is None else presentations
     first = next(iter(Q))
@@ -95,6 +95,13 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
     ids, view, mask, lr = [a[0].clone() for a in items]
     net.drop = ReplayDropout(mask)
     opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=0.01, capturable=True, fused=True)
+    if head_inputs is not None:
+        # A graph capture calls Python hooks only once. Replay the copy on device at each step.
+        features = torch.empty((len(ids), net.head.in_features), device="cuda")
+        def record_head(module, args):
+            if module.training:
+                features.copy_(args[0].detach())
+        net.head.register_forward_pre_hook(record_head)
 
     def reset(label):
         net.load_state_dict(initial)
@@ -137,9 +144,13 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
     train = x.cuda() if presentations is None else items[1].flatten(0, 1)
     for label in Q:
         reset(label)
+        if head_inputs is not None:
+            head_inputs[label] = features.new_empty((n, *features.shape))
         for j in range(n):
             feed(j)
             graph.replay()
+            if head_inputs is not None:
+                head_inputs[label][j].copy_(features)
             if midpoint is not None and j + 1 == n // 2:
                 midpoint[label] = {a: b.cpu() for a, b in net.state_dict().items()}
         assert torch.isfinite(last), label

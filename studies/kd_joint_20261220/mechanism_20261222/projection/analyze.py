@@ -24,10 +24,10 @@ PAIRS = ["P2-" + name for name in ARMS if name != "P2"] + [
 ]
 
 
-def read_logits(path, names, df):
-    out = {a: np.full((len(SEEDS), len(df), df.y.nunique()), np.nan) for a in names}
+def read_logits(path, names, df, seeds=SEEDS):
+    out = {a: np.full((len(seeds), len(df), df.y.nunique()), np.nan) for a in names}
     with np.load(path) as f:
-        for i, seed in enumerate(SEEDS):
+        for i, seed in enumerate(seeds):
             for h in range(4):
                 for arm in names:
                     out[arm][i, df.fold == h] = f[f"fold{h}_{seed}_{arm}"]
@@ -98,7 +98,7 @@ def panel_scores(panel):
     return pd.concat(frames)
 
 
-def contrasts(people, metric, pairs, groups=GROUPS):
+def contrasts(people, metric, pairs, groups=GROUPS, seed_ids=SEEDS):
     rng = np.random.default_rng(20261223)
     values = people.pivot(index=["panel", "h", "person", "seed"], columns="arm", values=metric)
     out = []
@@ -107,10 +107,10 @@ def contrasts(people, metric, pairs, groups=GROUPS):
         for name in names:
             f = values.loc[name]
             diffs = np.stack(
-                [(f[x] - f[y]).unstack("seed")[SEEDS].to_numpy() for x, y in (p.split("-") for p in pairs)]
+                [(f[x] - f[y]).unstack("seed")[list(seed_ids)].to_numpy() for x, y in (p.split("-") for p in pairs)]
             )
             users = weight_draw(rng, diffs.shape[1])
-            seeds = weight_draw(rng, len(SEEDS))
+            seeds = weight_draw(rng, len(seed_ids))
             draws.append(np.stack([((users @ v) * seeds).sum(1) for v in diffs]))
             means.append(diffs.mean((1, 2)))
         pooled = np.mean(draws, axis=0)

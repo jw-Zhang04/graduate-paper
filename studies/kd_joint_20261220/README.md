@@ -6,6 +6,8 @@
 
 | 问题 | 资料 |
 |---|---|
+| 保持 P2 标签，用分类头选择能否超过标签平滑？ | [Guard 四库九种子 +0.066 点，逐库纠错与等强度反例](mechanism_20261222/projection/relations/confidence/README.md) |
+| 教师监督让分类头更确信，还是让新用户少判错？ | [四库训练路径、坐站置信度分解和 LS10 换头对照](mechanism_20261222/projection/relations/paths/README.md) |
 | 哪些训练动作会改变其他动作的判决？能在训练人中提前选对吗？ | [KU-HAR 与 MotionSense 来源实验、四库筛选](mechanism_20261222/projection/relations/README.md) · [按动作对选择的约束](mechanism_20261222/projection/relations/method.md) |
 | 教师知识需要精确配回原窗吗？ | [四库配对与角速度对照](mechanism_20261222/projection/pairing/README.md) · [按动作查看误报和漏报](mechanism_20261222/projection/pairing/index.html) |
 | 逐窗保护提高新用户识别了吗？ | [配对重训与净纠错](mechanism_20261222/projection/postmix/retrain/README.md) · [逐库逐动作交互表](mechanism_20261222/projection/postmix/retrain/index.html) |
