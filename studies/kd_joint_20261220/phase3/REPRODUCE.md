@@ -35,7 +35,7 @@ if ($LASTEXITCODE -ne 0) { throw "Tree targets failed" }
 if ($LASTEXITCODE -ne 0) { throw "Deep targets failed" }
 ```
 
-1. [切窗](windows.py)只读 17 份 `subject*_ideal.log`。第 1、2 列合成微秒，第 94–99 列取右前臂 S8 加速度和角速度，第 120 列为动作。每窗 100 行。每段从首行起切，跨段同一动作的合格窗口按文件顺序合并，再均匀取至多四个。索引 start 从零起，原始行顺序可区分重复时间戳。[录制核对](results/recordings.csv) · [每人每类覆盖](results/coverage.csv)
+1. [切窗](windows.py)只读 17 份 `subject*_ideal.log`。第 1、2 列合成微秒，第 94–99 列取第 8 块加速度和角速度（[位置标注冲突](placement/README.md)），第 120 列为动作。每窗 100 行。每段从首行起切，跨段同一动作的合格窗口按文件顺序合并，再均匀取至多四个。索引 start 从零起，原始行顺序可区分重复时间戳。[录制核对](results/recordings.csv) · [每人每类覆盖](results/coverage.csv)
 2. [交叉拟合](references.py)按人排除。外折 h 只用于评价。内层再排除 v 选轮。给训练人 j 生成分数时同时排除 j 所在的折，深度教师在剩余折中再留人选轮。树教师拟合 41 次，六轴残差教师拟合 56 次。树用每窗 64 个统计量，深度教师的陀螺仪尺度仅从当前拟合池估计。每个教师使用同一初始化种子 7201。[树教师评分清单](results/tree/teachers.csv) · [深度教师选轮](results/deep/teacher_stops.csv)
 3. [学生拟合](learn.py)沿用[三轴卷积网络和训练循环](../phase1/train.py)。两折留出时同一模型可以分别在两折计分，用作 h、v 互换的两次验证。每个内层拟合池及种子下有树教师五种目标、深度教师五种目标、一次硬标签、三种标签平滑。15 对折 × 6 种子 × 14 个条件共 1,260 次。外层每折只重训选中的平滑强度，共 6 折 × 6 种子 × 12 个条件即 432 次。每次保留 30 轮，按内层验证 NLL 选择的检查点另存。两种教师使用相同的换分供体。
 4. 所有蒸馏条件共享同类平均软向量。Rb 用[第二阶段的行列平衡](../phase2/reverse.py)固定真类概率，保留同一真类内其余类别两两对数比的跨窗差异。最高竞争类别可能改变。[树教师目标检查](results/tree/targets.csv) · [深度教师目标检查](results/deep/targets.csv)

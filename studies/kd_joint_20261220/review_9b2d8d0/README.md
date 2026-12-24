@@ -20,7 +20,7 @@
 | [RLVS 视频](../../../experiments/video_kd_pilot/training_audit_20261212/ASSIGNMENT.md) · 本科主体 | 924 片，54 个素材组，暴力与非暴力 | 检验分数配给谁、分档和 E−D。二分类固定真类概率时，另一类只有一个可能值，H 与 E 完全相同。|
 | [USC-HAD](https://sipi.usc.edu/had/mi_ubicomp_sagaware12.pdf) · 开发 | 右髋，14 人、12 类、660 个评价窗 | 留出整人，另隔离录制 |
 | [MotionSense](https://github.com/mmalekzadeh/motion-sense) · 开发 | 前裤袋手机，24 人、6 类、1,381 个评价窗 | 与 USC-HAD 共用选型和分析思路 |
-| [REALDISP](https://archive.ics.uci.edu/dataset/305/realdisp+activity+recognition+dataset) · 第三阶段独立验证 | 标准佩戴右前臂 S8，17 人、33 类、2,021 窗 | 第三阶段前未用来选型。本次对旧预测的新分析属于事后分析 |
+| [REALDISP](https://archive.ics.uci.edu/dataset/305/realdisp+activity+recognition+dataset) · 第三阶段独立验证 | 标准佩戴[第 8 块传感器](../phase3/placement/README.md)，17 人、33 类、2,021 窗 | 第三阶段前未用来选型。本次对旧预测的新分析属于事后分析 |
 | [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) · 任务外复现 | 自然图像，10 类，训练 5 万、测试 1 万 | 同图像输入的卷积师生 |
 | [MNIST](../external/mnist/protocol.md) · 任务外复现 | 手写数字，10 类，训练 6 万、测试 1 万 | 全连接师生，只有教师训练时使用平移。两种损失设置复用同一批图 |
 

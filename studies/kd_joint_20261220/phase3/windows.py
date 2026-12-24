@@ -12,7 +12,7 @@ RAW = HERE.parents[2]/"data"/"REALDISP.zip"
 
 
 def recording(z, filename, person, fold, *, uncapped=False):
-    # UCI columns 94..99 are acceleration then gyro for S8 (right lower arm).
+    # Block 8, columns 94..99. The UCI page and bundled manual disagree on location.
     with z.open(filename) as src:
         rec = pd.read_csv(src,sep="\t",header=None,usecols=[0,1,*range(93,99),119])
     time = rec[0].to_numpy()*1_000_000+rec[1].to_numpy()
