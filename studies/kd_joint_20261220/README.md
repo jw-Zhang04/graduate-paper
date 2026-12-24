@@ -6,6 +6,8 @@
 
 | 问题 | 资料 |
 |---|---|
+| 统一收缩为何容易改错？ | [固定逐窗难度清除偏好](mechanism_20261222/projection/boundary/matched/groups/crossed/difficulty/README.md) · [错类轮换与主流基线](mechanism_20261222/projection/boundary/matched/groups/crossed/rivals/README.md) |
+| 训练早期的纠错能保留吗？ | [训练时段](mechanism_20261222/projection/boundary/matched/groups/crossed/timing/README.md) · [编码器和分类头](mechanism_20261222/projection/boundary/matched/groups/crossed/route/README.md) · [更换参照的独立复算](review_20261224/README.md) |
 | 信号分组为何有时领先？该保留哪些人员差异？ | [人员均值与逐窗关系交叉试验、训练预算复核和五类动作](mechanism_20261222/projection/boundary/matched/groups/crossed/README.md) |
 | 必须按真人分组吗？相对标签平滑，哪些通用动作受益？ | [等幅分组对照与数学边界](mechanism_20261222/projection/boundary/matched/groups/README.md) · [五类动作与楼梯方向](mechanism_20261222/projection/boundary/matched/groups/actions.md) |
 | P2 的保护作用有多少可以用统一减弱监督解释？学生能否在新用户上跟随教师？ | [四库重新分组、等幅训练与逐窗配对检验](mechanism_20261222/projection/boundary/matched/README.md) |

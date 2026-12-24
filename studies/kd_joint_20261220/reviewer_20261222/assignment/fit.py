@@ -76,7 +76,7 @@ def test_grad(cpu, state, args, weights, y, q, tag, criterion=loss):
 
 
 def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss,
-          moments=None, head_inputs=None, observers=None):
+          moments=None, head_inputs=None, observers=None, head_Q=None):
     k = t.y.nunique()
     init, items, rng = streams(x, h, s, n, k) if presentations is None else presentations
     first = next(iter(Q))
@@ -90,6 +90,11 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
         y, w = y[rows], w[rows]
         items = [torch.arange(len(rows), device="cuda").reshape_as(items[0]), *items[1:]]
     assert all(a.shape == (len(y), k) for a in Q.values()) if q is not None else Q == {"CE": None}
+    if head_Q is not None:
+        from train_width import route_gradients
+        assert not verify and q is not None and head_Q.keys()==Q.keys()
+        assert all(a.shape == Q[key].shape for key,a in head_Q.items())
+        head_target = torch.empty_like(q)
     initial = {k: v.cuda() for k, v in init.state_dict().items()}
     net = Student("motion", k).cuda()
     ids, view, mask, lr = [a[0].clone() for a in items]
@@ -110,12 +115,18 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
                 tensor.zero_()
         if q is not None:
             q.copy_(torch.from_numpy(Q[label]))
+        if head_Q is not None:
+            head_target.copy_(torch.from_numpy(head_Q[label]))
 
-    def update():
+    def update(check_route=False):
         opt.zero_grad(set_to_none=True)
         z = net(view)
         cost = criterion(tag, z, ids, y, w, {tag: q})[0]
-        cost.backward()
+        if head_Q is None:
+            cost.backward()
+        else:
+            head_cost = criterion(tag, z, ids, y, w, {tag: head_target})[0]
+            route_gradients(net, cost, head_cost, check_route)
         opt.step()
         return z, cost
 
@@ -127,7 +138,7 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
     audit = {}
     for j in range(n if verify else 3):
         feed(j)
-        z, cost = update()
+        z, cost = update(check_route=head_Q is not None and j==0)
         if verify and j == 0:
             z0, g0 = test_grad(init, rng, items, w, y, q, tag, criterion)
             init.load_state_dict(initial)  # Restore CPU BatchNorm buffers before reusing the schedule.
