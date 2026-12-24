@@ -76,7 +76,7 @@ def test_grad(cpu, state, args, weights, y, q, tag, criterion=loss):
 
 
 def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss,
-          moments=None, head_inputs=None):
+          moments=None, head_inputs=None, observers=None):
     k = t.y.nunique()
     init, items, rng = streams(x, h, s, n, k) if presentations is None else presentations
     first = next(iter(Q))
@@ -149,6 +149,8 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
         for j in range(n):
             feed(j)
             graph.replay()
+            if observers is not None and j + 1 in observers:
+                observers[j + 1](label, net)
             if head_inputs is not None:
                 head_inputs[label][j].copy_(features)
             if midpoint is not None and j + 1 == n // 2:
