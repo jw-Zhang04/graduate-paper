@@ -6,6 +6,13 @@
 
 | 问题 | 资料 |
 |---|---|
+| 信号分组为何有时领先？该保留哪些人员差异？ | [人员均值与逐窗关系交叉试验、训练预算复核和五类动作](mechanism_20261222/projection/boundary/matched/groups/crossed/README.md) |
+| 必须按真人分组吗？相对标签平滑，哪些通用动作受益？ | [等幅分组对照与数学边界](mechanism_20261222/projection/boundary/matched/groups/README.md) · [五类动作与楼梯方向](mechanism_20261222/projection/boundary/matched/groups/actions.md) |
+| P2 的保护作用有多少可以用统一减弱监督解释？学生能否在新用户上跟随教师？ | [四库重新分组、等幅训练与逐窗配对检验](mechanism_20261222/projection/boundary/matched/README.md) |
+| 四种监督各自在训练人内选步后，逐窗难度和错类关系有多少价值？ | [四库独立选步、同预算分解与动作复核](mechanism_20261222/projection/boundary/selection/README.md) |
+| 教师偏好会让学生改判吗？继续训练后结论会变吗？ | [四库 384 条轨迹、最强竞争动作与实际纠错](mechanism_20261222/projection/boundary/README.md) |
+| 教师偏好能在新用户上重现吗？加入角速度后学生保留了什么？ | [同熵错类对照、三轴与六轴教师匹配、KU-HAR 角速度恢复](review_9e5f09d/transfer.md) |
+| 哪些模块值得保留？模型是否已收敛？ | [模块审查、Guard 与学生分数调整、最优性边界及近期四份外部资料](review_9e5f09d/README.md) |
 | 保持 P2 标签，用分类头选择能否超过标签平滑？ | [Guard 四库九种子 +0.066 点，逐库纠错与等强度反例](mechanism_20261222/projection/relations/confidence/README.md) |
 | 教师监督让分类头更确信，还是让新用户少判错？ | [四库训练路径、坐站置信度分解和 LS10 换头对照](mechanism_20261222/projection/relations/paths/README.md) |
 | 哪些训练动作会改变其他动作的判决？能在训练人中提前选对吗？ | [KU-HAR 与 MotionSense 来源实验、四库筛选](mechanism_20261222/projection/relations/README.md) · [按动作对选择的约束](mechanism_20261222/projection/relations/method.md) |
