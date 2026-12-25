@@ -15,9 +15,10 @@ from allocation import project
 from targets import SOFT
 
 
-def cross(t, ids, e, owner, prev):
-    w = ce.weights(t.person.values,t.y.values,e.shape[1])[ids]
-    w = (w/w.sum(1,keepdims=True)).ravel()
+def cross(t, ids, e, owner, prev, w=None):
+    if w is None:
+        w = ce.weights(t.person.values,t.y.values,e.shape[1])[ids]
+        w = (w/w.sum(1,keepdims=True)).ravel()
     fr = t.iloc[ids.ravel()].reset_index(drop=True)
     g = fr.groupby(["person","y"]).ngroup().to_numpy()
     size = np.bincount(g,w)

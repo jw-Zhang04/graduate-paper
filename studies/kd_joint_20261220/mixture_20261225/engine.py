@@ -21,7 +21,7 @@ def weights(t):
 
 
 def present(raw, epochs, key, seed, gyro, draws=None):
-    n = len(raw)
+    n = len(raw) if draws is None else len(draws)//epochs
     steps = (n+63)//64
     rng = np.random.default_rng([seed,key])
     ids = np.concatenate([rng.permutation(n) for _ in range(epochs)]) if draws is None else draws
@@ -48,7 +48,7 @@ def present(raw, epochs, key, seed, gyro, draws=None):
     return net,ids,sizes,data,mask,six
 
 
-def fit(stream, query, objectives, verify=False, states=None):
+def fit(stream, query, objectives, verify=False, states=None, checkpoints=None, seen=None):
     # The two graph sizes avoid padding BatchNorm or dropping any window.
     init,ids,sizes,x,drop,_ = stream
     n = len(sizes)
@@ -75,6 +75,8 @@ def fit(stream, query, objectives, verify=False, states=None):
     rates = torch.tensor(lr_seq,device="cuda")
     pos = torch.zeros(1,dtype=torch.long,device="cuda")
     norms = torch.empty(n,device="cuda")
+    if seen is not None:
+        online = torch.empty(n,64,5,device="cuda")
 
     def reset(key):
         net.load_state_dict(initial)
@@ -94,6 +96,8 @@ def fit(stream, query, objectives, verify=False, states=None):
         net.drop.mask = mask[:b]
         lr.copy_(rates.index_select(0,pos)[0])
         z = net(get(data).reshape(b,3,100))
+        if seen is not None:
+            online[:,:b].index_copy_(0,pos,z.detach()[None])
         cost = -(get(labels)*z.log_softmax(1)*get(coeff)).sum()
         cost.backward()
         g = torch.cat([p.grad.flatten() for p in net.parameters()])
@@ -109,12 +113,16 @@ def fit(stream, query, objectives, verify=False, states=None):
         b = int(sizes[j])
         z,g = update(b)
         if j==0 and verify:
+            from copy import deepcopy
+            # The same initial model can be reused for several paired fits.
+            init = deepcopy(init)
             q,w = objectives[first]
             orig = init.drop
             init.drop = ReplayDropout(drop[:b])
             z0 = init(x[:b])
             c = torch.nn.functional.cross_entropy(z0,torch.tensor(q[:b]).float(),reduction="none")
-            grad = torch.autograd.grad((torch.tensor(w[:b]).float()*c).sum(),tuple(init.parameters()))
+            ref_cost = (torch.tensor(w[:b]).float()*c).sum()
+            grad = torch.autograd.grad(ref_cost,tuple(init.parameters()))
             g0 = torch.cat([p.flatten() for p in grad])
             stats = dict(logit_err=(z.detach().cpu()-z0).abs().max().item(),
                          grad_err=((g.cpu()-g0).norm()/g0.norm()).item())
@@ -133,12 +141,16 @@ def fit(stream, query, objectives, verify=False, states=None):
         reset(key)
         for j,b in enumerate(sizes):
             graphs[b].replay()
+            if checkpoints is not None and j+1 in checkpoints:
+                checkpoints[j+1][key] = {a:v.cpu() for a,v in net.state_dict().items()}
             if verify and key==first and j==3:
                 for a,v in net.state_dict().items():
                     torch.testing.assert_close(v.cpu(),ref[a],rtol=0,atol=0)
         assert pos.item()==net.conv[1].num_batches_tracked.item()==n
         assert all(s["step"].item()==n for s in opt.state.values())
         scores[key] = base.predict(net,query)
+        if seen is not None:
+            seen[key] = online.view(-1,5)[dest].cpu().numpy()
         if states is not None:
             states[key] = {a:b.cpu() for a,b in net.state_dict().items()}
         grad = norms.cpu().numpy()

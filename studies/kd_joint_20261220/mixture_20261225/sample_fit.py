@@ -8,8 +8,8 @@ CONDITIONS = ["equal","walk80"]
 ARMS = ["CE","LS10","P6"]
 
 
-def draws(t,q,h,seed,epochs):
-    n = len(t)
+def draws(t,q,h,seed,epochs,*,per_epoch=None):
+    n = len(t) if per_epoch is None else per_epoch
     rng = np.random.default_rng([seed,h,2625])
     strata = t.groupby(["ds","action","person"]).indices
     cells = {k:[v for j,v in strata.items() if j[:2]==k] for k in q.stack().index}
@@ -30,9 +30,9 @@ def draws(t,q,h,seed,epochs):
         actual = t.iloc[ids].groupby(["ds","action"]).size().reindex(q.stack().index).to_numpy()
         np.testing.assert_array_equal(actual,quota)
         all_ids.append(ids)
-        coverage.append(np.unique(ids).size/n)
+        coverage.append(np.unique(ids).size/len(t))
     ids = np.concatenate(all_ids)
-    counts = np.bincount(ids,minlength=n)
+    counts = np.bincount(ids,minlength=len(t))
     visits = t.iloc[ids].groupby(["ds","action","person"]).size()
     assert len(visits)==len(strata) and visits.min()>=1
     return ids,dict(epoch_cover=np.mean(coverage),cover=np.mean(counts>0),max_repeat=counts.max(),

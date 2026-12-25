@@ -15,11 +15,12 @@ from budget import choose
 ARMS = {"RD":"Residual","SD":"Shrink"}
 
 
-def controls(t, ids, originals):
+def controls(t, ids, originals, w=None):
     k = originals["Residual"].shape[1]
     fr = t.iloc[ids.ravel()].reset_index(drop=True)
-    w = ce.weights(t.person.values,t.y.values,k)[ids]
-    w = (w/w.sum(1,keepdims=True)).ravel()
+    if w is None:
+        w = ce.weights(t.person.values,t.y.values,k)[ids]
+        w = (w/w.sum(1,keepdims=True)).ravel()
     g = fr.groupby(["person","y"]).ngroup().to_numpy()
     mass = np.bincount(g,w)
     factor = (w*np.bincount(g)[g]/mass[g])[:,None]

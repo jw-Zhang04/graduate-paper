@@ -1,14 +1,19 @@
 # 轻量惯性人体活动识别蒸馏实验索引
 
-**[总体框架与两项贡献](CONTRIBUTIONS.md)** · [机制证据与反例](mechanism_20261222/README.md) · [数据范围与复算](mechanism_20261222/reproduce.md) · [三库路径交互图](mechanism_20261222/index.html)
+**[研究框架、两项创新与四项贡献](CONTRIBUTIONS.md)** · [机制证据与反例](mechanism_20261222/README.md) · [数据范围与复算](mechanism_20261222/reproduce.md) · [三库路径交互图](mechanism_20261222/index.html)
 
 ## 按问题查证据
 
 | 问题 | 资料 |
 |---|---|
+| 换成均衡双库训练后，原来两项创新还成立吗？ | [双库关键验证](mixture_20261225/transfer/replication/README.md) · [事先约定](mixture_20261225/transfer/replication/protocol.md) |
+| 学生依赖姿态还是动态运动？ | [分量和通道干预](mixture_20261225/transfer/components/README.md) · [单库、双库与过拟合](mixture_20261225/transfer/README.md) |
+| 训练和评价各用了多少人、多少窗口？ | [四库训练明细](mixture_20261225/ood/TRAINING.md) · [交互表](mixture_20261225/ood/distribution.html) · [实际抽样三轴对照](mixture_20261225/sampler_p3/README.md) |
+| 训练分布与测试环境如何分开评估？ | [同窗角速度置换](mixture_20261225/ood/README.md) · [动作和来源占比](mixture_20261225/target_shift/README.md) · [HARTH](mixture_20261225/harth/README.md) · [PAMAP2](mixture_20261225/placement_test/README.md) |
 | 训练时某个库或动作占大多数，六轴教师能否减少误判？ | [四库混合训练、真实抽样与外部验证](mixture_20261225/RESULTS.md) · [研究设计](mixture_20261225/README.md) · [复算口径](mixture_20261225/protocol.md) |
 | 六轴教师、三轴学生合理吗？如何区分占比失衡、Non-IID 和域泛化？ | [传感器输入与分布偏移文献调研](OOD_NON_IID.md) |
 | 动作、数据集占比和佩戴条件变化时，哪些结论仍成立？ | [比例变化与任意加权的上界](mechanism_20261222/projection/boundary/matched/groups/crossed/composition/README.md) · [REALDISP 佩戴条件核查](phase3/placement/README.md) |
+| 同窗影响能否重复，能否重复纠错？ | [R1 本地复核与再次分歧对照](review_r1_20261225/README.md) |
 | 统一收缩为何容易改错？ | [固定逐窗难度清除偏好](mechanism_20261222/projection/boundary/matched/groups/crossed/difficulty/README.md) · [错类轮换与主流基线](mechanism_20261222/projection/boundary/matched/groups/crossed/rivals/README.md) |
 | 训练早期的纠错能保留吗？ | [训练时段](mechanism_20261222/projection/boundary/matched/groups/crossed/timing/README.md) · [编码器和分类头](mechanism_20261222/projection/boundary/matched/groups/crossed/route/README.md) · [更换参照的独立复算](review_20261224/README.md) |
 | 信号分组为何有时领先？该保留哪些人员差异？ | [人员均值与逐窗关系交叉试验、训练预算复核和五类动作](mechanism_20261222/projection/boundary/matched/groups/crossed/README.md) |
