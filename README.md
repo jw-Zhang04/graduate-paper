@@ -2,11 +2,13 @@
 
 六轴教师同时看到加速度和角速度，部署端的三轴学生只看加速度。**学生能学到哪些人员相关的混淆偏好，又能给新用户纠正多少错误？**
 
-**[总体框架与两项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md)** · [实验索引与沿革](studies/kd_joint_20261220/README.md) · [机制证据与反例](studies/kd_joint_20261220/mechanism_20261222/README.md) · [复算与数据范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)
+**[总体框架、两项创新与四项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md)** · [实验索引与沿革](studies/kd_joint_20261220/README.md) · [机制证据与反例](studies/kd_joint_20261220/mechanism_20261222/README.md) · [复算与数据范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)
 
 学生更容易学到配回本人的平均混淆差异。树教师下恢复这套差异，五库平均宏 F1 下降 0.819 点。同一批人换深度教师后，三库平均代价减轻 0.689 点，主要来自更少破坏原有正确判断。
 
 [保留纠错实验](studies/kd_joint_20261220/mechanism_20261222/correction/README.md)以硬标签学生为参照。把完整蒸馏换为投影，四库树教师下的改错频率由 5.272% 降至 4.740%，总纠错频率由 4.237% 变为 4.460%，其中保住了 78.66% 的原纠错。定向保护未显示额外收益。双学生能保住更多原纠错，平均宏 F1 仍未超过单独使用投影学生。
+
+[云端数学实验、dot 幅值先导与本地训练复核](studies/kd_joint_20261220/review_20261226/README.md)补充了输入尺度和过拟合的适用边界。原 UCI HAR 学生读取九路信号，成绩单列。
 
 ## 前期研究
 

@@ -1,6 +1,6 @@
 # 教师知道每个动作片段像什么，学生需要知道多少？
 
-2026-12-20 · 第一阶段完成 · [审查与计划](../REVIEW_PLAN.md) · [训练前方案及选轮补记](protocol.md) · [数据与复现](REPRODUCE.md) · [USC-HAD 配对结果](results/USC/effects.csv) · [MotionSense 配对结果](results/MOT/effects.csv)
+2026-12-20 · 第一阶段完成 · [初期审查与计划](../history/initial_plan.md) · [训练前方案及选轮补记](protocol.md) · [数据与复现](REPRODUCE.md) · [USC-HAD 配对结果](results/USC/effects.csv) · [MotionSense 配对结果](results/MOT/effects.csv)
 
 **结论。** 目前最值得保留的是每个样本的真类概率。把剩余概率按同类样本的平均比例分配，两个库的未见用户平均宏 F1 都最高。再恢复教师给每个样本的具体混淆分布，学生的预测变化更像教师，分类平均低约 0.7 点。这一模仿现象比降分稳定。两个库都在训练时就出现了分类差距。证据不足以把它归因于换了用户，或认定精确蒸馏普遍有害。
 

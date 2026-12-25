@@ -2,6 +2,8 @@
 
 **2026-12-25 主体实验冻结**　先读[研究框架、两项创新与四项贡献](CONTRIBUTIONS.md)。本页提供复算入口。历史设计里的推进建议仅记录当时判断。
 
+**2026-12-26 补充复核**　[输入尺度、训练预算与 UCI HAR](review_20261226/README.md) · [云端数学实验](review_20261226/cloud/README.md) · [dot 与同批先导](review_20261226/dot/README.md)
+
 训练时用同一测点的加速度与角速度指导轻量学生，推理只需要加速度。原人员对应通常增强训练响应，但对新用户既有纠错也有破坏。两者相抵时，拟合优势无法可靠预测识别收益。
 
 | 查证顺序 | 研究材料 | 可复算数据 |
@@ -66,7 +68,7 @@
 
 | 研究阶段 | 做过的比较与留下的判断 |
 |---|---|
-| 轻量模型起点 | [1D CNN](../har_cnn_20261126/README.md)、[六方向先导](../../experiments/exploration_20261127/README.md)、[特征蒸馏](../../experiments/uci_feature_kd/)与[UCI 正式九人测试](../../experiments/uci_kd_thesis/正式测试结果.md)。1,126 参数学生的硬标签、标签平滑、经典蒸馏分别为 89.98、91.07、89.76。九人合并窗口计分，CPU 耗时仅属于这版模型。 |
+| 轻量模型起点 | [1D CNN](../har_cnn_20261126/README.md)、[六方向先导](../../experiments/exploration_20261127/README.md)、[特征蒸馏](../../experiments/uci_feature_kd/)与[UCI 正式九人测试](../../experiments/uci_kd_thesis/正式测试结果.md)。该次 UCI 教师和学生均读取九路信号。1,126 参数学生的硬标签、标签平滑、经典蒸馏分别为 89.98、91.07、89.76。九人合并窗口计分，CPU 耗时仅属于这版模型。 |
 | 人员覆盖、传感器和场景 | [等时长标注](../../experiments/motionsense_fixed_duration/README.md)从两人扩至四人让两种训练都受益。[两库联合](../../experiments/uci_motion_kd/README.md)扩展佩戴场景，未提升 UCI 蒸馏结果。[示范动作](../../experiments/activity_budget/README.md)、[重力方向](../../experiments/gravity_transfer/README.md)、[按需读取陀螺仪](../../experiments/gyro_trigger/README.md)的收益随场景变化。[单腕切窗](../../experiments/wrist_eligibility/README.md)促成按部署输入确定测试资格。 |
 | 早期旁支（本地） | 小旋转增强、少标注和 PAMAP2 多部位教师检验了过拟合与低成本基线。连续识别的末端读出、提前确认、提频、FOG 与误报匹配检验事件级代价。拼接窗追溯、重采样及陀螺仪辅助核验加速度单位检验数据质量。这些实验各有任务和分母，不计入跨人蒸馏复现次数。[前期实验与本地索引](../../experiments/README.md) |
 | 视频二分类 | [RLVS、OWF、Hockey Fight](../../docs/112_实验进展.md)比较教师、温度、阈值、轮次、[分档与同档排序](../../experiments/video_kd_pilot/confidence_tiers/student_order/README.md)。[纠正素材重叠后](../../experiments/video_kd_pilot/training_audit_20261212/README.md)，RLVS 完整蒸馏相对硬标签 AUC +0.41 点，宏 F1 +0.18 点。由此开始区分排序、概率损失、改对和改错。 |
@@ -88,7 +90,7 @@
 
 [早期三库原窗](selection/README.md)与后期同步增强分开。早期比较投影减完整，后期 E−P 方向相反。第九阶段固定 30 轮，MotionSense 24 人开发，UTD-MHAD 8 人外部检验。跨架构复用人员。视频二分类给定真类概率后只有一个错类，用作方法来源。
 
-[原窗复算](selection/REPRODUCE.md) · [第八阶段主表](phase8/results/overall.csv) · [第九阶段完整结果](phase9/README.md) · [自审](phase9/REVIEW.md) · [复审记录](REVIEW_PLAN.md) · [分组重训](review_b25eccd/grouping.pdf) · [视频对照](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/shared_means.csv)
+[原窗复算](selection/REPRODUCE.md) · [第八阶段主表](phase8/results/overall.csv) · [第九阶段完整结果](phase9/README.md) · [自审](phase9/REVIEW.md) · [历史复审与材料对照](history/review_before_phase9.md) · [分组重训](review_b25eccd/grouping.pdf) · [视频对照](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/shared_means.csv)
 
 ## 历史记录与外部复核
 
