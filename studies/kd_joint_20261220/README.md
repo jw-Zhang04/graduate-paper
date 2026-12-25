@@ -1,8 +1,20 @@
-# 轻量惯性人体活动识别蒸馏实验索引
+# 轻量惯性 HAR 蒸馏研究
 
-**[研究框架、两项创新与四项贡献](CONTRIBUTIONS.md)** · [机制证据与反例](mechanism_20261222/README.md) · [数据范围与复算](mechanism_20261222/reproduce.md) · [三库路径交互图](mechanism_20261222/index.html)
+**2026-12-25 主体实验冻结**　先读[研究框架、两项创新与四项贡献](CONTRIBUTIONS.md)。本页提供复算入口。历史设计里的推进建议仅记录当时判断。
 
-## 按问题查证据
+训练时用同一测点的加速度与角速度指导轻量学生，推理只需要加速度。原人员对应通常增强训练响应，但对新用户既有纠错也有破坏。两者相抵时，拟合优势无法可靠预测识别收益。
+
+| 查证顺序 | 研究材料 | 可复算数据 |
+|---|---|---|
+| 1　如何隔离人员偏好与逐窗判断 | [概率干预](mechanism_20261222/geometry.md) · [两步投影的适用条件](mechanism_20261222/projection/joint/theory.md) | [原强度换配逐格记录](mechanism_20261222/full_strength/cells.csv) · [五库恢复偏移](harbox_20261222/results/combined.csv) |
+| 2　哪些判决被纠正或破坏 | [跨动作影响](mechanism_20261222/projection/relations/README.md) · [逐窗重现](review_r1_20261225/README.md) | [四库信号分组与清除偏好](mechanism_20261222/projection/boundary/matched/groups/crossed/difficulty/scores.csv) |
+| 3　均衡重训后是否保持 | [独立选步与过拟合](mixture_20261225/transfer/README.md) · [双库机制复核](mixture_20261225/transfer/replication/README.md) | [换配与训练响应](mixture_20261225/transfer/replication/exchange.csv) · [覆盖上限](review_dae6778a/coverage.csv) |
+| 4　换环境后有什么限制 | [输入分量](mixture_20261225/transfer/components/README.md) · [等幅角速度对照](review_dae6778a/README.md) | [逐人压缩表](review_dae6778a/people.csv.gz) · [分库及动作](review_dae6778a/domains.csv) · [配对差](review_dae6778a/effects.csv) |
+
+[旧实验数据与复算](mechanism_20261222/reproduce.md) · [机制反例](mechanism_20261222/README.md) · [三库交互图](mechanism_20261222/index.html) · [分布偏移文献](OOD_NON_IID.md)
+
+<details>
+<summary>按问题查全部实验、基线与未采用的方案</summary>
 
 | 问题 | 资料 |
 |---|---|
@@ -44,7 +56,11 @@
 | 哪些做法已有先例？ | [文献对照](mechanism_20261222/literature.md) · [方法与反例](reviewer_20261222/mechanisms.md) |
 | 训练响应能用来选学生吗？走路误报下楼增加了多少？ | [Dot 与云端审查的独立复核](review_cae01d3/README.md) · [原分组与换组复算](review_cae01d3/results/paired.csv) · [延长训练后的改判](mechanism_20261222/motion_teacher/budget/walk.md) |
 
-## 历次实验怎样改变了判断
+
+</details>
+
+<details>
+<summary>展开早期实验沿革及历史评分口径</summary>
 
 不同阶段使用各自的人群、划分、训练预算和统计单位。相同人群的复算和重训不增加样本。“本地”表示资料未公开。
 
@@ -66,49 +82,13 @@
 | 教师与动作 | 交叉替换分开了真类概率和其余动作的比例。走路误报下楼和下楼召回能同时上升。 |
 | 保护已有判断 | 投影学生较完整蒸馏减少了对硬标签学生正确判断的破坏。定向保护未胜过等量减弱。双学生保住更多原纠错，平均宏 F1 仍未超过投影。 |
 
-<details>
-<summary>展开原窗三库主表、早期对照与复算入口</summary>
-
-原窗评分与后期同步增强分开。下表第二行采用投影减完整的方向，后期 E−P 方向相反。
-
-| 未见人员宏 F1 差值（百分点） | KU-HAR | MotionSense | WISDM |
-|---|---:|---:|---:|
-| 含教师选项的方案相对硬标签与标签平滑选择，同等学生候选数 | +0.75 | −0.01 | +0.14 |
-| 减弱人员偏好相对完整蒸馏，固定温度 2、权重 50% | +0.63 | +0.91 | +1.32 |
-
-[三库研究报告](selection/README.md) · [研究约定](selection/protocol.md) · [原始数据与复算](selection/reproduce.md) · [差值与区间](selection/results/contrasts.csv) · [主表图](selection/results/comparison.pdf) · [机制图](selection/results/mechanism.pdf)
-
-WISDM 主表用手机加速度独立切出的 21,407 个测试窗。[早期两库复核](review_1785bd2/README.md)的 +1.48 点采用双传感器共同覆盖的窗口。[切窗核对](review_1785bd2/acc_only/README.md)说明了两版差异。
-
-补充材料按原阶段保留。
-
-- [五库硬标签](base_ce/README.md) · [UTD 划分](base_ce/split_check/README.md) · [参数干预](motion_kd/capacity/evidence.md) · [蒸馏因素](motion_kd/factors/factors.md) · [分动作归因图](motion_kd/causes/actions.pdf)
-- [判决边界与净纠错](phase8/README.md) · [阶段九复算](phase9/REPRODUCE.md)
-
-[第八阶段总表](phase8/results/overall.csv) · [分组区间](phase8/results/summary.csv) · [判决边界](phase8/boundary.pdf) · [第九阶段自审](phase9/REVIEW.md) · [当时的复审计划](REVIEW_PLAN.md) · [分组重训](review_b25eccd/grouping.pdf)
-
-原四库 61 人中，H 比 E 宏 F1 高的有 40 人，E 概率损失更低的有 41 人。P、Q 未稳定超过 H。真实分组较等规模随机组更能削弱偏好响应，三库 55 人分类只多 0.088 点，匹配目标 KL 后少 0.095 点。
-
 </details>
 
-<details>
-<summary>展开原始视频与第九阶段的固定 30 轮主表</summary>
+## 历史结果的统计口径
 
-CE 只使用硬标签。D 按真类共享整个教师概率，H 保留每个样本的真类概率并按真类共享其余分配比例，E 用完整逐样本监督。二分类只有一个对手，给定真类概率后 H 与 E 相同。视频的 D 按视图分别建表，高低分档是另一项干预。下表固定 30 轮，差值用未舍入值计算。分解受[恢复顺序](phase2/order/README.md)影响，各行只在内部配对。
+[早期三库原窗](selection/README.md)与后期同步增强分开。早期比较投影减完整，后期 E−P 方向相反。第九阶段固定 30 轮，MotionSense 24 人开发，UTD-MHAD 8 人外部检验。跨架构复用人员。视频二分类给定真类概率后只有一个错类，用作方法来源。
 
-| 数据与学生 | CE | D | H | E | D−CE | H−D | E−H |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| [RLVS 视频](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/shared_means.csv) | 75.983 | 76.227 | 同 E | 76.158 | +0.245 | −0.070 | 无自由度 |
-| [MotionSense · CNN](phase9/results/MOT/CNN/levels.csv) | 80.802 | 81.039 | 82.130 | 81.422 | +0.237 | +1.091 | −0.708 |
-| [MotionSense · GRU](phase9/results/MOT/GRU/levels.csv) | 81.665 | 79.032 | 79.508 | 78.861 | −2.634 | +0.477 | −0.647 |
-| [UTD-MHAD · CNN](phase9/results/UTD/CNN/levels.csv) | 63.696 | 64.466 | 65.062 | 65.351 | +0.770 | +0.597 | +0.289 |
-| [UTD-MHAD · GRU](phase9/results/UTD/GRU/levels.csv) | 51.053 | 53.030 | 53.215 | 52.439 | +1.977 | +0.184 | −0.775 |
-
-- **视频**　[硬标签与完整蒸馏](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/means_primary.csv)使用 924 条开发片、54 个素材组、五套四折、12 个种子，每种方法 240 个模型等权。E 相对 CE 高 0.18 点，相对 D 低 0.07 点。后一个比较中，AUC 增量几乎全部来自两片默认判决都未改变的片对。55,440 次重复判断中纠正 2,242 次，新增 2,308 次错误。[片对复算](video_pairs.csv)
-- **多分类**　表中列全[第九阶段](phase9/README.md)的四个固定轮次组合。六轴教师指导只看三轴加速度的学生。MotionSense 24 人用于开发，UTD-MHAD 8 人用于外部检验。同一人先平均种子，再按人等权，两种架构复用同一批人。
-- **先保留真类概率，再恢复其他动作的分配**　从 D 到 H，四组平均宏 F1 都升高，MotionSense 两种学生各有 18/24 人提高，UTD 各有 6/8 人提高。四个按人配对的 95% 描述区间均跨零。从 H 到 E，四组的非真类条件余弦都提高，三组宏 F1 下降。UTD 的 CNN 两项同时提高。MotionSense 的 GRU 即使选 H 也落后 CE 2.157 点。[开发库 CNN](phase9/results/MOT/CNN/summary.csv) · [GRU](phase9/results/MOT/GRU/summary.csv) · [外部 CNN](phase9/results/UTD/CNN/summary.csv) · [GRU](phase9/results/UTD/GRU/summary.csv)
-
-</details>
+[原窗复算](selection/REPRODUCE.md) · [第八阶段主表](phase8/results/overall.csv) · [第九阶段完整结果](phase9/README.md) · [自审](phase9/REVIEW.md) · [复审记录](REVIEW_PLAN.md) · [分组重训](review_b25eccd/grouping.pdf) · [视频对照](../../experiments/video_kd_pilot/training_audit_20261212/results/corrected/shared_means.csv)
 
 ## 历史记录与外部复核
 

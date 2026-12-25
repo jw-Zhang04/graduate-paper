@@ -1,6 +1,6 @@
 # 跨人蒸馏的机制证据与反例
 
-[总体框架与两项贡献](../CONTRIBUTIONS.md) · [实验沿革](../README.md) · [三库交互图](index.html) · [复算](reproduce.md) · [文献](literature.md)
+[两项创新与四项贡献](../CONTRIBUTIONS.md) · [实验沿革](../README.md) · [三库交互图](index.html) · [复算](reproduce.md) · [文献](literature.md)
 
 ## 1　恢复平均差异和更换接收人，各有什么后果？
 
