@@ -1,0 +1,11 @@
+{
+  "solutions": 13776,
+  "cross_solutions": 6888,
+  "n_pred_files": 192,
+  "max_dual_gap": 1.1368683772161603e-13,
+  "max_dual_violation": 0.0,
+  "tied_off_diagonal": 0,
+  "max_score_tie_width": 0.0,
+  "matched_diagonals": 6888,
+  "seconds": 27.65
+}
