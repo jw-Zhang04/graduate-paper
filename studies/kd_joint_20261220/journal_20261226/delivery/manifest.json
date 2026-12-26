@@ -1,0 +1,177 @@
+{
+  "source_commit": "516851f7311570dfa83b247d9be774a08496a41d",
+  "date": "2026-12-26",
+  "status": "completed_core_development_experiments_no_external_target_data",
+  "files": [
+    {
+      "path": "00_先读_期刊研究路线与本地线程交接.md",
+      "sha256": "02d4ea0da0ca8915c3fa6d8a19d9a55c338bee5b66c102f57e83123766e67257",
+      "bytes": 11305
+    },
+    {
+      "path": "reports/HAR_期刊自主推进_阶段0.md",
+      "sha256": "ac47aeb63645aa31d8f457d29cef275a918d21d92c99a7d8b86323c0f3f50a5d",
+      "bytes": 11948
+    },
+    {
+      "path": "reports/HAR_期刊自主推进_阶段1.md",
+      "sha256": "dfb2802027470a1868dab26f80142c697d254bf04dd3991b02509d4f1c1ac877",
+      "bytes": 9853
+    },
+    {
+      "path": "reports/HAR_期刊自主推进_阶段2.md",
+      "sha256": "aff827123a26b40fd9b507618be750b06672943e29ab468e1a46cdbcae84dfa9",
+      "bytes": 10991
+    },
+    {
+      "path": "reports/HAR_期刊自主推进_阶段3.md",
+      "sha256": "b97997f8edbb2f76892d7401ccf2a2926417152453bc09eceb741e97389d0580",
+      "bytes": 10762
+    },
+    {
+      "path": "reports/HAR_期刊自主推进_阶段4.md",
+      "sha256": "f7f1b3b6121055bb466b91ce838823e228963364e35d57270f0e39052f06f0cc",
+      "bytes": 12650
+    },
+    {
+      "path": "reports/HAR_数据缓存清单.md",
+      "sha256": "76772e9deba0bbddc1b6365c056abf7eface93386cc77b1bc56b8c1ce2073a72",
+      "bytes": 3441
+    },
+    {
+      "path": "reports/HAR_三库五视图_期刊定位与最小补证.md",
+      "sha256": "71e7dae283cdbace05f19bb30d4dc0a52554051aeea9e81a99e6b780c2b07027",
+      "bytes": 7737
+    },
+    {
+      "path": "reproduction/HAR_UCI_第三库_先导复现.zip",
+      "sha256": "59345a0258f14c34948df6f277d72551c0afbd2838264ebefa8d746e98b46eab",
+      "bytes": 7671
+    },
+    {
+      "path": "reproduction/HAR_UCI_幅度交互_等容量对照_20261226.zip",
+      "sha256": "138f3e0afa75f6f35942808065b73b418b2dea591ffd00bd2b3489cb902bf735",
+      "bytes": 17090
+    },
+    {
+      "path": "reproduction/HAR_UCI_动静条件表示_分层对照_20261226.zip",
+      "sha256": "ab54bddc0e8e9f7fa3a3b1ec88159fea5bcacfff54c98db78ae13a2f597a4f8f",
+      "bytes": 69195
+    },
+    {
+      "path": "reproduction/HAR_UCI_原架构CNN_固定600步_全结果复现包.zip",
+      "sha256": "2fcb4f720734b59ec138d403666b71ec9a710a7cff46251ddf8d1bb2c21fa277",
+      "bytes": 1223947
+    },
+    {
+      "path": "reproduction/HAR_原P2_决策包络复算.zip",
+      "sha256": "d2c3c09885ac48d4062eda3cbba045c528242f1cf754d29a27c7106d90c2c2bf",
+      "bytes": 14058
+    },
+    {
+      "path": "reproduction/KU_原CNN_冻结内外层完整实验与结果.zip",
+      "sha256": "51a8d9b40e9af34f9113cd2b91ee5c75b84b65ae7fd108db35bb3d04a41335d0",
+      "bytes": 455587
+    },
+    {
+      "path": "reproduction/HAR_KU_连续指数门控_完整先导与复现.zip",
+      "sha256": "cbb57b6e1686787ab0d0bd0aab00243589b28426d58a7cb03f8a2ff2150aab1e",
+      "bytes": 71512
+    },
+    {
+      "path": "reproduction/HAR_KU_class_teacher_stability_20261226.zip",
+      "sha256": "8714504b3657b439cbe89d65bf8a4d2238dd4e1b460527a33c156f5c98975925",
+      "bytes": 19372
+    },
+    {
+      "path": "reproduction/HAR_KU_classdirection_CNN_full_results_20261226.zip",
+      "sha256": "5a9b303a20b2cbbc83f0d1694e1fe0ab177c568ec51d7422e3604da1d33dcec7",
+      "bytes": 87335
+    },
+    {
+      "path": "reproduction/HAR_KU_幅值形状残差调制_完整四臂负结果.zip",
+      "sha256": "02be5401c2fec99f8c3e78861a815923376a38859075251154186f53a177bc1f",
+      "bytes": 102643
+    },
+    {
+      "path": "reproduction/MOT完整核心机制闭环_冻结代码与全部派生结果.zip",
+      "sha256": "814aaa641fd57bc8a85f8e12e1ed6e0fa16a5d217795d707fba343b7c55744a5",
+      "bytes": 2105688
+    },
+    {
+      "path": "reproduction/envelope_reproduction/cloud_recomputed.csv",
+      "sha256": "1622f784bf28b08d79f01f6c9eb39a1416e65463c68e9196f83ddb7c179957cf",
+      "bytes": 1761
+    },
+    {
+      "path": "reproduction/envelope_reproduction/envelope_summary.csv",
+      "sha256": "460fd3aa777f9f589c7cb7558c9d1be93d209c6d956630703a94dee1d2869a50",
+      "bytes": 1745
+    },
+    {
+      "path": "reproduction/envelope_reproduction/envelope_audit.py",
+      "sha256": "e9470ba5ca6d51e824f5d1bf36b9c8f18591a6e55e0ba9fd15ae2173a7cf2d0e",
+      "bytes": 4858
+    },
+    {
+      "path": "reproduction/envelope_reproduction/cloud_stdout.log",
+      "sha256": "6493cd8a0f8d3225e099f30ddd31d57d5b136982a3542094752f3baf47ecacc8",
+      "bytes": 617
+    },
+    {
+      "path": "reproduction/envelope_reproduction/HAR_配额与宏F1包络复核附录.md",
+      "sha256": "5471676328ce2d0c3750f9b632a9fff57ef971d80af1be55522d78ef906d4a2e",
+      "bytes": 10347
+    },
+    {
+      "path": "reproduction/cross_library_synthesis/verify.log",
+      "sha256": "ecda9b4a2a71ce94fe9c0259a6373825d34dd29eba2e3d47fee6e3038af385e7",
+      "bytes": 12203
+    },
+    {
+      "path": "figures/cross_library_common600.png",
+      "sha256": "9d7fe87c67e872f5d478e1d4ef969c17ffec346b9fb2343b9939137254a2c225",
+      "bytes": 149947
+    },
+    {
+      "path": "reproduction/cross_library_synthesis/summarize.py",
+      "sha256": "7f0e279eb9496c1e9b5f19d55bcfea8d7cd6bde949a973a05dadaa650f9c39cb",
+      "bytes": 7106
+    },
+    {
+      "path": "reproduction/cross_library_synthesis/input_manifest.json",
+      "sha256": "728b552b74f678947d64cc59adfc7727702cf1fca7c2a716af9fe7942404f408",
+      "bytes": 1136
+    },
+    {
+      "path": "figures/cross_library_common600.svg",
+      "sha256": "382daa6ccb305c795d3898079e95a6be4ca6510986af26642a28f1977d19114c",
+      "bytes": 113912
+    },
+    {
+      "path": "reproduction/cross_library_synthesis/cross_library_summary.csv",
+      "sha256": "50e2051965dff0e37d83b2b50f16a8662d2b313ed84ceded0f875d4c66b3c30d",
+      "bytes": 137619
+    },
+    {
+      "path": "literature/HAR_动静幅值归一化_文献与冻结先导.md",
+      "sha256": "b80608c01fb7d1d268399495afa78e2f205ead918a43ff77b044bb199a67d172",
+      "bytes": 8202
+    },
+    {
+      "path": "literature/HAR_类别级软标签_直接前史与创新边界.md",
+      "sha256": "839749e516158c2d59f59052026cc9d4a02c6dbd303127b179cdc30649b4a8bc",
+      "bytes": 5611
+    },
+    {
+      "path": "external_validation/HAR_外部独立验证库_冻结预案_20261226.md",
+      "sha256": "3ff8ea0ae9937601bc1fa72f648ffe2a021a1f85c8a3ec8aa4083265e5a6c04c",
+      "bytes": 6877
+    },
+    {
+      "path": "external_validation/HAR_InclusiveHAR_28套LS_KDplus冻结源权重及联合外验合同.zip",
+      "sha256": "6891f1d27e23e8c72c8649b4c3b13dfdece81e6f9d544159bb0fceb6787897e3",
+      "bytes": 845965
+    }
+  ]
+}

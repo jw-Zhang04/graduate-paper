@@ -28,7 +28,9 @@
 
 [双库内层曲线](../mixture_20261225/transfer/curves.csv.gz)中，六轴 P2 从 1500 到 1800 步训练平衡宏 F1 由 96.959 升至 97.131，验证由 88.597 降至 87.954。12 个折对与种子组合中 8 个训练升且验证降。按[内部选步](../mixture_20261225/transfer/steps.csv)和固定 1800 步比较，[外部四库](../mixture_20261225/transfer/domains.csv)六轴 P2 相对 LS10 分别为 −0.134 与 −0.038 点。两种规则都未显示稳定优势。
 
-## UCI HAR 可验证什么
+## UCI HAR 的初步检查
+
+下文保留先导时的 17 人描述。后续 UCI 原架构 CNN 结果收录于[期刊交接包](../journal_20261226/README.md)。
 
 [官方数据说明](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones)给出腰部手机、50 Hz、128 点、50% 重叠和 0.3 Hz 低通分离重力。对同窗比较总加速度和身体加速度，可检验换一种重力处理方式之后，幅值线索能否保持。与 MotionSense 之间还存在设备和佩戴差异。没有跑步，适合核对走路与上下楼。
 

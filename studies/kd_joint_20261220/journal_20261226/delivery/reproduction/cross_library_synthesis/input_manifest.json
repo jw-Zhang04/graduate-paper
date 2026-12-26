@@ -1,0 +1,42 @@
+{
+  "KU": {
+    "folder": "KU-base-600_1200",
+    "file": "outer.csv",
+    "sha256": "9e18205da2748573f0b9a9ea43fd664f74597289f35243f47dce83a48ad2fff6",
+    "people": 18,
+    "seeds": 6,
+    "dynamic_classes": 4
+  },
+  "MOT-total": {
+    "folder": "MOT-total-base-600_1200-v3",
+    "file": "outer.csv",
+    "sha256": "d75f9dd7b404d35c4dbe2dede7b754709c0309a1c684e11b5a46587dc8e6831e",
+    "people": 24,
+    "seeds": 6,
+    "dynamic_classes": 4
+  },
+  "MOT-body": {
+    "folder": "MOT-body-base-600_1200-v3",
+    "file": "outer.csv",
+    "sha256": "dab4fc19243ad4809747f714807c0720f4bc5a97dcc70fb786214743085e16ea",
+    "people": 24,
+    "seeds": 6,
+    "dynamic_classes": 4
+  },
+  "UCI-total": {
+    "folder": "UCI-17-fixed600-v1",
+    "file": "all_scores.csv",
+    "sha256": "75abf9c85d2d0ab9321a90c83354afbdb402f1ebd3ae73fa4f0ae67d4e5d5949",
+    "people": 17,
+    "seeds": 2,
+    "dynamic_classes": 3
+  },
+  "UCI-body": {
+    "folder": "UCI-17-fixed600-v1",
+    "file": "all_scores.csv",
+    "sha256": "75abf9c85d2d0ab9321a90c83354afbdb402f1ebd3ae73fa4f0ae67d4e5d5949",
+    "people": 17,
+    "seeds": 2,
+    "dynamic_classes": 3
+  }
+}

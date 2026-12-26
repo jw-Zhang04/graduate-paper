@@ -26,7 +26,7 @@ MotionSense 两行共用 10,709 个评价窗。恢复幅值的三轴收益相差
 | 总加速度 | +0.566 | +0.222 | −0.423 |
 | 身体加速度 | +1.793 | −0.458 | −0.247 |
 
-放宽错类配额后 KD6 相对 LS10 在三种条件均从 90 步落后转为 180 步领先。预算敏感，原三层 CNN 的完整波形验证尚未完成。[训练脚本](cnn/amplitude_kd_pilot.py)从仓库根目录运行，参数依次可用 0、1、audit、rival 0、rival 1。[原分数](cnn/cnn_scores.csv) · [主对比](cnn/contrasts.csv) · [配额消融](cnn/relaxed_rivals.csv) · [梯度诊断](cnn/gradient_dose.csv)
+放宽错类配额后 KD6 相对 LS10 在三种条件均从 90 步落后转为 180 步领先。结果对预算敏感。后续原三层 CNN 的波形对照见[完整交接](../../journal_20261226/README.md)。[训练脚本](cnn/amplitude_kd_pilot.py)从仓库根目录运行，参数依次可用 0、1、audit、rival 0、rival 1。[原分数](cnn/cnn_scores.csv) · [主对比](cnn/contrasts.csv) · [配额消融](cnn/relaxed_rivals.csv) · [梯度诊断](cnn/gradient_dose.csv)
 
 ## 其余对照
 
