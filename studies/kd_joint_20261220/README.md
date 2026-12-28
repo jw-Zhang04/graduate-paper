@@ -1,6 +1,6 @@
 # 轻量惯性 HAR 蒸馏研究
 
-**2026-12-28 四库选型**　[主流基线、数学方法与过拟合检查](review_20261227/README.md) · [云端实验和文献核验](review_20261227/evidence.md)
+**2026-12-28 四库研究**　[方法选型与主流基线](review_20261227/README.md) · [六轴教师与监督权重对照](assumption_review_20261228/README.md) · [轻量模型与容量实验建议](assumption_review_20261228/lightweight.md)
 
 **2026-12-25 主体实验冻结**　先读[研究框架、两项创新与四项贡献](CONTRIBUTIONS.md)。本页提供复算入口。历史设计里的推进建议仅记录当时判断。
 
