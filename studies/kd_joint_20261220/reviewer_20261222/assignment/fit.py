@@ -32,11 +32,11 @@ class ReplayDropout(torch.nn.Module):
         return x * self.mask if self.training else x
 
 
-def streams(x, h, s, n, k):
+def streams(x, h, s, n, k, *, width=1):
     batches, views, states = replay_inputs(x, h, s, n, k)
     assert batches.unique().numel() == len(x)
     torch.manual_seed(101 * s + h)
-    net = Student("motion", k)
+    net = Student("motion", k, width=width)
     ones = torch.ones((96, net.head.in_features))
     masks = []
     for state in states:
@@ -76,9 +76,9 @@ def test_grad(cpu, state, args, weights, y, q, tag, criterion=loss):
 
 
 def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=None, criterion=loss,
-          moments=None, head_inputs=None, observers=None, head_Q=None):
+          moments=None, head_inputs=None, observers=None, head_Q=None, width=1):
     k = t.y.nunique()
-    init, items, rng = streams(x, h, s, n, k) if presentations is None else presentations
+    init, items, rng = streams(x, h, s, n, k, width=width) if presentations is None else presentations
     first = next(iter(Q))
     tag = "CE" if first == "CE" else "G2"
     q = torch.empty_like(torch.as_tensor(Q[first]), device="cuda") if tag != "CE" else None
@@ -96,7 +96,7 @@ def solve(x, t, test, h, s, n, Q, verify=False, *, presentations=None, midpoint=
         assert all(a.shape == Q[key].shape for key,a in head_Q.items())
         head_target = torch.empty_like(q)
     initial = {k: v.cuda() for k, v in init.state_dict().items()}
-    net = Student("motion", k).cuda()
+    net = Student("motion", k, width=width).cuda()
     ids, view, mask, lr = [a[0].clone() for a in items]
     net.drop = ReplayDropout(mask)
     opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=0.01, capturable=True, fused=True)
