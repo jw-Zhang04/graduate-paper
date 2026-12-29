@@ -1,5 +1,11 @@
 # 轻量惯性人体活动识别与知识蒸馏
 
+**[第二轮四阶段复盘与改进建议](studies/kd_joint_20261220/validation_20261229/REVIEW_20261230.md)** · [实验方案](studies/kd_joint_20261220/validation_20261229/README.md) · [固定预算](studies/kd_joint_20261220/validation_20261229/FIXED_RESULTS.md) · [独立选参与基线比较](studies/kd_joint_20261220/validation_20261229/PERFORMANCE_RESULTS.md) · [研究索引](studies/kd_joint_20261220/README.md)
+
+四库按人留出，112 人，学生部署时只读三轴加速度。树教师独立选参后，6.8K Prior6 和 25K SFixed6 的逐人宏 F1 分别为 **84.080%** 和 **85.066%**，比同宽低剂量 KD 高 0.527 和 0.227 个百分点。两库神经教师复核显示，逐窗监督降低了对数损失，但未稳定提高识别率。四库均参与过研发。[查看结果表与逐人指标](studies/kd_joint_20261220/validation_20261229/results/)
+
+## 早期人员偏好与纠错研究
+
 六轴教师同时看到加速度和角速度，部署端的三轴学生只看加速度。**学生能学到哪些人员相关的混淆偏好，又能给新用户纠正多少错误？**
 
 **[总体框架、两项创新与四项贡献](studies/kd_joint_20261220/CONTRIBUTIONS.md)** · [实验索引与沿革](studies/kd_joint_20261220/README.md) · [机制证据与反例](studies/kd_joint_20261220/mechanism_20261222/README.md) · [复算与数据范围](studies/kd_joint_20261220/mechanism_20261222/reproduce.md)

@@ -1,6 +1,13 @@
 # 轻量惯性 HAR 蒸馏研究
 
+**当前入口　[四阶段复盘](validation_20261229/REVIEW_20261230.md)** · [实验方案](validation_20261229/README.md) · [结果表与逐人指标](validation_20261229/results/)
+
+[600 步分库表](capacity_review_20261229/levels.csv) · [概率分解与等熵对照](transfer_review_20261229/README.md) · [人员及文献依据](transfer_review_20261229/TRAINING_DECISION.md)
+
 **2026-12-29 容量与训练研究**　[三档学生](capacity_review_20261229/README.md) · [训练周期](training_review_20261229/README.md) · [两库补训与概率诊断](training_review_20261229/SUPPLEMENT.md) · [统计审查](training_review_20261229/STATISTICS.md)
+
+<details>
+<summary>前期实验与旧分支索引（按需展开）</summary>
 
 **2026-12-28 四库研究**　[方法选型与主流基线](review_20261227/README.md) · [六轴教师与监督权重对照](assumption_review_20261228/README.md) · [轻量模型与容量实验建议](assumption_review_20261228/lightweight.md)
 
@@ -103,3 +110,5 @@
 [上一版审稿记录](history/review_before_phase9.md) · [最初合并建议](history/joint_review.md) · [初期复审与计划](history/initial_plan.md) · [UCI HAR 公开配方复现限制](external/har_published/README.md)
 
 [初始复核](review_20261220/README.md)、[图像复审](review_9b2d8d0/README.md)、[错窗复审](review_64d687d/README.md)、[盲审复核](review_blind/README.md)、[运行差异](review_1785bd2/runtime/README.md)、[原窗主表](review_7d3a564/README.md)和[同步实验复核](review_cae01d3/README.md)。 早期视频资料见[原本科 #112 方案](../../docs/本科112_研究贡献.md)。
+
+</details>

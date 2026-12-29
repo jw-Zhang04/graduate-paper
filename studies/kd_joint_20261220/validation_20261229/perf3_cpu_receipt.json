@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "no_real_outer_scoring": true,
+  "no_gpu": true,
+  "checks": {
+    "fixed_target_regression": {
+      "5": {
+        "targets": 17,
+        "bitwise_fixed_anchors": 7
+      },
+      "6": {
+        "targets": 17,
+        "bitwise_fixed_anchors": 7
+      }
+    },
+    "loss_and_gradient": 12,
+    "native_logit_adapter": {
+      "logical": 6,
+      "physical_objective_groups": 5
+    },
+    "selection": {
+      "nested_locks_per_library": 88,
+      "source_manifest_rows_per_library": 792,
+      "strict_margin_checks": 4
+    },
+    "resume": {
+      "outer_cells": 4,
+      "duplicate_fits_on_resume": 0
+    },
+    "inner_physical_reuse": {
+      "physical_fits": 6,
+      "distinct_held_files": 12,
+      "duplicate_fits_on_resume": 0
+    }
+  },
+  "runner_id": "perf3-20261229-1-86c0d6a3687a82043cbf84b6c8f4e374391f039522a6b7cf6df96ff8ac3c45b0",
+  "source_preflight": [
+    {
+      "ds": "AICOS",
+      "development_people": 22,
+      "evaluation_rows": 2467,
+      "source_reg_sha256": "926d7939856ef02c92a2e0d02592f88f0e6c13451afcd4b5f498c6c16434ed12",
+      "nested_lanes": 12
+    },
+    {
+      "ds": "KU",
+      "development_people": 18,
+      "evaluation_rows": 3684,
+      "source_reg_sha256": "6d9acd47ee15653b64c780945e7072b1265f3cb743dd19293e1ccc1deb7f498e",
+      "nested_lanes": 12
+    },
+    {
+      "ds": "MOT",
+      "development_people": 24,
+      "evaluation_rows": 10709,
+      "source_reg_sha256": "423e80c734c7dd61f12efe5d42b9d9b7d9dfd7f494fe58c18a2e3044738f53dc",
+      "nested_lanes": 12
+    },
+    {
+      "ds": "WISDM",
+      "development_people": 48,
+      "evaluation_rows": 21407,
+      "source_reg_sha256": "655aeb5a851117647977ff56e5796c05dc5f204f5ab73e66784303c05ad95530",
+      "nested_lanes": 12
+    }
+  ]
+}
