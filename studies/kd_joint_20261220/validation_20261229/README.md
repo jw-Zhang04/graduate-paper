@@ -1,5 +1,7 @@
 # 第二轮验证 · 轻量三轴学生能从六轴教师学到什么？
 
+[当前三库研究路线与 25K 分析](THREE_DATASETS.md)
+
 2026-12-29 开发阶段方案。四库已用于选型。本文统一训练和分析规则，旧目录中的“冻结”限于相应历史实验。[分库及人员依据](../transfer_review_20261229/TRAINING_DECISION.md) · [第一阶段统计审查](../training_review_20261229/STATISTICS.md) · [历史贡献](../CONTRIBUTIONS.md)
 
 ## 为什么值得继续
