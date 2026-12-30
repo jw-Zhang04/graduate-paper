@@ -1,0 +1,32 @@
+{
+  "domain_id": "formal-explanations",
+  "domain": {
+    "id": "formal-explanations",
+    "name": "Formal minimal explanations and their computational complexity",
+    "lines": [
+      "formal-explanations"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 8,
+      "insights": 17,
+      "papers": 70,
+      "source_cards": 70
+    }
+  },
+  "counts": {
+    "insights": 17,
+    "problems": 8
+  },
+  "entries": 25,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/formal-explanations/insights?limit=100",
+    "/api/v1/domains/formal-explanations/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:45+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

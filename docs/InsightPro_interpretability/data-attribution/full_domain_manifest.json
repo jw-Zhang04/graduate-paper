@@ -1,0 +1,34 @@
+{
+  "domain_id": "data-attribution",
+  "domain": {
+    "id": "data-attribution",
+    "name": "Training data attribution and influence estimation / cooperative-game credit assignment: efficient computation of Shapley values",
+    "lines": [
+      "data-attribution",
+      "shapley-value-computation"
+    ],
+    "directions": [
+      "A10",
+      "I4"
+    ],
+    "counts": {
+      "problems": 63,
+      "insights": 52,
+      "papers": 183,
+      "source_cards": 183
+    }
+  },
+  "counts": {
+    "insights": 52,
+    "problems": 63
+  },
+  "entries": 115,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/data-attribution/insights?limit=100",
+    "/api/v1/domains/data-attribution/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:57+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

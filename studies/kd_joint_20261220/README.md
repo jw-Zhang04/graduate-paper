@@ -1,6 +1,8 @@
 # 轻量惯性 HAR 蒸馏研究
 
-**当前入口　[四阶段复盘](validation_20261229/REVIEW_20261230.md)** · [实验方案](validation_20261229/README.md) · [结果表与逐人指标](validation_20261229/results/)
+**当前入口　[三库研究框架、未决问题与选型依据](validation_20261229/THREE_DATASETS.md)** · [原四阶段复盘](validation_20261229/REVIEW_20261230.md) · [实验方案](validation_20261229/README.md) · [结果表与逐人指标](validation_20261229/results/)
+
+主方法待定。保留 6.8K 与 25K 两档学生。先区分完整训练方案的性能、六轴教师的额外作用和逐窗监督的得失，再判断哪种方法值得采用。下方按日期保留研究沿革。
 
 [600 步分库表](capacity_review_20261229/levels.csv) · [概率分解与等熵对照](transfer_review_20261229/README.md) · [人员及文献依据](transfer_review_20261229/TRAINING_DECISION.md)
 

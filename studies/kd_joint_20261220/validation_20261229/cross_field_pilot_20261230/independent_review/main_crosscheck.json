@@ -1,0 +1,48 @@
+{
+  "levels": {
+    "compared_rows": 40,
+    "independent_rows": 40,
+    "main_rows": 40,
+    "max_abs_error": {
+      "F1": 4.661799835048441e-09,
+      "NLL": 4.9761861298236454e-11,
+      "acc": 4.976399736733583e-09,
+      "Brier": 4.979991419240548e-11
+    }
+  },
+  "deltas": {
+    "compared_rows": 80,
+    "independent_rows": 140,
+    "main_rows": 80,
+    "max_abs_error": {
+      "F1": 4.862481528533635e-10,
+      "NLL": 4.798397790217734e-12,
+      "acc": 4.2699843660898296e-10,
+      "Brier": 4.708899936645139e-12,
+      "walk_to_stairs": 4.6258574748492265e-10,
+      "stairs_to_walk": 4.9788395628524995e-11
+    }
+  },
+  "decomposition_common_metrics": {
+    "compared_rows": 20,
+    "independent_rows": 20,
+    "main_rows": 40,
+    "max_abs_error": {
+      "association": 4.773470507757338e-11,
+      "concentration": 1.1383760600836013e-10,
+      "recipient_margin": 4.093070327115811e-11,
+      "total": 4.372657791407164e-10
+    }
+  },
+  "manifest": {
+    "rows": 24,
+    "path_hash_and_runner_matching": true,
+    "prior6_replay_absmax": 9.5367431640625e-07
+  },
+  "main_files_sha256": {
+    "levels.csv": "0104a593f02da1800fe998918ad8043e8b1e126d1d6deea6df51f38aa67c706d",
+    "deltas.csv": "115745d79217c519fb5a45c71ce9cca779eb730f7398736b4ee4157c0dc186aa",
+    "decomposition.csv": "c957ed67449cb7f2425a47e543b8660dbf719d29e54fb3c1df60c8e155d3aa0d",
+    "manifest.csv": "d8d8da1631f2d04e7d9d664a3f0e75ae3d88c10f7e7c62e9e2ed1fb2e5f016b5"
+  }
+}

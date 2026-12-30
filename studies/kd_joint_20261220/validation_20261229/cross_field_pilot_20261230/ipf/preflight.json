@@ -1,0 +1,38 @@
+{
+  "math": "passed K=5/6, 2 seeds, feasible/infeasible, endpoint, cross-ratio, row/column/entropy checks",
+  "code_id_now": "perf3-20261229-1-d92187fb180a49e522a2d2b82d7b28c4f6809ccc9afc04b683266cd5917d8661",
+  "source_loaders": {
+    "AICOS": {
+      "training_windows": 1780,
+      "evaluation_windows": 1807,
+      "people": 16,
+      "k": 6
+    },
+    "KU": {
+      "training_windows": 2698,
+      "evaluation_windows": 2698,
+      "people": 13,
+      "k": 6
+    },
+    "MOT": {
+      "training_windows": 10529,
+      "evaluation_windows": 8072,
+      "people": 18,
+      "k": 6
+    },
+    "WISDM": {
+      "training_windows": 16017,
+      "evaluation_windows": 16054,
+      "people": 36,
+      "k": 5
+    }
+  },
+  "registered_code_same": {
+    "AICOS": false,
+    "KU": false,
+    "MOT": false,
+    "WISDM": false
+  },
+  "historical_anchors": 96,
+  "outer_0_excluded": true
+}

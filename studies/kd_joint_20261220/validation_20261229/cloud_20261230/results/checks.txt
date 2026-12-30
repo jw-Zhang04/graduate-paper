@@ -1,0 +1,5 @@
+New score outputs = 848 (32 BN-only controls, 816 student training jobs including 32 endpoint replays).
+Held-out windows = 16611. New subject-seed rows = 4346.
+Max absolute F1, NLL, Top2, accuracy and per-class errors = [1.42108547e-14 2.22044605e-16 1.42108547e-14 1.42108547e-14
+ 1.42108547e-14].
+IPF, conditional entropy, reference reconstruction, marginal and norm constraints, additive attribution, 5/6-class adapter and disjoint row counts passed.

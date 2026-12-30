@@ -1,0 +1,1703 @@
+{
+  "stats": {
+    "ok": true,
+    "data": {
+      "entries": 105159,
+      "by_kind": {
+        "insight": 53301,
+        "problem": 51858
+      },
+      "units": 856,
+      "domains": 856,
+      "papers": 256227,
+      "source_cards": 256129,
+      "snapshot_modified_at": 1796089518
+    }
+  },
+  "explainable AI model interpretability": {
+    "ok": true,
+    "data": [
+      {
+        "id": "human-ai-decision-reliance",
+        "name": "Human-AI collaborative decision making and appropriate reliance / human-centered explainable AI",
+        "lines": [
+          "human-ai-decision-reliance",
+          "human-centered-xai"
+        ],
+        "directions": [
+          "I4",
+          "I5"
+        ],
+        "counts": {
+          "problems": 32,
+          "insights": 108,
+          "papers": 358,
+          "source_cards": 356
+        },
+        "name_en": "Human-AI collaborative decision making and appropriate reliance / human-centered explainable AI",
+        "score": 1.1755,
+        "matches": [
+          {
+            "id": "human-ai-decision-reliance-P0031",
+            "kind": "problem",
+            "statement": "AI explanations for humans struggle to simultaneously meet needs for understanding, questioning, and decision making because users differ in their purposes, backgrounds, and social needs, while technology-centered explanations lack a basis for adaptation.",
+            "paper_count": 60,
+            "score": 0.8494
+          },
+          {
+            "id": "human-ai-decision-reliance-P0053",
+            "kind": "problem",
+            "statement": "Responsibility allocation for AI-caused harm and high-risk assisted decisions lacks a basis for alignment with public perceptions and institutions because prospective duties, retrospective blame, legal compensation, and compliance requirements are often conflated.",
+            "paper_count": 14,
+            "score": 0.8131
+          },
+          {
+            "id": "human-ai-decision-reliance-I0028",
+            "kind": "insight",
+            "statement": "When building and evaluating machine learning models, data scientists may overtrust and misuse interpretability tools and struggle to accurately understand visual outputs, revealing a gap between practical use and design objectives.",
+            "paper_count": 1,
+            "score": 0.8739
+          }
+        ]
+      },
+      {
+        "id": "mechanistic-interpretability",
+        "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "lines": [
+          "mechanistic-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 77,
+          "insights": 110,
+          "papers": 453,
+          "source_cards": 453
+        },
+        "name_en": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "score": 1.0946,
+        "matches": [
+          {
+            "id": "mechanistic-interpretability-I0020",
+            "kind": "insight",
+            "statement": "Existing model representations can acquire interpretable perspectives through weakly supervised invertible transformations, auxiliary information constraints, or sparse concept bottlenecks, but this requires a tradeoff between preserving task capabilities and compressing uninterpretable factors.",
+            "paper_count": 4,
+            "score": 0.8633
+          },
+          {
+            "id": "mechanistic-interpretability-P0023",
+            "kind": "problem",
+            "statement": "Deep generative and discriminative models struggle to obtain interpretable representations while maintaining predictive performance, because interpretability constraints alter optimization objectives and internal representations and may require retraining.",
+            "paper_count": 2,
+            "score": 0.8687
+          },
+          {
+            "id": "mechanistic-interpretability-P0145",
+            "kind": "problem",
+            "statement": "Interpretability tools for pretrained language models are difficult to integrate uniformly and compare fairly because their input fields, internal interfaces, output structures, and tokenization alignment methods differ.",
+            "paper_count": 2,
+            "score": 0.8645
+          }
+        ]
+      },
+      {
+        "id": "concept-prototype-interpretability",
+        "name": "Concept- and prototype-based interpretability",
+        "lines": [
+          "concept-prototype-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 66,
+          "insights": 91,
+          "papers": 338,
+          "source_cards": 338
+        },
+        "name_en": "Concept- and prototype-based interpretability",
+        "score": 0.8882,
+        "matches": [
+          {
+            "id": "concept-prototype-interpretability-I0125",
+            "kind": "insight",
+            "statement": "Introducing concept explanations into medical image diagnosis can balance accuracy and interpretability: supervising expert visual concepts or regional concepts and their dependencies can provide clinical semantic explanations while maintaining near-black-box performance (Med-MICN, X-Caps, VCM)",
+            "paper_count": 13,
+            "score": 0.8515
+          },
+          {
+            "id": "concept-prototype-interpretability-I0029",
+            "kind": "insight",
+            "statement": "Convolutional sequence models can provide segment-level case-based explanations while maintaining predictive accuracy by comparing input subsequences with interpretable local prototypes and combining the comparison results.",
+            "paper_count": 3,
+            "score": 0.8562
+          },
+          {
+            "id": "concept-prototype-interpretability-I0039",
+            "kind": "insight",
+            "statement": "For all-cause mortality risk prediction from high-dimensional clinical tabular data, learning transparent high-level concept definitions from expert annotations enables model-agnostic local explanations using clinical concepts rather than raw features.",
+            "paper_count": 1,
+            "score": 0.8522
+          }
+        ]
+      },
+      {
+        "id": "inherently-interpretable-models-and-policies",
+        "name": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+        "lines": [
+          "inherently-interpretable-models-and-policies"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 119,
+          "insights": 113,
+          "papers": 429,
+          "source_cards": 429
+        },
+        "name_en": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+        "score": 0.7491,
+        "matches": [
+          {
+            "id": "inherently-interpretable-models-and-policies-P0011",
+            "kind": "problem",
+            "statement": "Interpretable rule models struggle to provide multiple plausible candidates with similar quality but different structures, because conventional optimization returns only a single optimum and cannot cover the near-optimal structural space for expert comparison.",
+            "paper_count": 2,
+            "score": 0.8587
+          },
+          {
+            "id": "inherently-interpretable-models-and-policies-P0125",
+            "kind": "problem",
+            "statement": "Model selection in high-stakes applications struggles to rely on stable interpretability criteria because practical comprehensibility and accuracy trade-offs depend on the task, data, and evaluator and cannot be predicted solely from model type.",
+            "paper_count": 1,
+            "score": 0.8596
+          },
+          {
+            "id": "inherently-interpretable-models-and-policies-P0102",
+            "kind": "problem",
+            "statement": "Natural language prediction models struggle to translate explanatory information into predictive gains because explanations are typically used only for post hoc evaluation, remain separate from parameter learning, and cannot continuously provide effective training feedback.",
+            "paper_count": 1,
+            "score": 0.8579
+          }
+        ]
+      },
+      {
+        "id": "ml-metascience-reproducibility",
+        "name": "Machine learning meta-science and reproducibility",
+        "lines": [
+          "ml-metascience-reproducibility"
+        ],
+        "directions": [
+          "A10"
+        ],
+        "counts": {
+          "problems": 43,
+          "insights": 125,
+          "papers": 276,
+          "source_cards": 276
+        },
+        "name_en": "Machine learning meta-science and reproducibility",
+        "score": 0.6674,
+        "matches": [
+          {
+            "id": "ml-metascience-reproducibility-I0016",
+            "kind": "insight",
+            "statement": "Reproducibility in ML research requires documentation of intended uses, group performance, and analytical decisions, as well as translating reproduction conditions into verifiable metrics, checking repositories, and incorporating claim boundaries and responsibility into evaluation; declarations or checklists alone are insufficient to guarantee reproducibility (Model Cards, six reproducibility metrics, Claim Replicability).",
+            "paper_count": 10,
+            "score": 0.8503
+          },
+          {
+            "id": "ml-metascience-reproducibility-P0119",
+            "kind": "problem",
+            "statement": "Replicability signals in scholarly search are difficult to use appropriately because replicability is conflated with generalizability and the basis of AI estimates is opaque.",
+            "paper_count": 1,
+            "score": 0.8689
+          },
+          {
+            "id": "ml-metascience-reproducibility-I0127",
+            "kind": "insight",
+            "statement": "Incorporating replicability signals into scholarly search can support research design, but conceptual confusion and insufficient interpretability and transparency of AI estimates can hinder researchers from understanding these signals, assessing their credibility, and using them in decisions.",
+            "paper_count": 1,
+            "score": 0.8578
+          }
+        ]
+      },
+      {
+        "id": "formal-explanations",
+        "name": "Formal minimal explanations and their computational complexity",
+        "lines": [
+          "formal-explanations"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 8,
+          "insights": 17,
+          "papers": 70,
+          "source_cards": 70
+        },
+        "name_en": "Formal minimal explanations and their computational complexity",
+        "score": 0.5947,
+        "matches": [
+          {
+            "id": "formal-explanations-I0007",
+            "kind": "insight",
+            "statement": "The computational difficulty of explanation queries is jointly determined by query type and local/global scope, so no uniform interpretability ranking can be given by model category; structural simplicity in linear models, trees, neural networks, or additive GAM/NAM does not guarantee tractability, and minimum sufficient explanations can be Σ₂^P-hard with constant-order interactions, while tractability is restored only under discrete domains, sparse interactions, or interaction-aware sufficiency definitions (c-interpretability, GAM complexity hierarchy, interaction-aware sufficiency).",
+            "paper_count": 10,
+            "score": 0.8654
+          },
+          {
+            "id": "formal-explanations-I0011",
+            "kind": "insight",
+            "statement": "Complete pairwise representation translations can be established among decision trees, tree ensembles, binary neural networks, and Boolean classifiers, and time and space complexity can characterize which model conversions are suitable for XAI analysis.",
+            "paper_count": 1,
+            "score": 0.8577
+          },
+          {
+            "id": "formal-explanations-I0023",
+            "kind": "insight",
+            "statement": "Probabilistic explanations for regression models can use fidelity instead of accuracy as the objective, converting intractable optimal explanation into an MIP approximation problem; under specific distributions and sparsity conditions, IHT variants can also provide polynomial-time approximation guarantees.",
+            "paper_count": 1,
+            "score": 0.8512
+          }
+        ]
+      },
+      {
+        "id": "ai-literacy-education",
+        "name": "AI literacy and AI education",
+        "lines": [
+          "ai-literacy-education"
+        ],
+        "directions": [
+          "I5"
+        ],
+        "counts": {
+          "problems": 11,
+          "insights": 58,
+          "papers": 149,
+          "source_cards": 147
+        },
+        "name_en": "AI literacy and AI education",
+        "score": 0.5851,
+        "matches": [
+          {
+            "id": "ai-literacy-education-I0068",
+            "kind": "insight",
+            "statement": "In project-based learning, students' differing beliefs about whether AI is a tool, teammate, or expert influence how they analyze and report AI use, so process assessment should allow differentiated transparent reporting.",
+            "paper_count": 1,
+            "score": 0.8529
+          },
+          {
+            "id": "ai-literacy-education-I0070",
+            "kind": "insight",
+            "statement": "Highly viewed introductory AI videos generally emphasize corporate tools and hands-on practice, downplay ethical and social challenges, and anthropomorphize AI, indicating gaps in ethical integration and sociotechnical context in informal AI education.",
+            "paper_count": 1,
+            "score": 0.8517
+          },
+          {
+            "id": "ai-literacy-education-I0091",
+            "kind": "insight",
+            "statement": "In university AI algorithm instruction, simulating algorithmic steps through physical collaborative activities combined with structured reflection can establish an intuitive foundation for mathematical formalization and code implementation.",
+            "paper_count": 1,
+            "score": 0.8508
+          }
+        ]
+      },
+      {
+        "id": "counterfactual-recourse",
+        "name": "Counterfactual explanations and algorithmic recourse",
+        "lines": [
+          "counterfactual-recourse"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 44,
+          "insights": 42,
+          "papers": 211,
+          "source_cards": 211
+        },
+        "name_en": "Counterfactual explanations and algorithmic recourse",
+        "score": 0.5752,
+        "matches": [
+          {
+            "id": "counterfactual-recourse-I0034",
+            "kind": "insight",
+            "statement": "Unifying datasets, models, graph counterfactual methods, and evaluation metrics within an extensible framework can support development and testing across multiple settings and improve the reproducibility of graph explanation evaluation.",
+            "paper_count": 1,
+            "score": 0.8488
+          },
+          {
+            "id": "counterfactual-recourse-I0074",
+            "kind": "insight",
+            "statement": "Formal sufficient explanations can relax exact feature values into sets or intervals containing the original values, revealing broader tolerable value ranges as long as every allowed combination preserves the original prediction.",
+            "paper_count": 1,
+            "score": 0.8464
+          },
+          {
+            "id": "counterfactual-recourse-I0088",
+            "kind": "insight",
+            "statement": "Converting structured graph counterfactuals into natural language with verifiable graph elements can improve the readability and automated verifiability of graph counterfactual explanations, making them suitable for nonexpert users.",
+            "paper_count": 1,
+            "score": 0.8462
+          }
+        ]
+      }
+    ],
+    "page": {
+      "count": 8,
+      "limit": 8,
+      "method": "hybrid",
+      "model": "Xenova/multilingual-e5-small (onnx/model.onnx)"
+    }
+  },
+  "mechanistic interpretability circuits sparse autoencoders": {
+    "ok": true,
+    "data": [
+      {
+        "id": "mechanistic-interpretability",
+        "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "lines": [
+          "mechanistic-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 77,
+          "insights": 110,
+          "papers": 453,
+          "source_cards": 453
+        },
+        "name_en": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "score": 1.2521,
+        "matches": [
+          {
+            "id": "mechanistic-interpretability-P0113",
+            "kind": "problem",
+            "statement": "Task circuits in language models are difficult to extract, represent, and compare efficiently and faithfully: readable feature decompositions do not guarantee readable operations between features, local importance and greedy selection can misjudge component contributions, alternative paths obscure necessity, and inconsistent tasks, counterfactual constructions, and thresholds confound method evaluation.",
+            "paper_count": 15,
+            "score": 0.7912
+          },
+          {
+            "id": "mechanistic-interpretability-I0095",
+            "kind": "insight",
+            "statement": "The basis of predictions in pretrained vision Transformer models can be localized to specific components: projecting intermediate states into class or CLIP space can track when hierarchical semantics become readable (class embedding projection), while replacing the residual stream with SAE features and then performing attribution patching can extract compact circuits that determine outputs (SAE circuit extraction); the former answers when information becomes available, and the latter answers which computational edges actually contribute.",
+            "paper_count": 7,
+            "score": 0.8558
+          },
+          {
+            "id": "mechanistic-interpretability-I0118",
+            "kind": "insight",
+            "statement": "Task circuits in language models can maintain stable high-level algorithms across scales, training stages, and even Transformer/Mamba architectures, but the components implementing specific steps and the locations of factual recall modules vary with architecture; specific circuits such as successor heads recur across model families.",
+            "paper_count": 5,
+            "score": 0.8289
+          }
+        ]
+      },
+      {
+        "id": "sparse-dictionary-learning",
+        "name": "Sparse coding and dictionary learning",
+        "lines": [
+          "sparse-dictionary-learning"
+        ],
+        "directions": [
+          "A1"
+        ],
+        "counts": {
+          "problems": 90,
+          "insights": 75,
+          "papers": 174,
+          "source_cards": 174
+        },
+        "name_en": "Sparse coding and dictionary learning",
+        "score": 0.8943,
+        "matches": [
+          {
+            "id": "sparse-dictionary-learning-P0109",
+            "kind": "problem",
+            "statement": "The quality of true feature recovery by sparse autoencoders (SAEs) for language-model activations is difficult to evaluate; semantic features lack observable ground truth, and reconstruction error and sparsity cannot guarantee semantic correctness.",
+            "paper_count": 1,
+            "score": 0.8599
+          },
+          {
+            "id": "sparse-dictionary-learning-I0073",
+            "kind": "insight",
+            "statement": "Specific encrypted sparse representations allow L0 minimization and LC-KSVD to operate directly on encrypted face signals while maintaining estimation performance close to that under unencrypted conditions.",
+            "paper_count": 1,
+            "score": 0.852
+          },
+          {
+            "id": "sparse-dictionary-learning-I0055",
+            "kind": "insight",
+            "statement": "Sparse manifold representations of continuous signals can exploit temporal continuity to learn a pooling matrix, linearize nonlinear transformation trajectories, and preserve approximate invertibility.",
+            "paper_count": 1,
+            "score": 0.8482
+          }
+        ]
+      },
+      {
+        "id": "cell-representation-perturbation",
+        "name": "Cell representation learning and perturbation response prediction (transcriptomics and microscopy imaging)",
+        "lines": [
+          "cell-representation-perturbation"
+        ],
+        "directions": [
+          "J1"
+        ],
+        "counts": {
+          "problems": 4,
+          "insights": 30,
+          "papers": 125,
+          "source_cards": 125
+        },
+        "name_en": "Cell representation learning and perturbation response prediction (transcriptomics and microscopy imaging)",
+        "score": 0.8342,
+        "matches": [
+          {
+            "id": "cell-representation-perturbation-I0019",
+            "kind": "insight",
+            "statement": "In foundation representations for single-cell omics, sparse masked reconstruction, coordinate-aware long-range modeling, textual language-model adaptation, and incremental pretraining with fixed foundation genes can all learn transferable cell structures, but batch invariance, rare-state preservation, and prevention of catastrophic forgetting must be ensured by their respective objectives (xTrimoGene, ChromFound, Cell2Sentence, GIL).",
+            "paper_count": 19,
+            "score": 0.8535
+          },
+          {
+            "id": "cell-representation-perturbation-I0042",
+            "kind": "insight",
+            "statement": "In mechanistic interpretation of perturbations and cell-fate transitions, differentiable surrogate attribution and knowledge-graph-conditioned mechanistic reasoning both attempt to ground predictions in specific regulatory genes or pathways, but mechanistic faithfulness must be evaluated separately under distribution shift, since predictive accuracy does not imply correct reasoning (MetaVelo, PerturbReason).",
+            "paper_count": 2,
+            "score": 0.847
+          },
+          {
+            "id": "cell-representation-perturbation-I0023",
+            "kind": "insight",
+            "statement": "Jointly modeling intercellular communication and intracellular regulatory networks and completing missing communication edges through iterative multiview graph neural networks can alleviate sparsity in spatial transcriptomics and infer cell-specific ligand-gene regulatory scores.",
+            "paper_count": 1,
+            "score": 0.8497
+          }
+        ]
+      },
+      {
+        "id": "vae-latent-space",
+        "name": "Latent space utilization and geometry of variational autoencoders",
+        "lines": [
+          "vae-latent-space"
+        ],
+        "directions": [
+          "A3"
+        ],
+        "counts": {
+          "problems": 116,
+          "insights": 130,
+          "papers": 351,
+          "source_cards": 351
+        },
+        "name_en": "Latent space utilization and geometry of variational autoencoders",
+        "score": 0.8342,
+        "matches": [
+          {
+            "id": "vae-latent-space-P0064",
+            "kind": "problem",
+            "statement": "Linear autoencoders struggle to uniquely identify clearly interpretable principal directions because rotational and scaling symmetries allow the same principal subspace to correspond to multiple sets of encoder and decoder weights with equivalent reconstruction.",
+            "paper_count": 5,
+            "score": 0.8539
+          },
+          {
+            "id": "vae-latent-space-P0129",
+            "kind": "problem",
+            "statement": "Variational autoencoders make it difficult to achieve both high-quality reconstruction and sparse latent representations, because sparsity limits effective information capacity, while non-Gaussian priors or latent masks add burdens to posterior inference and optimization.",
+            "paper_count": 2,
+            "score": 0.8608
+          },
+          {
+            "id": "vae-latent-space-I0021",
+            "kind": "insight",
+            "statement": "Autoencoders with untied weights can also define conservative vector fields, with symmetry of the reconstruction mapping Jacobian as the key criterion; contractive training guarantees only local conservativeness near fixed points.",
+            "paper_count": 1,
+            "score": 0.8505
+          }
+        ]
+      },
+      {
+        "id": "spiking-nn-training",
+        "name": "Training of spiking neural networks",
+        "lines": [
+          "spiking-nn-training"
+        ],
+        "directions": [
+          "J3"
+        ],
+        "counts": {
+          "problems": 138,
+          "insights": 130,
+          "papers": 503,
+          "source_cards": 503
+        },
+        "name_en": "Training of spiking neural networks",
+        "score": 0.7539,
+        "matches": [
+          {
+            "id": "spiking-nn-training-I0027",
+            "kind": "insight",
+            "statement": "In keyword recognition, event-driven SNNs replace dense floating-point computation with sparse synaptic operations and can typically reduce system energy consumption with little change in accuracy, but the actual benefit depends on firing rate, input interface, and hardware execution method.",
+            "paper_count": 4,
+            "score": 0.8486
+          },
+          {
+            "id": "spiking-nn-training-I0054",
+            "kind": "insight",
+            "statement": "Reconstructing natural temporal signals from sparse spikes requires preserving the temporal information needed for decoding while controlling representational redundancy; joint encoder-decoder optimization or constrained reconstruction can balance reconstruction accuracy and spike sparsity, with specific guarantees depending on the model assumptions.",
+            "paper_count": 2,
+            "score": 0.8543
+          },
+          {
+            "id": "spiking-nn-training-I0021",
+            "kind": "insight",
+            "statement": "For networks with temporally redundant inputs and frame-independent predictions, sparse spike coding can make communication and weight-update costs scale with the input change rate while preserving signal reconstructability and approximately standard training performance.",
+            "paper_count": 1,
+            "score": 0.8534
+          }
+        ]
+      },
+      {
+        "id": "network-pruning",
+        "name": "Network pruning and sparsification",
+        "lines": [
+          "network-pruning"
+        ],
+        "directions": [
+          "K2"
+        ],
+        "counts": {
+          "problems": 115,
+          "insights": 103,
+          "papers": 1002,
+          "source_cards": 1002
+        },
+        "name_en": "Network pruning and sparsification",
+        "score": 0.7179,
+        "matches": [
+          {
+            "id": "network-pruning-P0167",
+            "kind": "problem",
+            "statement": "Learning and optimizing N:M structured sparsity masks is costly: masked weights contaminate optimizer statistics, while joint row-column selection under transposability constraints is difficult to scale to large models.",
+            "paper_count": 2,
+            "score": 0.8488
+          },
+          {
+            "id": "network-pruning-P0287",
+            "kind": "problem",
+            "statement": "Theoretical guarantees are lacking for whether randomly initialized multi-head attention and Transformers without normalization contain high-performance sparse subnetworks that can approximate target functions without weight training.",
+            "paper_count": 1,
+            "score": 0.8514
+          },
+          {
+            "id": "network-pruning-P0138",
+            "kind": "problem",
+            "statement": "Highly sparse pruned DNNs stored in sparse matrix formats are exceptionally sensitive to a small number of bit flips in nonzero weight coordinates, allowing attackers to substantially degrade model performance.",
+            "paper_count": 1,
+            "score": 0.8473
+          }
+        ]
+      },
+      {
+        "id": "efficient-long-context-attention",
+        "name": "Efficient long-context attention: sparse retention, linearization and provable approximation",
+        "lines": [
+          "efficient-long-context-attention"
+        ],
+        "directions": [
+          "K2"
+        ],
+        "counts": {
+          "problems": 103,
+          "insights": 134,
+          "papers": 1163,
+          "source_cards": 1163
+        },
+        "name_en": "Efficient long-context attention: sparse retention, linearization and provable approximation",
+        "score": 0.7142,
+        "matches": [
+          {
+            "id": "efficient-long-context-attention-P0052",
+            "kind": "problem",
+            "statement": "Attention approximation and sparsification can omit peaked weights, value contributions, or long-range connections when reducing long-sequence costs, causing output distribution shifts, obstructed long-range information propagation, and unstable training, thereby degrading model quality.",
+            "paper_count": 74,
+            "score": 0.846
+          },
+          {
+            "id": "efficient-long-context-attention-I0058",
+            "kind": "insight",
+            "statement": "Speech recognition and synthesis can replace self-attention with sequence layers of linear complexity: SSM decoders use convolution for parallel training and recurrence for generation; multiscale bidirectional SSM encoders fuse long and short contexts through gating; local features combined with global averaging suit self-supervised pretraining. The latter two require the entire input sequence (S4 Decoder, MH-SSM, SummaryMixing).",
+            "paper_count": 9,
+            "score": 0.851
+          },
+          {
+            "id": "efficient-long-context-attention-I0156",
+            "kind": "insight",
+            "statement": "Attention-free sequence layers can be reformulated as implicit causal self-attention and generate attention matrices, enabling attention tools to interpret state propagation and input attribution.",
+            "paper_count": 5,
+            "score": 0.8464
+          }
+        ]
+      },
+      {
+        "id": "structured-signal-recovery",
+        "name": "Matrix and signal recovery with low-rank, sparse and Boolean structure",
+        "lines": [
+          "structured-signal-recovery"
+        ],
+        "directions": [
+          "A9"
+        ],
+        "counts": {
+          "problems": 168,
+          "insights": 162,
+          "papers": 717,
+          "source_cards": 717
+        },
+        "name_en": "Matrix and signal recovery with low-rank, sparse and Boolean structure",
+        "score": 0.7063,
+        "matches": [
+          {
+            "id": "structured-signal-recovery-I0004",
+            "kind": "insight",
+            "statement": "Blind deconvolution of sparse filtered impulses can jointly estimate an unknown linear system and sparse inputs from noisy outputs, updating all unknowns jointly at each EM step.",
+            "paper_count": 1,
+            "score": 0.853
+          },
+          {
+            "id": "structured-signal-recovery-I0001",
+            "kind": "insight",
+            "statement": "In denoising sparse non-Gaussian AR(1) processes, an iterative estimator combining wavelet thresholding, optimized nonlinearities, and cycle-spinning can achieve nearly optimal performance approximating the exact MMSE estimator in practice.",
+            "paper_count": 1,
+            "score": 0.8423
+          },
+          {
+            "id": "structured-signal-recovery-I0318",
+            "kind": "insight",
+            "statement": "Extending sparse representation atoms to cones containing infinitely many vectors allows selecting a cone first and then a specific vector based on the residual, supporting anomaly detection with limited additional complexity.",
+            "paper_count": 1,
+            "score": 0.8423
+          }
+        ]
+      }
+    ],
+    "page": {
+      "count": 8,
+      "limit": 8,
+      "method": "hybrid",
+      "model": "Xenova/multilingual-e5-small (onnx/model.onnx)"
+    }
+  },
+  "feature attribution SHAP saliency explainability": {
+    "ok": true,
+    "data": [
+      {
+        "id": "tabular-feature-selection",
+        "name": "Tabular feature selection and feature engineering",
+        "lines": [
+          "tabular-feature-selection"
+        ],
+        "directions": [
+          "A4"
+        ],
+        "counts": {
+          "problems": 80,
+          "insights": 64,
+          "papers": 271,
+          "source_cards": 271
+        },
+        "name_en": "Tabular feature selection and feature engineering",
+        "score": 1.0101,
+        "matches": [
+          {
+            "id": "tabular-feature-selection-I0124",
+            "kind": "insight",
+            "statement": "In small-sample medical image classification, using SHAP attribution for fully connected layer weight updates and stabilizing training through historical weight averaging can filter irrelevant features, improve classification performance, and preserve interpretability.",
+            "paper_count": 1,
+            "score": 0.8912
+          },
+          {
+            "id": "tabular-feature-selection-P0099",
+            "kind": "problem",
+            "statement": "Sequential cost-sensitive classification struggles to explain feature acquisition and prediction rationales for each instance because acquisition order, stopping time, and final classification are coupled, making behavior difficult to attribute to independent contributions.",
+            "paper_count": 1,
+            "score": 0.8447
+          },
+          {
+            "id": "tabular-feature-selection-P0072",
+            "kind": "problem",
+            "statement": "Instance-level feature-group discovery in classification struggles to define and identify redundancy structures that vary across samples because feature substitutability, group boundaries, and group importance all depend on the specific instance.",
+            "paper_count": 1,
+            "score": 0.8383
+          }
+        ]
+      },
+      {
+        "id": "data-attribution",
+        "name": "Training data attribution and influence estimation / cooperative-game credit assignment: efficient computation of Shapley values",
+        "lines": [
+          "data-attribution",
+          "shapley-value-computation"
+        ],
+        "directions": [
+          "A10",
+          "I4"
+        ],
+        "counts": {
+          "problems": 63,
+          "insights": 52,
+          "papers": 183,
+          "source_cards": 183
+        },
+        "name_en": "Training data attribution and influence estimation / cooperative-game credit assignment: efficient computation of Shapley values",
+        "score": 1.0083,
+        "matches": [
+          {
+            "id": "data-attribution-I0081",
+            "kind": "insight",
+            "statement": "In diffusion models, each data contributor's Shapley contribution to global generative attributes can be approximately estimated through short subset fine-tuning runs on a shared pruning-recovery model, reducing the costs of full retraining and generative evaluation for each subset.",
+            "paper_count": 2,
+            "score": 0.8416
+          },
+          {
+            "id": "data-attribution-I0093",
+            "kind": "insight",
+            "statement": "In attribution for abstract-art generation and retrieval of historical regional-flood samples, incorporating the structural context of domain knowledge graphs into feature similarity can highlight specific historical samples and improve the attribution or retrieval performance of pure-similarity methods.",
+            "paper_count": 1,
+            "score": 0.8525
+          },
+          {
+            "id": "data-attribution-I0028",
+            "kind": "insight",
+            "statement": "Shapley values use coalition utility and average marginal contributions as a common foundation to allocate axiomatically grounded contributions to features, models, agents, and training data, thereby unifying multiple machine learning attribution applications; specific interpretations still depend on the definition of coalition utility.",
+            "paper_count": 1,
+            "score": 0.8457
+          }
+        ]
+      },
+      {
+        "id": "post-hoc-attribution",
+        "name": "Post-hoc attribution and tests of its faithfulness and robustness",
+        "lines": [
+          "post-hoc-attribution"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 142,
+          "insights": 126,
+          "papers": 902,
+          "source_cards": 902
+        },
+        "name_en": "Post-hoc attribution and tests of its faithfulness and robustness",
+        "score": 0.9409,
+        "matches": [
+          {
+            "id": "post-hoc-attribution-I0012",
+            "kind": "insight",
+            "statement": "Regional explanations of image classifiers can locate regions driving predictions through three approaches: perturbation mask search, streaming sparse feature selection, or probabilistic CAM classification heads. Black-box perturbation is decoupled from architecture but constrained by perturbation distributions and query costs; intrinsic decomposition can exactly reconstruct predictions but requires a specific classification head (Meaningful Perturbation, Streak, CAPE).",
+            "paper_count": 59,
+            "score": 0.8178
+          },
+          {
+            "id": "post-hoc-attribution-I0131",
+            "kind": "insight",
+            "statement": "Representation learning models without labels can be explained through latent-space geometry: aggregating inner products or similarities across latent dimensions enables attribution to inputs and training samples; deep multiview models can combine feature rules with SHAP to explain cross-view correlations. The meaning of an explanation depends on the representation space, similarity, and learning objective (Label-Free Explainability, COCOA, XDCCA).",
+            "paper_count": 4,
+            "score": 0.8625
+          },
+          {
+            "id": "post-hoc-attribution-I0310",
+            "kind": "insight",
+            "statement": "Shapley attribution for neural operators can be formulated in function space and transferred across resolutions through a grid-independent explainer while maintaining consistency with discrete Shapley values.",
+            "paper_count": 1,
+            "score": 0.8625
+          }
+        ]
+      },
+      {
+        "id": "mechanistic-interpretability",
+        "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "lines": [
+          "mechanistic-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 77,
+          "insights": 110,
+          "papers": 453,
+          "source_cards": 453
+        },
+        "name_en": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "score": 0.8842,
+        "matches": [
+          {
+            "id": "mechanistic-interpretability-I0055",
+            "kind": "insight",
+            "statement": "Saliency models can represent internal visual responses separately from their contributions to attention prediction and quantify the positive and negative effects of different semantics by semantic region.",
+            "paper_count": 2,
+            "score": 0.8464
+          },
+          {
+            "id": "mechanistic-interpretability-I0245",
+            "kind": "insight",
+            "statement": "Neural representations can encode both feature identity and feature integration relations; jointly trained SAE can capture nonlinear interaction patterns and provide interpretable computational accounts through interventions.",
+            "paper_count": 1,
+            "score": 0.8482
+          },
+          {
+            "id": "mechanistic-interpretability-P0190",
+            "kind": "problem",
+            "statement": "The formation and roles of abstract features during causal Transformer training are difficult to attribute because gradient pathways arising from different positions, pre-caching for future positions, and shared parameters are intertwined.",
+            "paper_count": 1,
+            "score": 0.8452
+          }
+        ]
+      },
+      {
+        "id": "counterfactual-recourse",
+        "name": "Counterfactual explanations and algorithmic recourse",
+        "lines": [
+          "counterfactual-recourse"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 44,
+          "insights": 42,
+          "papers": 211,
+          "source_cards": 211
+        },
+        "name_en": "Counterfactual explanations and algorithmic recourse",
+        "score": 0.8669,
+        "matches": [
+          {
+            "id": "counterfactual-recourse-P0093",
+            "kind": "problem",
+            "statement": "Feature-highlighting explanations of classification decisions struggle to identify features that truly support recourse because contributions to current predictions and modifiability are not equivalent to the ability to obtain target predictions after actions under joint constraints.",
+            "paper_count": 1,
+            "score": 0.867
+          },
+          {
+            "id": "counterfactual-recourse-I0003",
+            "kind": "insight",
+            "statement": "Multimodal counterfactual explanations for video classification should jointly select linguistic attributes and spatiotemporal regions that support the current class, oppose an alternative class, and correspond to visual evidence to improve discriminative power.",
+            "paper_count": 1,
+            "score": 0.8485
+          },
+          {
+            "id": "counterfactual-recourse-P0061",
+            "kind": "problem",
+            "statement": "Sample-based abductive explanations for inductive classifiers struggle to cover every individual while guaranteeing explanation correctness because finite samples cannot support guarantees over the entire space, while exhaustive enumeration of the feature space is prohibitive.",
+            "paper_count": 1,
+            "score": 0.8473
+          }
+        ]
+      },
+      {
+        "id": "human-visual-attention",
+        "name": "Human visual attention: saliency, scanpaths and gaze targets / driver state, attention and intent monitoring",
+        "lines": [
+          "human-visual-attention",
+          "driver-monitoring"
+        ],
+        "directions": [
+          "D2",
+          "D6"
+        ],
+        "counts": {
+          "problems": 54,
+          "insights": 62,
+          "papers": 167,
+          "source_cards": 167
+        },
+        "name_en": "Human visual attention: saliency, scanpaths and gaze targets / driver state, attention and intent monitoring",
+        "score": 0.7975,
+        "matches": [
+          {
+            "id": "human-visual-attention-P0065",
+            "kind": "problem",
+            "statement": "Saliency prediction struggles to characterize user-specific spatial attention distributions because observers exhibit stable differences in preferences, and population-aggregated supervision smooths out individual patterns and produces averaged results.",
+            "paper_count": 3,
+            "score": 0.841
+          },
+          {
+            "id": "human-visual-attention-I0069",
+            "kind": "insight",
+            "statement": "Chart saliency is shaped by users' information needs, and conditioning on question expressions can improve saliency prediction in information visualization.",
+            "paper_count": 1,
+            "score": 0.8605
+          },
+          {
+            "id": "human-visual-attention-I0079",
+            "kind": "insight",
+            "statement": "Scanpath prediction for static panoramic images can improve trajectory realism and accuracy by jointly modeling spherical spatial relationships, long-range fixation dependencies, and saliency-conditioned generation.",
+            "paper_count": 1,
+            "score": 0.842
+          }
+        ]
+      },
+      {
+        "id": "image-segmentation",
+        "name": "Image segmentation: salient/camouflaged object detection and semantic segmentation network design",
+        "lines": [
+          "image-segmentation"
+        ],
+        "directions": [
+          "D1"
+        ],
+        "counts": {
+          "problems": 91,
+          "insights": 96,
+          "papers": 582,
+          "source_cards": 582
+        },
+        "name_en": "Image segmentation: salient/camouflaged object detection and semantic segmentation network design",
+        "score": 0.784,
+        "matches": [
+          {
+            "id": "image-segmentation-P0042",
+            "kind": "problem",
+            "statement": "Human fixation saliency prediction struggles to obtain effective scene saliency representations and characterize overall distributions, individual differences, and reliability, as pixelwise supervision and population aggregation weaken attention distribution modeling.",
+            "paper_count": 5,
+            "score": 0.8541
+          },
+          {
+            "id": "image-segmentation-I0062",
+            "kind": "insight",
+            "statement": "In image saliency detection with limited data, separating generic feature learning from image-specific pixel classification can improve data efficiency and the accuracy of existing detectors.",
+            "paper_count": 2,
+            "score": 0.8607
+          },
+          {
+            "id": "image-segmentation-P0032",
+            "kind": "problem",
+            "statement": "Image saliency prediction struggles to obtain sufficient saliency representations, as manually predefined features and single-domain representations limit evidence coverage, omitting complementary information carried by pixel appearance and frequency spectra.",
+            "paper_count": 2,
+            "score": 0.8515
+          }
+        ]
+      },
+      {
+        "id": "concept-prototype-interpretability",
+        "name": "Concept- and prototype-based interpretability",
+        "lines": [
+          "concept-prototype-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 66,
+          "insights": 91,
+          "papers": 338,
+          "source_cards": 338
+        },
+        "name_en": "Concept- and prototype-based interpretability",
+        "score": 0.6949,
+        "matches": [
+          {
+            "id": "concept-prototype-interpretability-I0004",
+            "kind": "insight",
+            "statement": "Mapping the feature weights of a black-box ANN to a case-based reasoning system with a shared dataset enables retrieval of neighboring cases that match the basis of ANN predictions, providing case-based explanations of outputs.",
+            "paper_count": 3,
+            "score": 0.8405
+          },
+          {
+            "id": "concept-prototype-interpretability-P0103",
+            "kind": "problem",
+            "statement": "Multimodal fine-grained image classification lacks step-by-step reasoning data supported by intrinsic object attributes because static concept scores cannot express reasoning processes, while explanation annotations are costly and uneven in coverage.",
+            "paper_count": 1,
+            "score": 0.8533
+          },
+          {
+            "id": "concept-prototype-interpretability-I0147",
+            "kind": "insight",
+            "statement": "In evaluating explanations of vision-language models, perturbing vision or text alone can misjudge explanation importance because of cross-modal redundancy; separating joint interaction contributions from modality-independent contributions is necessary to assess whether explanations faithfully capture cross-modal synergy.",
+            "paper_count": 1,
+            "score": 0.8458
+          }
+        ]
+      }
+    ],
+    "page": {
+      "count": 8,
+      "limit": 8,
+      "method": "hybrid",
+      "model": "Xenova/multilingual-e5-small (onnx/model.onnx)"
+    }
+  },
+  "counterfactual explanations concept based interpretable models": {
+    "ok": true,
+    "data": [
+      {
+        "id": "counterfactual-recourse",
+        "name": "Counterfactual explanations and algorithmic recourse",
+        "lines": [
+          "counterfactual-recourse"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 44,
+          "insights": 42,
+          "papers": 211,
+          "source_cards": 211
+        },
+        "name_en": "Counterfactual explanations and algorithmic recourse",
+        "score": 1.0567,
+        "matches": [
+          {
+            "id": "counterfactual-recourse-I0004",
+            "kind": "insight",
+            "statement": "Counterfactuals for image classifiers must cross decision boundaries at the pixel or concept level while preserving visual semantics: generative and latent-variable methods constrain prediction flips, content preservation, and realism, while causal attribute interventions can also assess and mitigate attribute bias (StyLEx, DISC, C3LT, ImageCFGen).",
+            "paper_count": 31,
+            "score": 0.8732
+          },
+          {
+            "id": "counterfactual-recourse-I0068",
+            "kind": "insight",
+            "statement": "Disclosing recommendation counterfactuals may reveal historical interactions needed to change recommendations, enabling attackers to train surrogate models and construct interaction poisoning attacks on target-item rankings.",
+            "paper_count": 1,
+            "score": 0.8783
+          },
+          {
+            "id": "counterfactual-recourse-I0003",
+            "kind": "insight",
+            "statement": "Multimodal counterfactual explanations for video classification should jointly select linguistic attributes and spatiotemporal regions that support the current class, oppose an alternative class, and correspond to visual evidence to improve discriminative power.",
+            "paper_count": 1,
+            "score": 0.8727
+          }
+        ]
+      },
+      {
+        "id": "concept-prototype-interpretability",
+        "name": "Concept- and prototype-based interpretability",
+        "lines": [
+          "concept-prototype-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 66,
+          "insights": 91,
+          "papers": 338,
+          "source_cards": 338
+        },
+        "name_en": "Concept- and prototype-based interpretability",
+        "score": 1.0183,
+        "matches": [
+          {
+            "id": "concept-prototype-interpretability-I0033",
+            "kind": "insight",
+            "statement": "Evaluating concept explanations of text models requires counterfactual text pairs differing in a single concept as references: both human counterfactual review pairs and counterfactuals generated through structural causal models can test the accuracy of explainers' estimates of concept causal effects (CEBaB, LIBERTy).",
+            "paper_count": 3,
+            "score": 0.8918
+          },
+          {
+            "id": "concept-prototype-interpretability-I0110",
+            "kind": "insight",
+            "statement": "Jointly training concept counterfactual generation in CBM models can simultaneously support classification, scenario simulation, and counterfactual explanations, while strengthening the effect of concept interventions on class predictions.",
+            "paper_count": 1,
+            "score": 0.8963
+          },
+          {
+            "id": "concept-prototype-interpretability-I0155",
+            "kind": "insight",
+            "statement": "In chest X-ray vision-language model inference, counterfactual edits to anatomical concepts validate the causal roles of candidate regions, and decreases in the probabilities of original output tokens after occlusion identify visual evidence that actually influences answers.",
+            "paper_count": 1,
+            "score": 0.8852
+          }
+        ]
+      },
+      {
+        "id": "inherently-interpretable-models-and-policies",
+        "name": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+        "lines": [
+          "inherently-interpretable-models-and-policies"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 119,
+          "insights": 113,
+          "papers": 429,
+          "source_cards": 429
+        },
+        "name_en": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+        "score": 0.7698,
+        "matches": [
+          {
+            "id": "inherently-interpretable-models-and-policies-P0082",
+            "kind": "problem",
+            "statement": "Post-hoc and self-explanations for deep text models struggle to be simultaneously faithful, consistent, and low-cost: words, aspects, contexts, and their combinations jointly determine predictions, hidden representations mix these effects, predictive responses do not constrain explanations to change synchronously, and precise attribution requires evaluating many combinations or paths.",
+            "paper_count": 36,
+            "score": 0.8452
+          },
+          {
+            "id": "inherently-interpretable-models-and-policies-P0064",
+            "kind": "problem",
+            "statement": "Saliency maps and attention explanations in visual reinforcement learning struggle to demonstrate that they reveal the actual causes of decisions: pixel importance is not equivalent to the causal effects of semantic factors, machine saliency and human eye movements have different measurement meanings, and temporal attention in dynamic tasks is also difficult to align.",
+            "paper_count": 8,
+            "score": 0.792
+          },
+          {
+            "id": "inherently-interpretable-models-and-policies-I0228",
+            "kind": "insight",
+            "statement": "Concept-level explanations of robot policies can identify which human-understandable factors drive behavior and quantify uncertainty in the explanations themselves, thereby supporting both behavioral diagnosis and trustworthiness assessment.",
+            "paper_count": 1,
+            "score": 0.8683
+          }
+        ]
+      },
+      {
+        "id": "causal-structure-identification",
+        "name": "Identifiable learning of causal structure and latent causal variables",
+        "lines": [
+          "causal-structure-identification"
+        ],
+        "directions": [
+          "A7"
+        ],
+        "counts": {
+          "problems": 168,
+          "insights": 141,
+          "papers": 909,
+          "source_cards": 909
+        },
+        "name_en": "Identifiable learning of causal structure and latent causal variables",
+        "score": 0.673,
+        "matches": [
+          {
+            "id": "causal-structure-identification-P0255",
+            "kind": "problem",
+            "statement": "Counterfactual image generation struggles to obtain comparable and trustworthy quality evaluations because true counterfactuals are unobservable, and factor disentanglement does not guarantee correct interventions or factual preservation.",
+            "paper_count": 3,
+            "score": 0.8783
+          },
+          {
+            "id": "causal-structure-identification-I0298",
+            "kind": "insight",
+            "statement": "The counterfactual interpretability of concept prediction models depends on whether input features satisfy a graphical criterion; retaining the intervened variables and their non-descendant features enables consistent answers to specified counterfactuals while maximizing predictive expressiveness.",
+            "paper_count": 1,
+            "score": 0.9073
+          },
+          {
+            "id": "causal-structure-identification-I0124",
+            "kind": "insight",
+            "statement": "Generating and independently validating class-counterfactual images can expose subtle features used by black-box vision models as testable scientific hypotheses, but these hypotheses still require confirmation through subsequent experiments.",
+            "paper_count": 1,
+            "score": 0.8814
+          }
+        ]
+      },
+      {
+        "id": "faithful-rationalization",
+        "name": "Structured faithful rationales for self-explaining models",
+        "lines": [
+          "faithful-rationalization"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 14,
+          "insights": 41,
+          "papers": 170,
+          "source_cards": 170
+        },
+        "name_en": "Structured faithful rationales for self-explaining models",
+        "score": 0.651,
+        "matches": [
+          {
+            "id": "faithful-rationalization-P0010",
+            "kind": "problem",
+            "statement": "Extractive rationales for tasks such as text classification struggle to be faithful, complete, compact, and human-verifiable simultaneously; predictive correlations allow selectors to exploit label shortcuts, while internal model judgments do not correspond to inspectable text spans.",
+            "paper_count": 62,
+            "score": 0.822
+          },
+          {
+            "id": "faithful-rationalization-P0042",
+            "kind": "problem",
+            "statement": "Textual counterfactual explanations struggle to simultaneously ensure successful prediction flips, minimal edits, semantic naturalness, and faithful reflection of decision boundaries; limited editing and sampling cannot adequately characterize local class structure.",
+            "paper_count": 5,
+            "score": 0.8659
+          },
+          {
+            "id": "faithful-rationalization-I0049",
+            "kind": "insight",
+            "statement": "Textual counterfactual explanations for sentiment classification and NLI can jointly learn sparse rationale localization and counterfactual generation to improve edit naturalness, while also requiring quality conditions such as target-class proximity, local stability, sample connectivity, and robustness to semantic perturbations (CREST, SPECTRA).",
+            "paper_count": 2,
+            "score": 0.8569
+          }
+        ]
+      },
+      {
+        "id": "mechanistic-interpretability",
+        "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "lines": [
+          "mechanistic-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 77,
+          "insights": 110,
+          "papers": 453,
+          "source_cards": 453
+        },
+        "name_en": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "score": 0.6214,
+        "matches": [
+          {
+            "id": "mechanistic-interpretability-I0020",
+            "kind": "insight",
+            "statement": "Existing model representations can acquire interpretable perspectives through weakly supervised invertible transformations, auxiliary information constraints, or sparse concept bottlenecks, but this requires a tradeoff between preserving task capabilities and compressing uninterpretable factors.",
+            "paper_count": 4,
+            "score": 0.8613
+          },
+          {
+            "id": "mechanistic-interpretability-P0020",
+            "kind": "problem",
+            "statement": "Predictive evidence in video convolutional recurrent models is difficult to attribute comprehensively because it is distributed across spatial regions and cross-frame states; static explanations omit temporal dependencies, while comprehensive evaluation is costly.",
+            "paper_count": 1,
+            "score": 0.857
+          },
+          {
+            "id": "mechanistic-interpretability-I0188",
+            "kind": "insight",
+            "statement": "Internal representations of genomic language models can be decomposed by SAE into biological concept features; intermediate layers are generally more interpretable, but effectiveness depends on training data, context length, and annotation-based evaluation.",
+            "paper_count": 1,
+            "score": 0.8568
+          }
+        ]
+      },
+      {
+        "id": "interpretable-medical-diagnosis",
+        "name": "Interpretable and knowledge-guided imaging diagnosis",
+        "lines": [
+          "interpretable-medical-diagnosis"
+        ],
+        "directions": [
+          "J1"
+        ],
+        "counts": {
+          "problems": 5,
+          "insights": 3,
+          "papers": 46,
+          "source_cards": 46
+        },
+        "name_en": "Interpretable and knowledge-guided imaging diagnosis",
+        "score": 0.5495,
+        "matches": [
+          {
+            "id": "interpretable-medical-diagnosis-P0009",
+            "kind": "problem",
+            "statement": "Medical imaging diagnostic models struggle to obtain complete, stable, and faithful diagnostic evidence and verifiable clinical explanations: subtle and dispersed lesions, anatomical and individual differences, heterogeneity across centers, nonpathological cues, and cross-modal representation differences cause evidence to be omitted, confounded, or difficult to map to clinical semantics.",
+            "paper_count": 41,
+            "score": 0.8409
+          },
+          {
+            "id": "interpretable-medical-diagnosis-I0003",
+            "kind": "insight",
+            "statement": "Interpretability in medical imaging diagnosis can be enhanced through clinical semantic supervision, counterfactual lesion differences, or references to similar cases, depending respectively on knowledge quality, the separability of pathological changes, and case coverage; understandable evidence does not imply faithful explanations.",
+            "paper_count": 30,
+            "score": 0.8734
+          },
+          {
+            "id": "interpretable-medical-diagnosis-P0017",
+            "kind": "problem",
+            "statement": "Pretreatment imaging struggles to identify biomarkers that truly reflect individual treatment benefit, because baseline prognostic factors and treatment effect factors are confounded, and counterfactual outcomes for the same patient cannot be directly observed.",
+            "paper_count": 1,
+            "score": 0.832
+          }
+        ]
+      },
+      {
+        "id": "nli-artifacts",
+        "name": "Natural language inference and dataset artifacts",
+        "lines": [
+          "nli-artifacts"
+        ],
+        "directions": [
+          "C2"
+        ],
+        "counts": {
+          "problems": 80,
+          "insights": 77,
+          "papers": 226,
+          "source_cards": 226
+        },
+        "name_en": "Natural language inference and dataset artifacts",
+        "score": 0.5386,
+        "matches": [
+          {
+            "id": "nli-artifacts-I0094",
+            "kind": "insight",
+            "statement": "The downstream value of LLM-generated counterfactuals cannot be determined by model scale or the number of reasoning steps: task understanding, instruction following, entity preservation, and generation bias jointly affect rewriting effectiveness, retrieval of scenario experience can improve commonsense plausibility, and high generation quality does not imply debiasing gains (Triplet Prompt Generator, scenario memory retrieval).",
+            "paper_count": 2,
+            "score": 0.866
+          },
+          {
+            "id": "nli-artifacts-I0121",
+            "kind": "insight",
+            "statement": "In radiographic image diagnosis, counterfactual generation and causal alignment can explicitly characterize the causal chain of decisions and constrain the model to use evidence step by step, making the decision process more similar to that of radiologists, but this does not necessarily improve all diagnostic metrics.",
+            "paper_count": 1,
+            "score": 0.8679
+          },
+          {
+            "id": "nli-artifacts-I0125",
+            "kind": "insight",
+            "statement": "If a model readily generates valid counterfactuals for random inputs, this often indicates a risk of overfitting; imposing a margin constraint between instances and counterfactuals can turn this generatability diagnosis into a regularization signal.",
+            "paper_count": 1,
+            "score": 0.8677
+          }
+        ]
+      }
+    ],
+    "page": {
+      "count": 8,
+      "limit": 8,
+      "method": "hybrid",
+      "model": "Xenova/multilingual-e5-small (onnx/model.onnx)"
+    }
+  },
+  "names:interpret": {
+    "ok": true,
+    "data": [
+      {
+        "id": "attention-redesign",
+        "name": "Mathematical reinterpretation of attention and redesign of scoring functions, head structure and normalization",
+        "lines": [
+          "attention-redesign"
+        ],
+        "directions": [
+          "A4"
+        ],
+        "counts": {
+          "problems": 130,
+          "insights": 128,
+          "papers": 320,
+          "source_cards": 320
+        }
+      },
+      {
+        "id": "brain-model-alignment",
+        "name": "Alignment, reconstruction and interpretation of brain signals and pretrained model representations",
+        "lines": [
+          "brain-model-alignment"
+        ],
+        "directions": [
+          "J3"
+        ],
+        "counts": {
+          "problems": 151,
+          "insights": 140,
+          "papers": 393,
+          "source_cards": 393
+        }
+      },
+      {
+        "id": "concept-prototype-interpretability",
+        "name": "Concept- and prototype-based interpretability",
+        "lines": [
+          "concept-prototype-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 66,
+          "insights": 91,
+          "papers": 338,
+          "source_cards": 338
+        }
+      },
+      {
+        "id": "inherently-interpretable-models-and-policies",
+        "name": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+        "lines": [
+          "inherently-interpretable-models-and-policies"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 119,
+          "insights": 113,
+          "papers": 429,
+          "source_cards": 429
+        }
+      },
+      {
+        "id": "interpretable-medical-diagnosis",
+        "name": "Interpretable and knowledge-guided imaging diagnosis",
+        "lines": [
+          "interpretable-medical-diagnosis"
+        ],
+        "directions": [
+          "J1"
+        ],
+        "counts": {
+          "problems": 5,
+          "insights": 3,
+          "papers": 46,
+          "source_cards": 46
+        }
+      },
+      {
+        "id": "mechanistic-interpretability",
+        "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+        "lines": [
+          "mechanistic-interpretability"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 77,
+          "insights": 110,
+          "papers": 453,
+          "source_cards": 453
+        }
+      },
+      {
+        "id": "multimodal-interpretability",
+        "name": "Interpretability of internal mechanisms in multimodal models",
+        "lines": [
+          "multimodal-interpretability"
+        ],
+        "directions": [
+          "E2"
+        ],
+        "counts": {
+          "problems": 5,
+          "insights": 4,
+          "papers": 41,
+          "source_cards": 41
+        }
+      }
+    ],
+    "page": {
+      "count": 7,
+      "total": 7,
+      "limit": 100,
+      "has_more": false,
+      "next_offset": null
+    }
+  },
+  "names:explain": {
+    "ok": true,
+    "data": [
+      {
+        "id": "explainable-planning",
+        "name": "Explanation of agents and planning",
+        "lines": [
+          "explainable-planning"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 3,
+          "insights": 8,
+          "papers": 70,
+          "source_cards": 70
+        }
+      },
+      {
+        "id": "explainable-rec",
+        "name": "Explainable recommendation",
+        "lines": [
+          "explainable-rec"
+        ],
+        "directions": [
+          "H3"
+        ],
+        "counts": {
+          "problems": 17,
+          "insights": 20,
+          "papers": 112,
+          "source_cards": 111
+        }
+      },
+      {
+        "id": "faithful-rationalization",
+        "name": "Structured faithful rationales for self-explaining models",
+        "lines": [
+          "faithful-rationalization"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 14,
+          "insights": 41,
+          "papers": 170,
+          "source_cards": 170
+        }
+      },
+      {
+        "id": "human-ai-decision-reliance",
+        "name": "Human-AI collaborative decision making and appropriate reliance / human-centered explainable AI",
+        "lines": [
+          "human-ai-decision-reliance",
+          "human-centered-xai"
+        ],
+        "directions": [
+          "I4",
+          "I5"
+        ],
+        "counts": {
+          "problems": 32,
+          "insights": 108,
+          "papers": 358,
+          "source_cards": 356
+        }
+      }
+    ],
+    "page": {
+      "count": 4,
+      "total": 4,
+      "limit": 100,
+      "has_more": false,
+      "next_offset": null
+    }
+  },
+  "names:attribution": {
+    "ok": true,
+    "data": [
+      {
+        "id": "authorship-stylometry",
+        "name": "Writing style, authorship attribution and identity obfuscation",
+        "lines": [
+          "authorship-stylometry"
+        ],
+        "directions": [
+          "I1"
+        ],
+        "counts": {
+          "problems": 20,
+          "insights": 19,
+          "papers": 70,
+          "source_cards": 70
+        }
+      },
+      {
+        "id": "data-attribution",
+        "name": "Training data attribution and influence estimation / cooperative-game credit assignment: efficient computation of Shapley values",
+        "lines": [
+          "data-attribution",
+          "shapley-value-computation"
+        ],
+        "directions": [
+          "A10",
+          "I4"
+        ],
+        "counts": {
+          "problems": 63,
+          "insights": 52,
+          "papers": 183,
+          "source_cards": 183
+        }
+      },
+      {
+        "id": "multi-agent-coordination",
+        "name": "LLM multi-agent collaboration and failure attribution",
+        "lines": [
+          "multi-agent-coordination"
+        ],
+        "directions": [
+          "B4"
+        ],
+        "counts": {
+          "problems": 108,
+          "insights": 114,
+          "papers": 388,
+          "source_cards": 388
+        }
+      },
+      {
+        "id": "post-hoc-attribution",
+        "name": "Post-hoc attribution and tests of its faithfulness and robustness",
+        "lines": [
+          "post-hoc-attribution"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 142,
+          "insights": 126,
+          "papers": 902,
+          "source_cards": 902
+        }
+      },
+      {
+        "id": "style-translation-colorization",
+        "name": "Style transfer, image translation and colorization (including style representation and attribution)",
+        "lines": [
+          "style-translation-colorization"
+        ],
+        "directions": [
+          "D4"
+        ],
+        "counts": {
+          "problems": 125,
+          "insights": 92,
+          "papers": 848,
+          "source_cards": 848
+        }
+      }
+    ],
+    "page": {
+      "count": 5,
+      "total": 5,
+      "limit": 100,
+      "has_more": false,
+      "next_offset": null
+    }
+  },
+  "names:counterfactual": {
+    "ok": true,
+    "data": [
+      {
+        "id": "counterfactual-recourse",
+        "name": "Counterfactual explanations and algorithmic recourse",
+        "lines": [
+          "counterfactual-recourse"
+        ],
+        "directions": [
+          "I4"
+        ],
+        "counts": {
+          "problems": 44,
+          "insights": 42,
+          "papers": 211,
+          "source_cards": 211
+        }
+      }
+    ],
+    "page": {
+      "count": 1,
+      "total": 1,
+      "limit": 100,
+      "has_more": false,
+      "next_offset": null
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "domain_id": "multimodal-interpretability",
+  "domain": {
+    "id": "multimodal-interpretability",
+    "name": "Interpretability of internal mechanisms in multimodal models",
+    "lines": [
+      "multimodal-interpretability"
+    ],
+    "directions": [
+      "E2"
+    ],
+    "counts": {
+      "problems": 5,
+      "insights": 4,
+      "papers": 41,
+      "source_cards": 41
+    }
+  },
+  "counts": {
+    "insights": 4,
+    "problems": 5
+  },
+  "entries": 9,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/multimodal-interpretability/insights?limit=100",
+    "/api/v1/domains/multimodal-interpretability/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:56+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

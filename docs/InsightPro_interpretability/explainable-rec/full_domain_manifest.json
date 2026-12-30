@@ -1,0 +1,32 @@
+{
+  "domain_id": "explainable-rec",
+  "domain": {
+    "id": "explainable-rec",
+    "name": "Explainable recommendation",
+    "lines": [
+      "explainable-rec"
+    ],
+    "directions": [
+      "H3"
+    ],
+    "counts": {
+      "problems": 17,
+      "insights": 20,
+      "papers": 112,
+      "source_cards": 111
+    }
+  },
+  "counts": {
+    "insights": 20,
+    "problems": 17
+  },
+  "entries": 37,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/explainable-rec/insights?limit=100",
+    "/api/v1/domains/explainable-rec/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:02:02+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

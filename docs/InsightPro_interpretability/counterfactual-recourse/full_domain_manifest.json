@@ -1,0 +1,32 @@
+{
+  "domain_id": "counterfactual-recourse",
+  "domain": {
+    "id": "counterfactual-recourse",
+    "name": "Counterfactual explanations and algorithmic recourse",
+    "lines": [
+      "counterfactual-recourse"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 44,
+      "insights": 42,
+      "papers": 211,
+      "source_cards": 211
+    }
+  },
+  "counts": {
+    "insights": 42,
+    "problems": 44
+  },
+  "entries": 86,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/counterfactual-recourse/insights?limit=100",
+    "/api/v1/domains/counterfactual-recourse/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:50+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

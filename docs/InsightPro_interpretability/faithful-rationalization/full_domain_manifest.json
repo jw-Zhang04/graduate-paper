@@ -1,0 +1,32 @@
+{
+  "domain_id": "faithful-rationalization",
+  "domain": {
+    "id": "faithful-rationalization",
+    "name": "Structured faithful rationales for self-explaining models",
+    "lines": [
+      "faithful-rationalization"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 14,
+      "insights": 41,
+      "papers": 170,
+      "source_cards": 170
+    }
+  },
+  "counts": {
+    "insights": 41,
+    "problems": 14
+  },
+  "entries": 55,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/faithful-rationalization/insights?limit=100",
+    "/api/v1/domains/faithful-rationalization/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:51+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

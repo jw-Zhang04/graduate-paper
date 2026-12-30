@@ -1,0 +1,32 @@
+{
+  "domain_id": "concept-prototype-interpretability",
+  "domain": {
+    "id": "concept-prototype-interpretability",
+    "name": "Concept- and prototype-based interpretability",
+    "lines": [
+      "concept-prototype-interpretability"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 66,
+      "insights": 91,
+      "papers": 338,
+      "source_cards": 338
+    }
+  },
+  "counts": {
+    "insights": 91,
+    "problems": 66
+  },
+  "entries": 157,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/concept-prototype-interpretability/insights?limit=100",
+    "/api/v1/domains/concept-prototype-interpretability/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:36+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

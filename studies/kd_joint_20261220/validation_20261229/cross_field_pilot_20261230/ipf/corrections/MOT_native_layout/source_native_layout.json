@@ -1,0 +1,22 @@
+{
+  "source_training_windows": 10529,
+  "source_evaluation_windows": 8072,
+  "source_people": 18,
+  "raw_shape": [
+    10529,
+    100,
+    6
+  ],
+  "raw_byte_strides": [
+    2400,
+    4,
+    400
+  ],
+  "raw_accel_storage_equal_to_separate_native_three_axis": true,
+  "query_exactly_matches_native_three_axis_path": true,
+  "maxabs_training_tensor_delta": 9.5367431640625e-07,
+  "frac_training_tensor_elements_changed": 0.17955013138316395,
+  "meanabs_training_tensor_delta": 1.3184061842252959e-08,
+  "endorsed": "(raw, without ascontiguousarray) -> original ce.worker_args",
+  "no_held_h0_data": true
+}

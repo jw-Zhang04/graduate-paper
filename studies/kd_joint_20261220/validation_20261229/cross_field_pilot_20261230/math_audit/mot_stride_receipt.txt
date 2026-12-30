@@ -1,0 +1,9 @@
+layout raw (10529, 100, 6) (2400, 4, 400) C False F False acc view (2400, 4, 400)
+normalized native w/o contig vs pilot contig: 9.536743e-07 567145 3158700 1993
+query exact: True raw 3 vs 6 exact
+pair (1, 2) train native norm vs pilot 9.5367431640625e-07
+schedule same True True view err 9.5367431640625e-07
+pair (1, 3) train native norm vs pilot 9.5367431640625e-07
+schedule same True True view err 7.152557373046875e-07
+pair (2, 3) train native norm vs pilot 9.5367431640625e-07
+schedule same True True view err 9.5367431640625e-07

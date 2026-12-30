@@ -1,0 +1,16 @@
+AICOS 1 train 1004/10 val 803/6 pi=0.167245,0.165900,0.166785,0.165825,0.167190,0.167055 rawPiErr=0.0797
+AICOS 2 train 1266/11 val 514/5 pi=0.167393,0.165673,0.166535,0.166034,0.167204,0.167162 rawPiErr=0.0814
+AICOS 3 train 1290/11 val 490/5 pi=0.167383,0.165900,0.166651,0.166070,0.166981,0.167014 rawPiErr=0.0660
+KU 1 train 1751/8 val 947/5 pi=0.166104,0.166114,0.167410,0.165691,0.167398,0.167283 rawPiErr=0.0900
+KU 2 train 1946/9 val 752/4 pi=0.166098,0.166346,0.167356,0.165671,0.167228,0.167301 rawPiErr=0.0808
+KU 3 train 1699/9 val 999/4 pi=0.166312,0.166554,0.167313,0.165770,0.166966,0.167085 rawPiErr=0.0857
+MOT 1 train 6954/12 val 2691/6 pi=0.165416,0.166133,0.167517,0.166102,0.167289,0.167542 rawPiErr=0.0795
+MOT 2 train 7055/12 val 2696/6 pi=0.165725,0.166424,0.167648,0.165525,0.167172,0.167505 rawPiErr=0.0895
+MOT 3 train 7049/12 val 2685/6 pi=0.165378,0.166216,0.167591,0.165700,0.167396,0.167719 rawPiErr=0.0862
+WISDM 1 train 10677/24 val 5352/12 pi=0.200316,0.200127,0.199997,0.199554,0.200005 rawPiErr=0.0002
+WISDM 2 train 10677/24 val 5352/12 pi=0.199962,0.200126,0.200005,0.200110,0.199797 rawPiErr=0.0002
+WISDM 3 train 10680/24 val 5350/12 pi=0.200122,0.199705,0.200035,0.200200,0.199939 rawPiErr=0.0000
+synthetic-from-actual-pi: 48 R checks max float32-derived row-cell err 1.7e-08; E 24/24 feasible, max err 2.6e-08; original-anchor expander max abs 9.3e-10
+archived MOT actual 16 E tables: R abs 6.7390537594747e-14 E abs 6.027400800689975e-13
+K5 uniform three-axis zero-slope vs concentrated target: [{'loss': 'E33', 'status': 'infeasible within bracket'}, {'loss': 'E36', 'status': 'infeasible within bracket'}]
+Original adapter input-validation limit: deliberately invalid expanded q yields sum: 0.9600000000000001 but original adapter returns R33; add finite/simplex guards.

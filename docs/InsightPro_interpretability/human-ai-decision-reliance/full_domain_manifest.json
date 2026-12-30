@@ -1,0 +1,35 @@
+{
+  "domain_id": "human-ai-decision-reliance",
+  "domain": {
+    "id": "human-ai-decision-reliance",
+    "name": "Human-AI collaborative decision making and appropriate reliance / human-centered explainable AI",
+    "lines": [
+      "human-ai-decision-reliance",
+      "human-centered-xai"
+    ],
+    "directions": [
+      "I4",
+      "I5"
+    ],
+    "counts": {
+      "problems": 32,
+      "insights": 108,
+      "papers": 358,
+      "source_cards": 356
+    }
+  },
+  "counts": {
+    "insights": 108,
+    "problems": 32
+  },
+  "entries": 140,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/human-ai-decision-reliance/insights?limit=100",
+    "/api/v1/domains/human-ai-decision-reliance/insights?after=human-ai-decision-reliance-I0230&limit=100",
+    "/api/v1/domains/human-ai-decision-reliance/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:56+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

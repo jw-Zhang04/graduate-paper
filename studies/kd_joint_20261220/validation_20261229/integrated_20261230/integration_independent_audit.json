@@ -1,0 +1,342 @@
+{
+  "audit_name": "Independent row-level integration and pairing audit",
+  "status": "PASS",
+  "version": 1,
+  "scope": "Independent read of the three native scoring directories and the 10 merged CSVs. No import or execution of the integrator, no training, no reading per-window predictions, no scientific conclusions. All hashes below are SHA-256 file-integrity digests.",
+  "snapshot": {
+    "manifest_sha256": "db4f68c52ae25fa26d4e22438ea865155ff4769802f6b7876325e7c7b4023d36",
+    "generator_sha256": "75681dfd2b8a6b2ab681b7c73d2dd9b2b468d2ed80a336c83f9eccbca90bca59",
+    "native_scoring_csv_files_hashed": 30,
+    "in_place_index_files_hashed": 7,
+    "frozen_inputs_hashed": 7,
+    "audit_and_pooled_aggregate_metadata_files_hashed": 6,
+    "integrated_csv_files_hashed": 10,
+    "all_declared_files_bytes_and_sha256_match": true,
+    "stage_snapshot_composite_sha256_recomputed": 3
+  },
+  "tables": {
+    "scores_person_seed": {
+      "rows": 55296,
+      "by_stage": {
+        "fixed": 28416,
+        "performance": 14784,
+        "neural": 12096
+      },
+      "original_csv_field_strings_exact": 818496,
+      "extra_contexts_or_structural_blanks_checked": 785088,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 40512,
+        "rank_raw_plus_raw_and_source_T_probabilities": 14784
+      },
+      "output_sha256": "47b8a60276a364d5165d2f7b2a7ab503aea5495f6e607d0849708a964c0148f6",
+      "three_source_hashes_sha256": {
+        "fixed": "33cd99276499ae5a1d90746608d73f67d7321c08169052633b0093bc975093da",
+        "performance": "c494002579798277fc285c6a956253513da2f1cda5f5dd00617bd1d869d7e1a1",
+        "neural": "a1ae705a34948cf72fe008dd753799fc288d2612cceb2c535b4808dc14b40944"
+      }
+    },
+    "scores_person": {
+      "rows": 9664,
+      "by_stage": {
+        "fixed": 5184,
+        "performance": 2464,
+        "neural": 2016
+      },
+      "original_csv_field_strings_exact": 162016,
+      "extra_contexts_or_structural_blanks_checked": 137568,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 7200,
+        "rank_raw_plus_raw_and_source_T_probabilities": 2464
+      },
+      "output_sha256": "0edaa4d9a4c5f9d23a3f7fd182486a509e21aa7ded67e610db888d252555f3ab",
+      "three_source_hashes_sha256": {
+        "fixed": "d97f8f3812e2f1f9678d5bb9ec9f5da79a5968dcae894ec1648db062740c8132",
+        "performance": "a845cc1d78b8076236f9a6da2b36c9bd322474e6d29fe26ac018ef1e9c8458b6",
+        "neural": "72b9e06c9618af07aac114edcddd7cb72b4fa66acfc3c6dd1684cadedb8bc321"
+      }
+    },
+    "levels": {
+      "rows": 486,
+      "by_stage": {
+        "fixed": 232,
+        "performance": 110,
+        "neural": 144
+      },
+      "original_csv_field_strings_exact": 7620,
+      "extra_contexts_or_structural_blanks_checked": 6960,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 376,
+        "rank_raw_plus_raw_and_source_T_probabilities": 110
+      },
+      "output_sha256": "2650a77753f48406c3093d333da78ed6353cb00ab94761d772ac6247bedb16e3",
+      "three_source_hashes_sha256": {
+        "fixed": "a597c9a50ddd7c0b24d9f403f7fcac9309b79041d2b4566634937834d41d81f4",
+        "performance": "1a8d2675e03ea14bf4d0ae15a1be421a12be8861e49284ea6985219741b8a5da",
+        "neural": "775a83af611cc033007921e347f6842ab70e5d852888ac0d18a3fec9bad15706"
+      }
+    },
+    "levels_by_seed": {
+      "rows": 2916,
+      "by_stage": {
+        "fixed": 1392,
+        "performance": 660,
+        "neural": 864
+      },
+      "original_csv_field_strings_exact": 34056,
+      "extra_contexts_or_structural_blanks_checked": 41760,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 2256,
+        "rank_raw_plus_raw_and_source_T_probabilities": 660
+      },
+      "output_sha256": "7a94cf48acee2b9577821b4e24305e757637d77c9c2dfecf227d945d10cdad81",
+      "three_source_hashes_sha256": {
+        "fixed": "2838682d0e0ad148d528a1d407b91d6477c7d0bd860d8481905592c2e53a3820",
+        "performance": "9e87b3b444a1a2a02e2d8322b25773796024f05f66e666908e5569dceaf11fb0",
+        "neural": "4a9b1da95735c3535199f2259a08a7afbc62d654db83507e5e22dc415399b1e8"
+      }
+    },
+    "contrasts": {
+      "rows": 9360,
+      "by_stage": {
+        "fixed": 2160,
+        "performance": 5040,
+        "neural": 2160
+      },
+      "original_csv_field_strings_exact": 102960,
+      "extra_contexts_or_structural_blanks_checked": 140400,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "argmax_or_rank_raw": 3840,
+        "raw_probabilities": 3840,
+        "source_student_T": 1680
+      },
+      "output_sha256": "0b1ecf131513e7808d4d2b8279892d1796181c0b703da332763c324038ac36c5",
+      "three_source_hashes_sha256": {
+        "fixed": "583dbbe7fc18286cc2dc20cd40ea018fcf67ef9fd728e070551442f197c84f74",
+        "performance": "1d8575a9fd5e8de64717939e75484bbe395d75ecfea22a4113dfabdc399f8c98",
+        "neural": "cd6b06c79759fb2c57004ce3ecc0e019cabbc250053f5dcbdcbd905a87132b05"
+      }
+    },
+    "contrast_by_seed": {
+      "rows": 7680,
+      "by_stage": {
+        "fixed": 2160,
+        "performance": 3360,
+        "neural": 2160
+      },
+      "original_csv_field_strings_exact": 94560,
+      "extra_contexts_or_structural_blanks_checked": 105120,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 4320,
+        "rank_raw_plus_raw_and_source_T_probabilities": 3360
+      },
+      "output_sha256": "4b6de97372fa89b711159b48b9d4c5bec292734fd80d5cfbc51f967b8c1cfaf4",
+      "three_source_hashes_sha256": {
+        "fixed": "82bcad022e7c3094778ae108b8fd7c6a38e9721ef94faeab72b6355fac2b1174",
+        "performance": "a0058a9cbc82783a4b782db2e5a8abbb02e7528de00858c9661c871d8cea2404",
+        "neural": "cbbdd9d5f7f06bf16a8c6fde4e5de0d1d5e32129323ae8ff57d4d5539c7cf778"
+      }
+    },
+    "pooled_confusion_F1_by_seed": {
+      "rows": 2916,
+      "by_stage": {
+        "fixed": 1392,
+        "performance": 660,
+        "neural": 864
+      },
+      "original_csv_field_strings_exact": 17496,
+      "extra_contexts_or_structural_blanks_checked": 34992,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "argmax_raw_only": 2916
+      },
+      "output_sha256": "444c517bc88826b0e8d007caea1ade3f373341f19eb7aef6b69914117c7a1597",
+      "three_source_hashes_sha256": {
+        "fixed": "0c90dcb995c8398846834dd9bffd442a595e8445a9d6595f31504226b99e1671",
+        "performance": "1b15e3c8370c4148d5ddb5d209980d518bf7667ace37671243de371e651309e0",
+        "neural": "c22f9393fb35bc07a77ae583a838655de3b6b81c935d2a3779f9d46e7a0e80d2"
+      }
+    },
+    "pooled_confusion_F1_contrasts": {
+      "rows": 1280,
+      "by_stage": {
+        "fixed": 360,
+        "performance": 560,
+        "neural": 360
+      },
+      "original_csv_field_strings_exact": 6400,
+      "extra_contexts_or_structural_blanks_checked": 15360,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "argmax_raw_only": 1280
+      },
+      "output_sha256": "1edbbb26aa1635c5555ea456a7348047ff4463ef59e77f954fa7cc0a307eda40",
+      "three_source_hashes_sha256": {
+        "fixed": "8519291e45d68e8a25aaa65560613ea522c2fb1c0e85064378adde47512dc2f2",
+        "performance": "893b8b8d60b0a8da58fc005fcacb5c46975b763ff0766cf987db7bea9cc58189",
+        "neural": "2a530bae10bfaf0e81d6a443eddac43576c17f6df2382027d6bcd924382da975"
+      }
+    },
+    "omit_one_person": {
+      "rows": 25648,
+      "by_stage": {
+        "fixed": 8064,
+        "performance": 12544,
+        "neural": 5040
+      },
+      "original_csv_field_strings_exact": 319760,
+      "extra_contexts_or_structural_blanks_checked": 347088,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 13104,
+        "rank_raw_plus_raw_and_source_T_probabilities": 12544
+      },
+      "output_sha256": "70cdf93f72ef253447992bbf45dc89dcd48b8b0cf43485d13b5276014c31eac6",
+      "three_source_hashes_sha256": {
+        "fixed": "cfcf8611c26f167817fd3d63193f1a183827ab7f4d53d80b6c96262c4498a099",
+        "performance": "ece89548617f17fdab54d2e52531ec2eea426b32d9abb97e7469b1052325a27d",
+        "neural": "1ab2df2b56e153c69e0f309830d10684d6d1d3e042797dcb746f5c0482231d84"
+      }
+    },
+    "omit_one_library": {
+      "rows": 976,
+      "by_stage": {
+        "fixed": 288,
+        "performance": 448,
+        "neural": 240
+      },
+      "original_csv_field_strings_exact": 11104,
+      "extra_contexts_or_structural_blanks_checked": 13296,
+      "duplicate_scientific_keys": 0,
+      "duplicate_source_line_ids": 0,
+      "metric_modes_checked": {
+        "rank_raw_plus_raw_probabilities": 528,
+        "rank_raw_plus_raw_and_source_T_probabilities": 448
+      },
+      "output_sha256": "d363887b49c755f5a93355008f3d254cade1bd8646682aac32a04222bd702d9b",
+      "three_source_hashes_sha256": {
+        "fixed": "48d5708de1c159dba80de5023381403b40fcd92923e08000143227f4b9c06ff2",
+        "performance": "b2be3d1074991e016dee21d99a57d178352a0ab9c0f6377699c1e1dcad69f2be",
+        "neural": "851f2d2add6177ea73d4017d86a841d593fee8ba45ab2b9fb7f8ed6f94f75c93"
+      }
+    }
+  },
+  "indices": {
+    "index_row_counts": {
+      "runs/analysis/fixed/input_manifest.csv": 384,
+      "runs/analysis/performance_review/input_manifest.csv": 192,
+      "runs/analysis/neural/input_manifest.csv": 192,
+      "runs/analysis/fixed/rotations.csv": 120,
+      "runs/analysis/performance_review/selected_source_audit.csv": 352,
+      "runs/analysis/performance_review/source_temperatures.csv": 352,
+      "runs/analysis/performance_review/source_provenance.csv.gz": 3168
+    },
+    "source_locks": 352,
+    "locked_source_temperature_keys": 352,
+    "selected_traces_linked_to_native": 3168,
+    "traces_per_lock": 9,
+    "source_inner_folds_and_seeds_per_lock": [
+      3,
+      3
+    ],
+    "outer_fold_excluded_in_every_source_index": true,
+    "indexed_supplied_file_and_logit_hash_strings": "All 3168 source text fields coincide with the frozen index; logit digest syntax checked, logits not opened.",
+    "frozen_matrix_rows": 768,
+    "outer_shard_coverage": {
+      "fixed": {
+        "outer_shards": 384,
+        "outer_arm_shards": 4128,
+        "people": 112,
+        "windows": 38267,
+        "libraries": [
+          "AICOS",
+          "KU",
+          "MOT",
+          "WISDM"
+        ],
+        "source_oof_student_T": false
+      },
+      "performance": {
+        "outer_shards": 192,
+        "outer_arm_shards": 2112,
+        "people": 112,
+        "windows": 38267,
+        "libraries": [
+          "AICOS",
+          "KU",
+          "MOT",
+          "WISDM"
+        ],
+        "source_oof_student_T": true
+      },
+      "neural": {
+        "outer_shards": 192,
+        "outer_arm_shards": 2304,
+        "people": 42,
+        "windows": 14393,
+        "libraries": [
+          "KU",
+          "MOT"
+        ],
+        "source_oof_student_T": false
+      }
+    },
+    "selected_outer_arm_reuse": 594
+  },
+  "row_verification": {
+    "merged_rows_all_10_grains": 116222,
+    "original_cell_strings_equal_without_rounding": 1574468,
+    "added_metadata_and_required_blanks_checked": 1627632,
+    "raw_probability_cells_or_corresponding_contrast_intervals_checked": 319518,
+    "student_source_temperature_probability_cells_or_corresponding_contrast_intervals_checked": 108150,
+    "unambiguous_selected_person_rows_with_lock_strength_steps_temperature": 17248,
+    "pk_and_source_line_duplicates": 0,
+    "cohort_fold_window_and_arm_matrix_checks": 5040
+  },
+  "independent_numeric_cross_checks": {
+    "published_scoring_tables_only": true,
+    "max_allowed_absolute_roundoff": 1e-08,
+    "person_seed_coverage": 55296,
+    "actual_six_seed_person_groups": 9216,
+    "derived_RotMean_person_groups": 448,
+    "person_means_recovered_from_six_seeds": 9664,
+    "person_downside_and_below_CE_checked": 9664,
+    "below_CE_rounding_borderline_rows": 0,
+    "library_or_equal_library_by_seed_levels": 2916,
+    "paired_by_seed_contrasts": 7680,
+    "paired_person_mean_contrasts_metric_rows": 9360,
+    "paired_person_sign_counts_checked_within_original_csv_roundoff": 9360,
+    "sign_count_rows_with_any_person_inside_2.1e-10_threshold_rounding_band": 0,
+    "pooled_confusion_contrasts_rechecked_from_native_pooled_levels_not_person_F1": 1280,
+    "intervals": "Both native endpoints matched exactly in the merged tables; endpoint order checked on every contrast, no repeat of 12000 bootstrap or access to window predictions."
+  },
+  "verify_command": "python -B integrated_20261230/integrate_tables.py verify",
+  "verify_read_only_static_review": {
+    "read_only": true,
+    "evidence": "Reviewed main, manifest, preflight, check_index, lookup, meta, helpers; verify selects independent readback branch of meta, never enters build writer, reads manifest bytes and returns before build temp dir/rename. Use -B to prevent bytecode writes. Separate build checks existing destination and exclusively creates output files; original tables are never targets.",
+    "audit_method": "This audit does not invoke or import that generator."
+  },
+  "limitations": [
+    "This is a claim about lossless consolidation and same-block pairing, not a new interpretation or external validation.",
+    "The same 112 people recur in fixed and performance; neural is their 42-person KU+MOT subset. Do not add counts across stages, widths, seeds, folds or windows. Equal-library All in neural and tree stages has a different denominator.",
+    "Fixed schedules cannot be pooled with independent selected budgets; 594 stage-3 arm-shards reuse fixed fits. Teacher-family column names an experiment, not a teacher in CE/LS.",
+    "Source-temperature student probabilities only apply to performance; absent values in other stages are unknown, not zero. Neural teacher target temperatures are distinct.",
+    "Stage 2 has no independent per-window IDs; within-person/class reordering is not ruled out. No individual logits/files were opened. Cohort, arm, opposing source/held folds and file indexes were checked, not raw sensor windows, re-fitting temperatures or model training.",
+    "Intervals and sensitivity tables were matched lexeme-for-lexeme to frozen native sources; no fresh bootstrap and no multiplicity, equivalence or superiority claim. File hashes are checks of byte identity, not proof of unrecorded provenance."
+  ],
+  "verified_at_utc": "2026-12-29T15:41:07.013163+00:00"
+}

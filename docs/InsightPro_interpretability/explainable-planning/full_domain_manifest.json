@@ -1,0 +1,32 @@
+{
+  "domain_id": "explainable-planning",
+  "domain": {
+    "id": "explainable-planning",
+    "name": "Explanation of agents and planning",
+    "lines": [
+      "explainable-planning"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 3,
+      "insights": 8,
+      "papers": 70,
+      "source_cards": 70
+    }
+  },
+  "counts": {
+    "insights": 8,
+    "problems": 3
+  },
+  "entries": 11,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/explainable-planning/insights?limit=100",
+    "/api/v1/domains/explainable-planning/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:02:01+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

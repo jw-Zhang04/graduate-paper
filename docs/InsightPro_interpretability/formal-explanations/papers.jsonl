@@ -1,0 +1,70 @@
+{"title": "Provably efficient, succinct, and precise explanations", "arxiv": "2111.01576", "year": 2021, "id": "171792", "paper_id": 171792, "venue": "NeurIPS", "source_card_available": true}
+{"title": "Foundations of Symbolic Languages for Model Interpretability", "arxiv": "2110.02376", "year": 2021, "id": "172217", "paper_id": 172217, "venue": "NeurIPS", "source_card_available": true}
+{"title": "Consistent Sufficient Explanations and Minimal Local Rules for explaining the decision of any classifier or regressor", "arxiv": "2111.04658", "year": 2022, "id": "181620", "paper_id": 181620, "venue": "NeurIPS", "source_card_available": true}
+{"title": "On Computing Probabilistic Explanations for Decision Trees", "arxiv": "2207.12213", "year": 2022, "id": "183117", "paper_id": 183117, "venue": "NeurIPS", "source_card_available": true}
+{"title": "Additive Models Explained: A Computational Complexity Approach", "arxiv": "2510.21292", "year": 2025, "id": "186733", "paper_id": 186733, "venue": "NeurIPS", "source_card_available": true}
+{"title": "Model Interpretability through the lens of Computational Complexity", "arxiv": "2010.12265", "year": 2020, "id": "193330", "paper_id": 193330, "venue": "NeurIPS", "source_card_available": true}
+{"title": "VeriX: Towards Verified Explainability of Deep Neural Networks", "arxiv": "2212.01051", "year": 2023, "id": "194906", "paper_id": 194906, "venue": "NeurIPS", "source_card_available": true}
+{"title": "Provable Explanations for Any-Order Neural Additive Models", "arxiv": null, "year": 2026, "id": "199134", "paper_id": 199134, "venue": "NeurIPS", "source_card_available": true}
+{"title": "DD-CAM: Minimal Sufficient Explanations for Vision Models Using Delta Debugging", "arxiv": "2602.19274", "year": 2026, "id": "205873", "paper_id": 205873, "venue": "NeurIPS", "source_card_available": true}
+{"title": "What made you do this? Understanding black-box decisions with sufficient input subsets", "arxiv": "1810.03805", "year": 2019, "id": "211591", "paper_id": 211591, "venue": "AISTATS", "source_card_available": true}
+{"title": "Interpretability Guarantees with Merlin-Arthur Classifiers", "arxiv": "2206.00759", "year": 2024, "id": "212269", "paper_id": 212269, "venue": "AISTATS", "source_card_available": true}
+{"title": "Computing Abductive Explanations for Boosted Trees", "arxiv": null, "year": 2023, "id": "214949", "paper_id": 214949, "venue": "AISTATS", "source_card_available": true}
+{"title": "The Computational Complexity of Circuit Discovery for Inner Interpretability", "arxiv": "2410.08025", "year": 2025, "id": "247887", "paper_id": 247887, "venue": "ICLR", "source_card_available": true}
+{"title": "Explain Yourself, Briefly! Self-Explaining Neural Networks with Concise Sufficient Reasons", "arxiv": "2502.03391", "year": 2025, "id": "250045", "paper_id": 250045, "venue": "ICLR", "source_card_available": true}
+{"title": "Bort: Towards Explainable Neural Networks with Bounded Orthogonal Constraint", "arxiv": "2212.09062", "year": 2023, "id": "253271", "paper_id": 253271, "venue": "ICLR", "source_card_available": true}
+{"title": "FAME: Formal Abstract Minimal Explanation for Neural Networks", "arxiv": "2603.10661", "year": 2026, "id": "254456", "paper_id": 254456, "venue": "ICLR", "source_card_available": true}
+{"title": "Unifying Formal Explanations: A Complexity-Theoretic Perspective", "arxiv": "2602.18160", "year": 2026, "id": "254557", "paper_id": 254557, "venue": "ICLR", "source_card_available": true}
+{"title": "Provably Explaining Neural Additive Models", "arxiv": "2602.17530", "year": 2026, "id": "258690", "paper_id": 258690, "venue": "ICLR", "source_card_available": true}
+{"title": "On the Computational Intelligibility of Boolean Classifiers", "arxiv": "2104.06172", "year": 2021, "id": "311192", "paper_id": 311192, "venue": "KR", "source_card_available": true}
+{"title": "On Efficiently Explaining Graph-Based Classifiers", "arxiv": "2106.01350", "year": 2021, "id": "311218", "paper_id": 311218, "venue": "KR", "source_card_available": true}
+{"title": "A Uniform Language to Explain Decision Trees", "arxiv": "2310.11636", "year": 2024, "id": "311354", "paper_id": 311354, "venue": "KR", "source_card_available": true}
+{"title": "Distance-Restricted Explanations: Theoretical Underpinnings & Efficient Implementation", "arxiv": "2405.08297", "year": 2024, "id": "311393", "paper_id": 311393, "venue": "KR", "source_card_available": true}
+{"title": "Explaining Decisions in ML Models: A Parameterized Complexity Analysis", "arxiv": "2407.15780", "year": 2024, "id": "311401", "paper_id": 311401, "venue": "KR", "source_card_available": true}
+{"title": "Faithful Approaches to Rule Learning", "arxiv": null, "year": 2022, "id": "311489", "paper_id": 311489, "venue": "KR", "source_card_available": true}
+{"title": "Categorical Explaining Functors: Ensuring Coherence in Logical Explanations", "arxiv": null, "year": 2025, "id": "311695", "paper_id": 311695, "venue": "KR", "source_card_available": true}
+{"title": "On Tractable XAI Queries based on Compiled Representations", "arxiv": null, "year": 2020, "id": "311836", "paper_id": 311836, "venue": "KR", "source_card_available": true}
+{"title": "On Tractable Representations of Binary Neural Networks", "arxiv": "2004.02082", "year": 2020, "id": "311841", "paper_id": 311841, "venue": "KR", "source_card_available": true}
+{"title": "Tractable Explaining of Multivariate Decision Trees", "arxiv": null, "year": 2023, "id": "311857", "paper_id": 311857, "venue": "KR", "source_card_available": true}
+{"title": "Explaining Classification Through Global Sufficient Reasons and its Complexity", "arxiv": null, "year": 2026, "id": "312006", "paper_id": 312006, "venue": "KR", "source_card_available": true}
+{"title": "Precise and Efficient Model-Agnostic Explanations", "arxiv": null, "year": 2026, "id": "312015", "paper_id": 312015, "venue": "KR", "source_card_available": true}
+{"title": "Model-Agnostic Explanations by Consensus", "arxiv": null, "year": 2026, "id": "312022", "paper_id": 312022, "venue": "KR", "source_card_available": true}
+{"title": "Local explanations via necessity and sufficiency: unifying theory and practice", "arxiv": "2103.14651", "year": 2021, "id": "355165", "paper_id": 355165, "venue": "UAI", "source_card_available": true}
+{"title": "Using Submodular Optimization to Approximate Minimum-Size Abductive Path Explanations for Tree-Based Models", "arxiv": null, "year": 2025, "id": "356613", "paper_id": 356613, "venue": "UAI", "source_card_available": true}
+{"title": "Probabilistic Explanations for Regression Models", "arxiv": null, "year": 2025, "id": "356696", "paper_id": 356696, "venue": "UAI", "source_card_available": true}
+{"title": "Pareto-Optimal Probabilistic Explanations: Balancing Cognitive Constraints and User Preferences", "arxiv": null, "year": 2026, "id": "357450", "paper_id": 357450, "venue": "UAI", "source_card_available": true}
+{"title": "On Explaining Random Forests with SAT", "arxiv": "2105.10278", "year": 2021, "id": "36041", "paper_id": 36041, "venue": "IJCAI", "source_card_available": true}
+{"title": "On Guaranteed Optimal Robust Explanations for NLP Models", "arxiv": "2105.03640", "year": 2021, "id": "36051", "paper_id": 36051, "venue": "IJCAI", "source_card_available": true}
+{"title": "On the Computation of Example-Based Abductive Explanations for Random Forests", "arxiv": null, "year": 2024, "id": "38559", "paper_id": 38559, "venue": "IJCAI", "source_card_available": true}
+{"title": "Deriving Provably Correct Explanations for Decision Trees: The Impact of Domain Theories", "arxiv": null, "year": 2024, "id": "38560", "paper_id": 38560, "venue": "IJCAI", "source_card_available": true}
+{"title": "PyXAI: An XAI Library for Tree-Based Models", "arxiv": null, "year": 2024, "id": "39141", "paper_id": 39141, "venue": "IJCAI", "source_card_available": true}
+{"title": "On Preferred Abductive Explanations for Decision Trees and Random Forests", "arxiv": null, "year": 2022, "id": "39291", "paper_id": 39291, "venue": "IJCAI", "source_card_available": true}
+{"title": "On Quantifying Literals in Boolean Logic and its Applications to Explainable AI (Extended Abstract)", "arxiv": "2108.09876", "year": 2022, "id": "39996", "paper_id": 39996, "venue": "IJCAI", "source_card_available": true}
+{"title": "Practical TBox Abduction Based on Justification Patterns", "arxiv": null, "year": 2017, "id": "407795", "paper_id": 407795, "venue": "AAAI", "source_card_available": true}
+{"title": "Abduction-Based Explanations for Machine Learning Models", "arxiv": "1811.10656", "year": 2019, "id": "408456", "paper_id": 408456, "venue": "AAAI", "source_card_available": true}
+{"title": "Inverse Abstraction of Neural Networks Using Symbolic Interpolation", "arxiv": null, "year": 2019, "id": "408946", "paper_id": 408946, "venue": "AAAI", "source_card_available": true}
+{"title": "Compiling Bayesian Network Classifiers into Decision Graphs", "arxiv": null, "year": 2019, "id": "409214", "paper_id": 409214, "venue": "AAAI", "source_card_available": true}
+{"title": "Using MaxSAT for Efficient Explanations of Tree Ensembles", "arxiv": null, "year": 2022, "id": "413260", "paper_id": 413260, "venue": "AAAI", "source_card_available": true}
+{"title": "Tractable Explanations for d-DNNF Classifiers", "arxiv": null, "year": 2022, "id": "413480", "paper_id": 413480, "venue": "AAAI", "source_card_available": true}
+{"title": "Sufficient Reasons for Classifier Decisions in the Presence of Domain Constraints", "arxiv": "2105.06001", "year": 2022, "id": "413495", "paper_id": 413495, "venue": "AAAI", "source_card_available": true}
+{"title": "Trading Complexity for Sparsity in Random Forest Explanations", "arxiv": "2108.05276", "year": 2022, "id": "413500", "paper_id": 413500, "venue": "AAAI", "source_card_available": true}
+{"title": "Constraint-Driven Explanations for Black-Box ML Models", "arxiv": null, "year": 2022, "id": "413863", "paper_id": 413863, "venue": "AAAI", "source_card_available": true}
+{"title": "Neural Reasoning for Sure Through Constructing Explainable Models", "arxiv": null, "year": 2025, "id": "418302", "paper_id": 418302, "venue": "AAAI", "source_card_available": true}
+{"title": "Explainable Neural Networks with Guarantee: A Sparse Estimation Approach", "arxiv": "2501.02010", "year": 2025, "id": "419025", "paper_id": 419025, "venue": "AAAI", "source_card_available": true}
+{"title": "Probabilistic Explanations for Linear Models", "arxiv": "2501.00154", "year": 2025, "id": "419316", "paper_id": 419316, "venue": "AAAI", "source_card_available": true}
+{"title": "Explaining Random Forests Using Bipolar Argumentation and Markov Networks", "arxiv": "2211.11699", "year": 2023, "id": "422950", "paper_id": 422950, "venue": "AAAI", "source_card_available": true}
+{"title": "Efficient and Rigorous Model-Agnostic Explanations", "arxiv": null, "year": 2025, "id": "42523", "paper_id": 42523, "venue": "IJCAI", "source_card_available": true}
+{"title": "Efficiently Computing Compact Formal Explanations", "arxiv": null, "year": 2026, "id": "427971", "paper_id": 427971, "venue": "AAAI", "source_card_available": true}
+{"title": "Most General Explanations of Tree Ensembles", "arxiv": "2505.10991", "year": 2025, "id": "42837", "paper_id": 42837, "venue": "IJCAI", "source_card_available": true}
+{"title": "A Fortiori Case-Based Reasoning: From Theory to Data (Abstract Reprint)", "arxiv": null, "year": 2026, "id": "428484", "paper_id": 428484, "venue": "AAAI", "source_card_available": true}
+{"title": "On the Computational Tractability of Probabilistic Global and Local Sufficient Explanation", "arxiv": null, "year": 2026, "id": "428664", "paper_id": 428664, "venue": "AAAI", "source_card_available": true}
+{"title": "Towards Trustable Explainable AI", "arxiv": null, "year": 2020, "id": "44235", "paper_id": 44235, "venue": "IJCAI", "source_card_available": true}
+{"title": "On Translations between ML Models for XAI Purposes", "arxiv": null, "year": 2023, "id": "44640", "paper_id": 44640, "venue": "IJCAI", "source_card_available": true}
+{"title": "The Parameterized Complexity of Finding Concise Local Explanations", "arxiv": null, "year": 2023, "id": "44657", "paper_id": 44657, "venue": "IJCAI", "source_card_available": true}
+{"title": "Computing Abductive Explanations for Boosted Regression Trees", "arxiv": null, "year": 2023, "id": "44670", "paper_id": 44670, "venue": "IJCAI", "source_card_available": true}
+{"title": "Cardinality-Minimal Explanations for Monotonic Neural Networks", "arxiv": "2205.09901", "year": 2023, "id": "44697", "paper_id": 44697, "venue": "IJCAI", "source_card_available": true}
+{"title": "On Tackling Explanation Redundancy in Decision Trees (Extended Abstract)", "arxiv": "2205.09971", "year": 2023, "id": "45067", "paper_id": 45067, "venue": "IJCAI", "source_card_available": true}
+{"title": "Explanations for Monotonic Classifiers.", "arxiv": "2106.00154", "year": 2021, "id": "81111", "paper_id": 81111, "venue": "ICML", "source_card_available": true}
+{"title": "Local vs. Global Interpretability: A Computational Complexity Perspective", "arxiv": null, "year": 2024, "id": "85297", "paper_id": 85297, "venue": "ICML", "source_card_available": true}
+{"title": "Explaining, Fast and Slow: Abstraction and Refinement of Provable Explanations", "arxiv": "2506.08505", "year": 2025, "id": "90433", "paper_id": 90433, "venue": "ICML", "source_card_available": true}
+{"title": "What makes an Ensemble (Un) Interpretable?", "arxiv": "2506.08216", "year": 2025, "id": "92712", "paper_id": 92712, "venue": "ICML", "source_card_available": true}

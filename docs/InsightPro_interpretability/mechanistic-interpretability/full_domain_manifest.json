@@ -1,0 +1,33 @@
+{
+  "domain_id": "mechanistic-interpretability",
+  "domain": {
+    "id": "mechanistic-interpretability",
+    "name": "Mechanistic interpretability: features, circuits and formal model extraction",
+    "lines": [
+      "mechanistic-interpretability"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 77,
+      "insights": 110,
+      "papers": 453,
+      "source_cards": 453
+    }
+  },
+  "counts": {
+    "insights": 110,
+    "problems": 77
+  },
+  "entries": 187,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/mechanistic-interpretability/insights?limit=100",
+    "/api/v1/domains/mechanistic-interpretability/insights?after=mechanistic-interpretability-I0230&limit=100",
+    "/api/v1/domains/mechanistic-interpretability/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:36+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

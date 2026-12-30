@@ -1,0 +1,34 @@
+{
+  "domain_id": "inherently-interpretable-models-and-policies",
+  "domain": {
+    "id": "inherently-interpretable-models-and-policies",
+    "name": "Inherently interpretable models and policies (additive decompositions, rules and symbolic structures)",
+    "lines": [
+      "inherently-interpretable-models-and-policies"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 119,
+      "insights": 113,
+      "papers": 429,
+      "source_cards": 429
+    }
+  },
+  "counts": {
+    "insights": 113,
+    "problems": 119
+  },
+  "entries": 232,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/inherently-interpretable-models-and-policies/insights?limit=100",
+    "/api/v1/domains/inherently-interpretable-models-and-policies/insights?after=inherently-interpretable-models-and-policies-I0221&limit=100",
+    "/api/v1/domains/inherently-interpretable-models-and-policies/problems?limit=100",
+    "/api/v1/domains/inherently-interpretable-models-and-policies/problems?after=inherently-interpretable-models-and-policies-P0204&limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:46+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

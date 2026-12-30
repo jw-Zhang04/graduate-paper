@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "title": "阶段1-4源端隔离、独立选参、温度及固定锚点的只读复核",
+  "scope": "仅读取既有四库训练/评估清单、逐窗 logits、教师权重元数据及官方评分；未训练新模型、未访问外部验证。",
+  "method_cn": [
+    "分别将四库原始训练/评估表的人和原始折号与冻结 folds.csv 匹配；逐折重建当前原生评估人/标签序列。",
+    "从 24 组树教师源端表重新计算每个外折的原始方案与增强方案的等人软目标负对数似然，据此复核全部16个教师配方。",
+    "从全部 14,256 个实际开发折候选 NPZ 的明确身份、训练折对、验证折、person/y、原始 logits 逐人重算 macro-F1。分别重演强度与训练长度选择，严格应用预设优先级及“小于0.1个百分点”门槛，不读取外层识别成绩决定赢家。",
+    "对于每个锁，核对3个内层验证折×3个内层种子的原始 logit 字节摘要、教师子折、训练/验证/外折排斥。固定可行区间 [0.25,4] 上，以逆温度为变量，检查等人加权源端 NLL 的一阶充分条件；不使用现有优化器重算同一答案。",
+    "用只读 weights_only、CPU 模式检查80个成对神经教师检查点的训练人、排除人、轴数、600步；对8个源池的64个教师温度重做嵌套留出和源端 NLL 最优性检查。与阶段2对照，逐字节比较192对CE和192对LS10预测。",
+    "核对冻结矩阵的768个原始预测分片与评分时的SHA-256；核对正式精简目录与评分原目录的9份核心数据文件逐字节相同。"
+  ],
+  "coverage_and_frozen_report": {
+    "all_raw_shard_rosters_checked_against_native_person_class_order": true,
+    "documentation_links": {
+      "REVIEW_20261230.md": "links to same results directory, teacher lock and phase reports; not treated as data source",
+      "results/README.md": "links to the compact results and REVIEW_20261230.md"
+    },
+    "limits": [
+      "Within an identical participant/label block, window permutation cannot be independently ruled out from saved Stage 2 and Stage 3 NPZ person/y (no unique native row); for Stage 4 the native row index is stored and was checked.",
+      "Checkpoint/manifest and saved-logit validation is not an independent retraining. Same development participants, not external validation.",
+      "Sampled seeds are model repetitions; 3,168 source calibration manifest records are not 3,168 independent cohorts or files."
+    ],
+    "matrix_sha256": "3c22662c1c4c862dfdb01d33cc62a5e42f4ee63f37a0de8d1168dbd4a94a721f",
+    "native_dataset_coverage": {
+      "AICOS": {
+        "classes": 6,
+        "eval_windows": 2467,
+        "eval_windows_by_fold": [
+          660,
+          803,
+          514,
+          490
+        ],
+        "people": 22,
+        "training_table_windows": 2430
+      },
+      "KU": {
+        "classes": 6,
+        "eval_windows": 3684,
+        "eval_windows_by_fold": [
+          986,
+          947,
+          752,
+          999
+        ],
+        "people": 18,
+        "training_table_windows": 3684
+      },
+      "MOT": {
+        "classes": 6,
+        "eval_windows": 10709,
+        "eval_windows_by_fold": [
+          2637,
+          2691,
+          2696,
+          2685
+        ],
+        "people": 24,
+        "training_table_windows": 13952
+      },
+      "WISDM": {
+        "classes": 5,
+        "eval_windows": 21407,
+        "eval_windows_by_fold": [
+          5353,
+          5352,
+          5352,
+          5350
+        ],
+        "people": 48,
+        "training_table_windows": 21357
+      }
+    },
+    "official_results_against_analysis": {
+      "fixed/contrasts.csv": "identical_file_bytes",
+      "fixed/levels.csv": "identical_file_bytes",
+      "fixed/scores_person_seed.csv.gz": "identical_file_bytes",
+      "neural/contrasts.csv": "identical_file_bytes",
+      "neural/levels.csv": "identical_file_bytes",
+      "neural/scores_person_seed.csv.gz": "identical_file_bytes",
+      "performance/contrasts.csv": "identical_file_bytes",
+      "performance/levels.csv": "identical_file_bytes",
+      "performance/scores_person_seed.csv.gz": "identical_file_bytes"
+    },
+    "prediction_sha_checked_vs_original_audit_input_manifests": 768,
+    "stage3_lock_sha256": "87e3042d2c9207ec086d5eec4fb5918f3a49ba121545b32a300b470fe6839066",
+    "stage3_source_manifest_sha256": "5395e7f7a7efb93a723713f711c994f7579ae717112cf138faa9b7b7422d3423",
+    "stage_inventory": {
+      "fixed": {
+        "arm_outputs": 4128,
+        "participant_seed_method_rows": 28416,
+        "shards": 384,
+        "shards_with_row_id": 0,
+        "shards_without_row_id": 384
+      },
+      "neural": {
+        "arm_outputs": 2304,
+        "participant_seed_method_rows": 12096,
+        "shards": 192,
+        "shards_with_row_id": 192,
+        "shards_without_row_id": 0
+      },
+      "performance": {
+        "arm_outputs": 2112,
+        "participant_seed_method_rows": 14784,
+        "shards": 192,
+        "shards_with_row_id": 0,
+        "shards_without_row_id": 192
+      }
+    },
+    "teacher_selection": {
+      "all_locks_raw_plus_one_augmented_view": true,
+      "max_source_selection_NLL_error": 1.1102230246251565e-16,
+      "source_score_rows": 5376,
+      "subfold_subject_maps_crosschecked": 40,
+      "threefold_source_pools": 16,
+      "tree_recipe_locks_replayed": 16,
+      "tree_recipe_source_pair_tables": 24,
+      "twofold_source_pools": 24
+    },
+    "three_stage_audits_and_frozen_sha_verified": true,
+    "tree_lock_sha256": "94cb4a888f901ba26785942f10d804ea15d091a8ac423e6f12b9010f9bfe6a18"
+  },
+  "performance_source_only": {
+    "all_352_source_winners_reproduced_from_raw_inner_logits": true,
+    "candidate_grid_rows_replayed": {
+      "length": 1056,
+      "strength": 928
+    },
+    "configurations_locked": 352,
+    "dataset_breakdown": {
+      "AICOS": {
+        "calibration_manifest_rows": 792,
+        "candidate_npz_replayed": 3600,
+        "locks": 88,
+        "new_outer_arms": 414,
+        "reused_arms_exact_bytes": 114,
+        "unique_selected_npz": 792
+      },
+      "KU": {
+        "calibration_manifest_rows": 792,
+        "candidate_npz_replayed": 3582,
+        "locks": 88,
+        "new_outer_arms": 348,
+        "reused_arms_exact_bytes": 180,
+        "unique_selected_npz": 783
+      },
+      "MOT": {
+        "calibration_manifest_rows": 792,
+        "candidate_npz_replayed": 3510,
+        "locks": 88,
+        "new_outer_arms": 438,
+        "reused_arms_exact_bytes": 90,
+        "unique_selected_npz": 747
+      },
+      "WISDM": {
+        "calibration_manifest_rows": 792,
+        "candidate_npz_replayed": 3564,
+        "locks": 88,
+        "new_outer_arms": 318,
+        "reused_arms_exact_bytes": 210,
+        "unique_selected_npz": 774
+      }
+    },
+    "distinct_selected_inner_files": 3096,
+    "held_people_in_calibration_sources": 0,
+    "inner_seeds": [
+      24101,
+      24102,
+      24103
+    ],
+    "max_constrained_NLL_gradient_residual": 3.526022791205159e-08,
+    "maximum_person_seed_weighted_candidate_F1_numerical_error_pp": 4.263256414560601e-14,
+    "new_outer_arms": 1518,
+    "outer_eval_folds_seen_by_source_selectors": 0,
+    "outer_seeds": [
+      9101,
+      9102,
+      9103,
+      9201,
+      9202,
+      9203
+    ],
+    "outer_shards": 192,
+    "person_equal_NLL_weighting": true,
+    "reused_by_arm": {
+      "CE": 138,
+      "LS": 66,
+      "Mass": 150,
+      "Prior3": 60,
+      "Prior6": 54,
+      "SFixed3": 60,
+      "SFixed6": 66
+    },
+    "reused_outer_fixed_arms_exact_bytes": 594,
+    "selected_calibration_manifest_entries": 3168,
+    "selected_student_logit_digests_verified": 3168,
+    "separate_inner_fit_and_score_lanes": 48,
+    "student_T_verified_by_convex_source_NLL_gradient": 352,
+    "unique_inner_npz_replayed": 14256
+  },
+  "neural_teacher_and_fixed_anchors": {
+    "CE_and_LS10_pred_arrays_bitwise_equal_to_stage2": 384,
+    "OOF_teacher_logit_arrays_used_for_calibration": 192,
+    "certification": "Convex person-weighted source-NLL optimality, gradient at stored inverse temperature in [0.25,4]",
+    "datasets": [
+      "KU",
+      "MOT"
+    ],
+    "distinct_3axis_or_6axis_teacher_models": 160,
+    "distinct_evaluation_windows": 14393,
+    "independent_student_fit_origin_confirmed_by_receipts_and_training_code": true,
+    "max_constrained_gradient_residual": 1.4905566206313557e-08,
+    "neural_npz_with_original_window_rowid": 192,
+    "optimizer_steps_per_teacher": 600,
+    "paired_teacher_source_pools": 8,
+    "participants": 42,
+    "per_arm_equal": {
+      "CE": 192,
+      "LS10": 192
+    },
+    "source_OOF_teacher_npy_hashes_rechecked": 8,
+    "source_subfolds_per_pool": 4,
+    "student_source_oof_temperature": false,
+    "teacher_T_by_axes_and_source_subfold": 64,
+    "teacher_checkpoints_per_source_pool": {
+      "leave_one_subfold": 4,
+      "leave_two_subfolds": 6
+    },
+    "teacher_pair_checkpoints_cpu_metadata_revalidated": 80,
+    "use_of_T": "Teacher targets only in structured methods (Prior, SFixed); native KD/DKD/DIST teacher probabilities use uncalibrated T=2. No stage-4 student calibration.",
+    "window_row_entries_checked_across_seed_width_budget_shards": 345432
+  },
+  "verified_at": "2026-12-30T02:38:45+11:00"
+}

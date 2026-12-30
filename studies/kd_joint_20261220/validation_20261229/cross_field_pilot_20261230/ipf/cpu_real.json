@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "ds": "AICOS",
+  "pair": [
+    1,
+    2
+  ],
+  "seed": 24101,
+  "batches_for_CPU_check_only": 24,
+  "outforms": [
+    "R63",
+    "R36",
+    "E33",
+    "E36"
+  ],
+  "pi": [
+    0.16964564780968872,
+    0.15904443651269032,
+    0.16899605098911902,
+    0.16714947543815004,
+    0.16578758433471816,
+    0.16937680491563378
+  ],
+  "cloud_max_target_abs_error": {
+    "R63": 0.0,
+    "R36": 0.0,
+    "E33": 0.0,
+    "E36": 0.0
+  },
+  "native_q33_q66_max_reround_diff": {
+    "R33": 2.3283064365386963e-10,
+    "R66": 0.0
+  },
+  "cloud_hashes": {
+    "factors.py": "16f4b840c0675c21cc346d615d8c4ff22d19684484e4e0e7be6e79d64258f1dc",
+    "transfer.py": "582226d5077d3c9f6023e1d38c43d91a399424427bff7ce289818523f060ad59",
+    "entropy_math.py": "c5d9204bd740f22b45c85070de80d8efda9d0ea90403f9dd5121de18ca78e769"
+  }
+}

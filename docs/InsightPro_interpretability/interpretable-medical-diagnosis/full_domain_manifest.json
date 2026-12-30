@@ -1,0 +1,32 @@
+{
+  "domain_id": "interpretable-medical-diagnosis",
+  "domain": {
+    "id": "interpretable-medical-diagnosis",
+    "name": "Interpretable and knowledge-guided imaging diagnosis",
+    "lines": [
+      "interpretable-medical-diagnosis"
+    ],
+    "directions": [
+      "J1"
+    ],
+    "counts": {
+      "problems": 5,
+      "insights": 3,
+      "papers": 46,
+      "source_cards": 46
+    }
+  },
+  "counts": {
+    "insights": 3,
+    "problems": 5
+  },
+  "entries": 8,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/interpretable-medical-diagnosis/insights?limit=100",
+    "/api/v1/domains/interpretable-medical-diagnosis/problems?limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:02:03+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

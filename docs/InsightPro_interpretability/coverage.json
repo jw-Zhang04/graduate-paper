@@ -1,0 +1,132 @@
+{
+  "concept-prototype-interpretability": {
+    "problems": 66,
+    "insights": 91,
+    "papers": 338,
+    "source_cards": 338,
+    "details": 157,
+    "cards": 338,
+    "members": 676,
+    "detail_refs_outside_domain": []
+  },
+  "mechanistic-interpretability": {
+    "problems": 77,
+    "insights": 110,
+    "papers": 453,
+    "source_cards": 453,
+    "details": 187,
+    "cards": 453,
+    "members": 902,
+    "detail_refs_outside_domain": []
+  },
+  "formal-explanations": {
+    "problems": 8,
+    "insights": 17,
+    "papers": 70,
+    "source_cards": 70,
+    "details": 25,
+    "cards": 70,
+    "members": 139,
+    "detail_refs_outside_domain": []
+  },
+  "post-hoc-attribution": {
+    "problems": 142,
+    "insights": 126,
+    "papers": 902,
+    "source_cards": 902,
+    "details": 268,
+    "cards": 902,
+    "members": 1791,
+    "detail_refs_outside_domain": []
+  },
+  "inherently-interpretable-models-and-policies": {
+    "problems": 119,
+    "insights": 113,
+    "papers": 429,
+    "source_cards": 429,
+    "details": 232,
+    "cards": 429,
+    "members": 851,
+    "detail_refs_outside_domain": []
+  },
+  "faithful-rationalization": {
+    "problems": 14,
+    "insights": 41,
+    "papers": 170,
+    "source_cards": 170,
+    "details": 55,
+    "cards": 170,
+    "members": 335,
+    "detail_refs_outside_domain": []
+  },
+  "counterfactual-recourse": {
+    "problems": 44,
+    "insights": 42,
+    "papers": 211,
+    "source_cards": 211,
+    "details": 86,
+    "cards": 211,
+    "members": 420,
+    "detail_refs_outside_domain": []
+  },
+  "multimodal-interpretability": {
+    "problems": 5,
+    "insights": 4,
+    "papers": 41,
+    "source_cards": 41,
+    "details": 9,
+    "cards": 41,
+    "members": 82,
+    "detail_refs_outside_domain": []
+  },
+  "data-attribution": {
+    "problems": 63,
+    "insights": 52,
+    "papers": 183,
+    "source_cards": 183,
+    "details": 115,
+    "cards": 183,
+    "members": 362,
+    "detail_refs_outside_domain": []
+  },
+  "human-ai-decision-reliance": {
+    "problems": 32,
+    "insights": 108,
+    "papers": 358,
+    "source_cards": 356,
+    "details": 140,
+    "cards": 358,
+    "members": 703,
+    "detail_refs_outside_domain": []
+  },
+  "explainable-planning": {
+    "problems": 3,
+    "insights": 8,
+    "papers": 70,
+    "source_cards": 70,
+    "details": 11,
+    "cards": 70,
+    "members": 138,
+    "detail_refs_outside_domain": []
+  },
+  "interpretable-medical-diagnosis": {
+    "problems": 5,
+    "insights": 3,
+    "papers": 46,
+    "source_cards": 46,
+    "details": 8,
+    "cards": 46,
+    "members": 92,
+    "detail_refs_outside_domain": []
+  },
+  "explainable-rec": {
+    "problems": 17,
+    "insights": 20,
+    "papers": 112,
+    "source_cards": 111,
+    "details": 37,
+    "cards": 112,
+    "members": 216,
+    "detail_refs_outside_domain": []
+  }
+}

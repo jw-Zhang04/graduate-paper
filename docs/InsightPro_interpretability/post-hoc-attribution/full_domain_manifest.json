@@ -1,0 +1,34 @@
+{
+  "domain_id": "post-hoc-attribution",
+  "domain": {
+    "id": "post-hoc-attribution",
+    "name": "Post-hoc attribution and tests of its faithfulness and robustness",
+    "lines": [
+      "post-hoc-attribution"
+    ],
+    "directions": [
+      "I4"
+    ],
+    "counts": {
+      "problems": 142,
+      "insights": 126,
+      "papers": 902,
+      "source_cards": 902
+    }
+  },
+  "counts": {
+    "insights": 126,
+    "problems": 142
+  },
+  "entries": 268,
+  "complete": true,
+  "endpoints": [
+    "/api/v1/domains/post-hoc-attribution/insights?limit=100",
+    "/api/v1/domains/post-hoc-attribution/insights?after=post-hoc-attribution-I0272&limit=100",
+    "/api/v1/domains/post-hoc-attribution/problems?limit=100",
+    "/api/v1/domains/post-hoc-attribution/problems?after=post-hoc-attribution-P0218&limit=100"
+  ],
+  "base_url": "https://insightpro-api.einsia.ai",
+  "retrieved_at": "2026-12-30T03:01:38+00:00",
+  "scope": "Complete paginated live listing; not a transactional snapshot or proof of reading."
+}

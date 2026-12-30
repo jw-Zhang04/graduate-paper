@@ -1,0 +1,418 @@
+{
+  "scope": "2026-12-29 frozen four-library within-development study. Independent read-only integrity reconciliation at final consolidation; no training, model selection changes or external data.",
+  "path_base": "the validation_20261229 directory; ../ paths are existing upstream study inputs",
+  "dates": "UTC ISO timestamps; archive and training dates refer to the host files, not this audit",
+  "stage5": {
+    "fixed": {
+      "outer_NPZ": 384,
+      "raw_outer_NPZ_total_bytes": 193996246,
+      "input_manifest_byte_SHA256_matches": 384,
+      "declared_arm_predictions": 4128,
+      "unique_participants": 112,
+      "native_evaluation_windows": 38267,
+      "repeated_window_arm_predictions": 9588720,
+      "scores_person_seed_rows_verified": 28416,
+      "metrics_recomputed_all_people": [
+        "F1",
+        "acc",
+        "top2",
+        "NLL",
+        "Brier",
+        "ECE10"
+      ],
+      "max_absolute_table_roundtrip_error_by_metric": {
+        "NLL": 5.000000413701855e-12,
+        "Brier": 4.999611835643236e-13,
+        "ECE10": 4.999889391399392e-13,
+        "acc": 4.9894310905074235e-11,
+        "top2": 4.9894310905074235e-11,
+        "F1": 4.999378688808065e-11
+      },
+      "exact_pooled_confusion_arrays": 1032,
+      "counts_by_dataset": {
+        "AICOS": {
+          "shards": 96,
+          "arm_predictions": 1056,
+          "bytes": 14721749
+        },
+        "KU": {
+          "shards": 96,
+          "arm_predictions": 1056,
+          "bytes": 21783292
+        },
+        "MOT": {
+          "shards": 96,
+          "arm_predictions": 1056,
+          "bytes": 62759352
+        },
+        "WISDM": {
+          "shards": 96,
+          "arm_predictions": 960,
+          "bytes": 94731853
+        }
+      },
+      "number_of_files_in_official_scorer_dir": 14
+    },
+    "performance": {
+      "outer_NPZ": 192,
+      "raw_outer_NPZ_total_bytes": 101921022,
+      "input_manifest_byte_SHA256_matches": 192,
+      "declared_arm_predictions": 2112,
+      "unique_participants": 112,
+      "native_evaluation_windows": 38267,
+      "repeated_window_arm_predictions": 5051244,
+      "scores_person_seed_rows_verified": 14784,
+      "metrics_recomputed_all_people": [
+        "F1",
+        "acc",
+        "top2",
+        "NLL",
+        "Brier",
+        "ECE10",
+        "NLL_T",
+        "Brier_T",
+        "ECE10_T"
+      ],
+      "max_absolute_table_roundtrip_error_by_metric": {
+        "NLL": 5.000000413701855e-12,
+        "Brier": 5.000444502911705e-13,
+        "ECE10": 4.999750613521314e-13,
+        "acc": 4.9894310905074235e-11,
+        "top2": 4.9894310905074235e-11,
+        "F1": 4.999378688808065e-11,
+        "NLL_T": 4.99800201225753e-12,
+        "Brier_T": 5.033473637894303e-13,
+        "ECE10_T": 5.048461648726743e-13
+      },
+      "exact_pooled_confusion_arrays": 528,
+      "counts_by_dataset": {
+        "AICOS": {
+          "shards": 48,
+          "arm_predictions": 528,
+          "bytes": 7452180,
+          "stage2_reused_arms": 114,
+          "stage3_train_tagged_arms": 414
+        },
+        "KU": {
+          "shards": 48,
+          "arm_predictions": 528,
+          "bytes": 10961364,
+          "stage2_reused_arms": 180,
+          "stage3_train_tagged_arms": 348
+        },
+        "MOT": {
+          "shards": 48,
+          "arm_predictions": 528,
+          "bytes": 31494117,
+          "stage2_reused_arms": 90,
+          "stage3_train_tagged_arms": 438
+        },
+        "WISDM": {
+          "shards": 48,
+          "arm_predictions": 528,
+          "bytes": 52013361,
+          "stage2_reused_arms": 210,
+          "stage3_train_tagged_arms": 318
+        }
+      },
+      "number_of_files_in_official_scorer_dir": 16,
+      "bitwise_fixed_anchors_by_method": {
+        "Prior3": 60,
+        "SFixed3": 60,
+        "Mass": 150,
+        "CE": 138,
+        "LS": 66,
+        "Prior6": 54,
+        "SFixed6": 66
+      },
+      "bitwise_fixed_anchors_total": 594,
+      "source_tagged_stage3_train": 1518,
+      "identical_KD_LowKD_when_same_selected_strength_and_steps": 48,
+      "calibrated_argmax_unchanged_repeated_window_arm_predictions": 5051244
+    },
+    "neural": {
+      "outer_NPZ": 192,
+      "raw_outer_NPZ_total_bytes": 91593334,
+      "input_manifest_byte_SHA256_matches": 192,
+      "declared_arm_predictions": 2304,
+      "unique_participants": 42,
+      "native_evaluation_windows": 14393,
+      "repeated_window_arm_predictions": 4145184,
+      "scores_person_seed_rows_verified": 12096,
+      "metrics_recomputed_all_people": [
+        "F1",
+        "acc",
+        "top2",
+        "NLL",
+        "Brier",
+        "ECE10"
+      ],
+      "max_absolute_table_roundtrip_error_by_metric": {
+        "NLL": 4.981570711493077e-12,
+        "Brier": 5.001277170180174e-13,
+        "ECE10": 4.99933427988708e-13,
+        "acc": 4.988010005035903e-11,
+        "top2": 4.9894310905074235e-11,
+        "F1": 4.999378688808065e-11
+      },
+      "exact_pooled_confusion_arrays": 576,
+      "counts_by_dataset": {
+        "KU": {
+          "shards": 96,
+          "arm_predictions": 1152,
+          "bytes": 23793091
+        },
+        "MOT": {
+          "shards": 96,
+          "arm_predictions": 1152,
+          "bytes": 67800243
+        }
+      },
+      "number_of_files_in_official_scorer_dir": 13,
+      "companions": 192,
+      "stage2_control_pair_bitwise_checks": 384,
+      "student_teacher_acceleration_input_max_abs_error_as_logged": 1.9073486328125e-06
+    }
+  },
+  "limits": [
+    "The Stage 5 input manifests contain SHA-256, per-shard window and arm counts, but no historical file-size column. SHA-256 is checked against the recorded value byte-for-byte; byte sizes/nonzero state are independently measured now and recorded alongside the hashes in the index. Sizes are not represented as a second historical check.",
+    "The original Stage 2 fixed and Stage 3 selected outer archives contain person/y order but no unique evaluation row ID; the native frozen manifests and sequences agree, but a within-subject same-class row permutation of the original producer could not be detected by those fields alone. Neural Stage 4 carries native row IDs, also checked; hashes bind all current shards to formal scoring.",
+    "The Stage 1 raw-versus-augmented tree recipe is selected once on the three non-outer folds, then shared across the Stage 3 inner lanes for that outer fold. Each inner candidate network and its teacher fits exclude both h and evaluation fold v, but v may have contributed to the earlier Stage 1 recipe decision; this is not a separately reselected tree-recipe within every inner lane. No person from outer h is used for that earlier decision.",
+    "Logical arm/seed prediction counts and repeated windows are not independent estimates of number of models, subjects or samples. Stage 3 has Stage 2 anchor reuse and identical objective(s) can share computation. Stage 4 CE/LS were re-fit then reconciled bitwise; they are not additional external controls or populations.",
+    "This is a non-destructive reconciliation of the four already used development datasets. Existing predictions, source folds, retained weights, declared inputs, per-person metrics and pooled confusion are verified. Training optimization was not rerun or manually monitored at every step; no external or pristine test data were accessed. Torch weight caches were read only via weights_only=True on CPU; model predictions were not rerun from weights.",
+    "No Stage 5 file claimed to contain a past SHA for every output. Current output byte hashes are indexed; the explicit historical links are the scorer receipts, frozen inputs, source signatures, input manifests and existing results/ mirror copies. Full bootstrap draws/intervals were not regenerated in this audit. Stage 3 temperatures were checked by bounded inverse-temperature optimality on the complete original OOF set, not by selecting a new temperature on outer labels.",
+    "The manifest is a reproducibility index, not a self-contained data package. It includes the frozen native fold/evaluation and train registries, code, applicable source fingerprints, all final outer predictions and all retained source selection candidates, teacher artifacts, core launch logs and official scored outputs. No native raw signals, NPZ or weights were copied. Scratch partial checkpoints and unrelated older experiments were intentionally excluded."
+  ],
+  "datasets": {
+    "AICOS": {
+      "native_people": 22,
+      "native_evaluation_windows": 2467,
+      "source_training_rows": 2430,
+      "data_sha256": "926d7939856ef02c92a2e0d02592f88f0e6c13451afcd4b5f498c6c16434ed12"
+    },
+    "KU": {
+      "native_people": 18,
+      "native_evaluation_windows": 3684,
+      "source_training_rows": 3684,
+      "data_sha256": "6d9acd47ee15653b64c780945e7072b1265f3cb743dd19293e1ccc1deb7f498e"
+    },
+    "MOT": {
+      "native_people": 24,
+      "native_evaluation_windows": 10709,
+      "source_training_rows": 13952,
+      "data_sha256": "423e80c734c7dd61f12efe5d42b9d9b7d9dfd7f494fe58c18a2e3044738f53dc"
+    },
+    "WISDM": {
+      "native_people": 48,
+      "native_evaluation_windows": 21407,
+      "source_training_rows": 21357,
+      "data_sha256": "655aeb5a851117647977ff56e5796c05dc5f204f5ab73e66784303c05ad95530"
+    }
+  },
+  "producer_fingerprints": {
+    "recomputed_stage3_code_sha256": "perf3-20261229-1-86c0d6a3687a82043cbf84b6c8f4e374391f039522a6b7cf6df96ff8ac3c45b0",
+    "recomputed_stage4_runner_fingerprint": "b729b1b9e968308a3fe618086c945d8888b22ab6b14f14c5c29db7045a282aa1",
+    "recomputed_stage4_teacher_implementation_fingerprint": "833ef1e9c8d0407a0926b3cb431552fcc546ffb1d2f02956b1af8c716b8e68cb",
+    "stage3_source_array_and_table_hashes_regenerated": 4,
+    "stage4_source_fingerprints_regenerated_using_persisted_backend_identity": 8
+  },
+  "stage1": {
+    "tree_source_pair_files": 24,
+    "subject_view_metric_rows": 5376,
+    "source_only_tree_locks_reconstructed": 16,
+    "fold_reused_from_existing_native_partition": true,
+    "stage2_source_pool_maps": 16,
+    "stage3_source_pair_maps": 24,
+    "stage3_source_triple_maps": 16
+  },
+  "stage4_teacher": {
+    "source_pools_fingerprints_and_native_rows": 8,
+    "source_train_test_person_checks": "all eight; four disjoint teacher subfolds per source pool; held/fit person identities reconciled directly with each native table",
+    "nested_OOF_archives_and_content_digests": 8,
+    "paired_weights_caches_verified_weights_only": 80,
+    "axis_model_states_finite_with_600_batchnorm_updates": 160,
+    "source_teacher_temperatures_checked_full_nested_logit_KKT_and_NLL": 64,
+    "max_convex_optimality_violation": 1.4905566206313557e-08,
+    "max_recorded_NLL_replay_abs_error": 4.440892098500626e-16
+  },
+  "stage3_source": {
+    "source_selection_rows_by_step": {
+      "strength": 928,
+      "length": 1056
+    },
+    "unique_candidate_configurations": 1632,
+    "all_physical_inner_validation_npz": 14256,
+    "all_physical_by_dataset": {
+      "AICOS": 3600,
+      "KU": 3582,
+      "MOT": 3510,
+      "WISDM": 3564
+    },
+    "all_native_source_candidate_scores_recomputed_max_abs_F1_pp_error": 4.263256414560601e-14,
+    "matched_logical_lock_rows": 352,
+    "matched_logical_calibration_rows": 3168,
+    "logical_selected_calibration_rows_by_dataset": {
+      "AICOS": 792,
+      "KU": 792,
+      "MOT": 792,
+      "WISDM": 792
+    },
+    "distinct_selected_inner_files": 3096,
+    "independently_validated_student_temperatures_by_person_weighted_convex_NLL_KKT": 352,
+    "source_OOF_lanes": 48,
+    "source_inner_seeds": [
+      24101,
+      24102,
+      24103
+    ],
+    "maximum_convex_KKT_violation": 3.526022791205159e-08,
+    "scope": "All physical candidate NPZ paths reconciled with all candidate-table rows, declared strength/step order and source-only fold/subject partitions; all selected raw logit payloads matched the official source-provenance float64 SHA. Candidate training pool excludes both validation v and outer h. Calibration uses a distinct inner held-person fold and 3 inner seeds, not outer labels or the teacher T."
+  },
+  "independent_replay_evidence_digest": {
+    "core_unique_paths": 15593,
+    "sha256": "3d7f8b19df1861104d14d792000db9ae75a0f756c82ef7fae574e03202688e07",
+    "algorithm": "SHA-256 of sorted UTF-8 lines: normalized_relative_path + space + decimal_bytes + space + file_sha256 + LF; binds the detailed independent checks to the rows read a second time before this exclusive write; additional mirror and original-dataset locations were indexed afterwards."
+  },
+  "results_mirror": {
+    "files": 11,
+    "exact_byte_matches": 10,
+    "line_endings_only": 1,
+    "all_logical_contents_identical": true,
+    "comparisons": [
+      {
+        "local_copy": "results/fixed/contrasts.csv",
+        "canonical": "runs/analysis/fixed/contrasts.csv",
+        "copy_bytes": 185698,
+        "canonical_bytes": 185698,
+        "copy_sha256": "583dbbe7fc18286cc2dc20cd40ea018fcf67ef9fd728e070551442f197c84f74",
+        "canonical_sha256": "583dbbe7fc18286cc2dc20cd40ea018fcf67ef9fd728e070551442f197c84f74",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/fixed/levels.csv",
+        "canonical": "runs/analysis/fixed/levels.csv",
+        "copy_bytes": 30732,
+        "canonical_bytes": 30732,
+        "copy_sha256": "a597c9a50ddd7c0b24d9f403f7fcac9309b79041d2b4566634937834d41d81f4",
+        "canonical_sha256": "a597c9a50ddd7c0b24d9f403f7fcac9309b79041d2b4566634937834d41d81f4",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/fixed/rotations.csv",
+        "canonical": "runs/analysis/fixed/rotations.csv",
+        "copy_bytes": 14137,
+        "canonical_bytes": 14137,
+        "copy_sha256": "c26fdf685598071f29412a4eb4efc423a82a7cb0e274c08456d7007d19b406f1",
+        "canonical_sha256": "c26fdf685598071f29412a4eb4efc423a82a7cb0e274c08456d7007d19b406f1",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/fixed/scores_person_seed.csv.gz",
+        "canonical": "runs/analysis/fixed/scores_person_seed.csv.gz",
+        "copy_bytes": 1019399,
+        "canonical_bytes": 1019399,
+        "copy_sha256": "33cd99276499ae5a1d90746608d73f67d7321c08169052633b0093bc975093da",
+        "canonical_sha256": "33cd99276499ae5a1d90746608d73f67d7321c08169052633b0093bc975093da",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/performance/contrasts.csv",
+        "canonical": "runs/analysis/performance_review/contrasts.csv",
+        "copy_bytes": 455456,
+        "canonical_bytes": 455456,
+        "copy_sha256": "1d8575a9fd5e8de64717939e75484bbe395d75ecfea22a4113dfabdc399f8c98",
+        "canonical_sha256": "1d8575a9fd5e8de64717939e75484bbe395d75ecfea22a4113dfabdc399f8c98",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/performance/levels.csv",
+        "canonical": "runs/analysis/performance_review/levels.csv",
+        "copy_bytes": 20025,
+        "canonical_bytes": 20025,
+        "copy_sha256": "1a8d2675e03ea14bf4d0ae15a1be421a12be8861e49284ea6985219741b8a5da",
+        "canonical_sha256": "1a8d2675e03ea14bf4d0ae15a1be421a12be8861e49284ea6985219741b8a5da",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/performance/locks.csv",
+        "canonical": "runs/performance/locks.csv",
+        "copy_bytes": 8231,
+        "canonical_bytes": 8937,
+        "copy_sha256": "02fb3ebd23abbb710e926418f7b3d62775f8b7851fafd6b56d4b546af79a365a",
+        "canonical_sha256": "87e3042d2c9207ec086d5eec4fb5918f3a49ba121545b32a300b470fe6839066",
+        "bitwise_identical": false,
+        "difference": "Only CR CR LF versus LF; exactly 353 line endings. Same header, row order, schema, dtypes and all 352 x 6 field values. The canonical run file is authoritative.",
+        "logical_table_identical": true,
+        "line_endings_normalized_sha256": "02fb3ebd23abbb710e926418f7b3d62775f8b7851fafd6b56d4b546af79a365a"
+      },
+      {
+        "local_copy": "results/performance/scores_person_seed.csv.gz",
+        "canonical": "runs/analysis/performance_review/scores_person_seed.csv.gz",
+        "copy_bytes": 835556,
+        "canonical_bytes": 835556,
+        "copy_sha256": "c494002579798277fc285c6a956253513da2f1cda5f5dd00617bd1d869d7e1a1",
+        "canonical_sha256": "c494002579798277fc285c6a956253513da2f1cda5f5dd00617bd1d869d7e1a1",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/neural/contrasts.csv",
+        "canonical": "runs/analysis/neural/contrasts.csv",
+        "copy_bytes": 181934,
+        "canonical_bytes": 181934,
+        "copy_sha256": "cd6b06c79759fb2c57004ce3ecc0e019cabbc250053f5dcbdcbd905a87132b05",
+        "canonical_sha256": "cd6b06c79759fb2c57004ce3ecc0e019cabbc250053f5dcbdcbd905a87132b05",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/neural/levels.csv",
+        "canonical": "runs/analysis/neural/levels.csv",
+        "copy_bytes": 19000,
+        "canonical_bytes": 19000,
+        "copy_sha256": "775a83af611cc033007921e347f6842ab70e5d852888ac0d18a3fec9bad15706",
+        "canonical_sha256": "775a83af611cc033007921e347f6842ab70e5d852888ac0d18a3fec9bad15706",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      },
+      {
+        "local_copy": "results/neural/scores_person_seed.csv.gz",
+        "canonical": "runs/analysis/neural/scores_person_seed.csv.gz",
+        "copy_bytes": 432537,
+        "canonical_bytes": 432537,
+        "copy_sha256": "a1ae705a34948cf72fe008dd753799fc288d2612cceb2c535b4808dc14b40944",
+        "canonical_sha256": "a1ae705a34948cf72fe008dd753799fc288d2612cceb2c535b4808dc14b40944",
+        "bitwise_identical": true,
+        "logical_table_identical": true
+      }
+    ]
+  },
+  "status": "PASS_WITH_ONE_LINE_ENDING_ONLY_MIRROR_DIFFERENCE",
+  "summary": {
+    "prediction_archives_verified": 768,
+    "logical_outer_shard_arm_entries_not_independent_model_trainings": 8544,
+    "all_stage5_raw_input_SHA256_matched": true,
+    "distinct_development_people": 112,
+    "native_development_windows": 38267,
+    "neural_is_subset_not_additional_people": true,
+    "logical_source_temperature_rows": 3168,
+    "results_subset_comparisons": 11,
+    "results_subset_byte_matches": 10,
+    "results_subset_line_ending_only": 1,
+    "neural_partial_shards_excluded_not_final_predictions": 1344
+  },
+  "finished_utc": "2026-12-29T15:43:00.800162+00:00",
+  "manifest": {
+    "name": "provenance_manifest.csv",
+    "sha256": "fbd18a208c55f0a5cc96180ec78d8a299157c4f803ced1d596afa73220385e99",
+    "indexed_unique_files": 15613,
+    "indexed_total_size_bytes_not_bundled": 1838993016,
+    "self_reference": "Manifest and this JSON do not index themselves or sibling consolidation outputs."
+  }
+}
