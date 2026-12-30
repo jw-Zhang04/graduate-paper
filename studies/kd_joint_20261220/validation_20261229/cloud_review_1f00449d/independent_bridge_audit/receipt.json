@@ -1,0 +1,21 @@
+{
+  "ties_exact": 0,
+  "pair_arm_seed_rows": 339216,
+  "bridge_replay_error": {
+    "binAcc": 1.1102230246251565e-16,
+    "multiAcc": 1.1102230246251565e-16
+  },
+  "width_replay_error": 3.552713678800501e-15,
+  "input_sha256": {
+    "C:\\Users\\ASUS\\Downloads\\HAR_Review_1f00449d.zip": "27be73b466914f1622c3a6c774bafabda96ae5cbb764c06c3d4c1f5a98e6b2cd",
+    "C:\\Users\\ASUS\\Downloads\\HAR_Mechanism_eb088521_20261230.zip": "59d3ac9b85ea97b37c847b5289f9212a5e4424b78501a2dabd1c8534d9930a51",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\validation_20261229\\results\\performance\\scores_person_seed.csv.gz": "c494002579798277fc285c6a956253513da2f1cda5f5dd00617bd1d869d7e1a1",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\MOT\\evaluation.csv.gz": "62ea4974a0c6497a1c6b1931847d6c7c476542a4491a1bb337595eca5803db5a",
+    "D:\\Work\\毕业论文\\data\\UCI-HAR.zip": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+  },
+  "bootstrap": {
+    "seed": 98273,
+    "person_draws": 20000,
+    "conditional_on_fitted_models": true
+  }
+}

@@ -55,7 +55,9 @@ def read_uci(extract=features):
     return x, y, subject
 
 
-def read_motion(extract=features):
+def read_motion(extract=features, *, people=None):
+    if people is None:
+        people = MOTION_TRAIN | MOTION_VAL
     columns = [f"{name}.{axis}" for name in ("userAcceleration", "rotationRate", "gravity")
                for axis in "xyz"]
     blocks, targets, subjects = [], [], []
@@ -65,7 +67,7 @@ def read_motion(extract=features):
             if not match:
                 continue
             activity, person = match[1], int(match[2])
-            if activity not in MOTION_CODES or person not in MOTION_TRAIN | MOTION_VAL:
+            if activity not in MOTION_CODES or person not in people:
                 continue
             with z.open(name) as f:
                 frame = pd.read_csv(f, usecols=columns)

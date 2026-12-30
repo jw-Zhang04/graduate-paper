@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="493" viewBox="0 0 1020 493" role="img" aria-labelledby="title desc"><title id="title">时间方向对于统计探针和原CNN的增量不同</title><desc id="desc">同一证据相对偶特征能改善简单步态探针；直接加到LS10反而下降，训练人员校准后也无困难类收益。所有区间为逐人配对重抽。</desc><rect width="100%" height="100%" fill="#fafaf8"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" fill="#1c2c2c">
+<text x="28" y="42" font-size="26" font-weight="700" fill="#173832" text-anchor="start">步态的时间方向：能分辨，不等于能纠错</text>
+<text x="28" y="69" font-size="15" font-weight="400" fill="#425653" text-anchor="start">点：相对各自基线的困难三类宏 F1 差（百分点）；线：95% 逐人配对重抽区间。</text>
+<line x1="340.0" x2="340.0" y1="98" y2="389" stroke="#dee5df" stroke-width="1" />
+<text x="340.0" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">-16</text>
+<line x1="438.1818181818182" x2="438.1818181818182" y1="98" y2="389" stroke="#dee5df" stroke-width="1" />
+<text x="438.1818181818182" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">-12</text>
+<line x1="536.3636363636364" x2="536.3636363636364" y1="98" y2="389" stroke="#dee5df" stroke-width="1" />
+<text x="536.3636363636364" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">-8</text>
+<line x1="634.5454545454545" x2="634.5454545454545" y1="98" y2="389" stroke="#dee5df" stroke-width="1" />
+<text x="634.5454545454545" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">-4</text>
+<line x1="732.7272727272727" x2="732.7272727272727" y1="98" y2="389" stroke="#42665f" stroke-width="1.8" stroke-dasharray="4 3"/>
+<text x="732.7272727272727" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">0</text>
+<line x1="830.909090909091" x2="830.909090909091" y1="98" y2="389" stroke="#dee5df" stroke-width="1" />
+<text x="830.909090909091" y="409" font-size="13" font-weight="400" fill="#435e59" text-anchor="middle">4</text>
+<text x="30" y="129" font-size="18" font-weight="700" fill="#173832" text-anchor="start">A　简单探针</text>
+<text x="30" y="152" font-size="14" font-weight="400" fill="#526661" text-anchor="start">相对仅偶特征（E）</text>
+<text x="206" y="126" font-size="14" font-weight="600" fill="#02786e" text-anchor="start">MotionSense</text>
+<line x1="769.0652589826184" x2="853.602032865543" y1="122" y2="122" stroke="#02786e" stroke-width="3" />
+<line x1="769.0652589826184" x2="769.0652589826184" y1="117" y2="127" stroke="#02786e" stroke-width="1.5" />
+<line x1="853.602032865543" x2="853.602032865543" y1="117" y2="127" stroke="#02786e" stroke-width="1.5" />
+<circle cx="810.6471782094565" cy="122" r="4.5" fill="#02786e"/>
+<text x="925" y="127" font-size="15" font-weight="700" fill="#02786e" text-anchor="middle">+3.17</text>
+<text x="206" y="155" font-size="14" font-weight="600" fill="#ab4d19" text-anchor="start">UCI HAR</text>
+<line x1="751.5388236403785" x2="870.0821495459481" y1="151" y2="151" stroke="#ab4d19" stroke-width="3" />
+<line x1="751.5388236403785" x2="751.5388236403785" y1="146" y2="156" stroke="#ab4d19" stroke-width="1.5" />
+<line x1="870.0821495459481" x2="870.0821495459481" y1="146" y2="156" stroke="#ab4d19" stroke-width="1.5" />
+<circle cx="813.0616921368334" cy="151" r="4.5" fill="#ab4d19"/>
+<text x="925" y="156" font-size="15" font-weight="700" fill="#ab4d19" text-anchor="middle">+3.27</text>
+<line x1="30" x2="984" y1="178" y2="178" stroke="#d1dcd5" stroke-width="1" />
+<text x="30" y="223" font-size="18" font-weight="700" fill="#173832" text-anchor="start">B　固定权重叠加</text>
+<text x="30" y="246" font-size="14" font-weight="400" fill="#526661" text-anchor="start">相对 matched LS10</text>
+<text x="206" y="220" font-size="14" font-weight="600" fill="#02786e" text-anchor="start">MotionSense</text>
+<line x1="623.4211959172574" x2="703.241508081458" y1="216" y2="216" stroke="#02786e" stroke-width="3" />
+<line x1="623.4211959172574" x2="623.4211959172574" y1="211" y2="221" stroke="#02786e" stroke-width="1.5" />
+<line x1="703.241508081458" x2="703.241508081458" y1="211" y2="221" stroke="#02786e" stroke-width="1.5" />
+<circle cx="666.616215592772" cy="216" r="4.5" fill="#02786e"/>
+<text x="925" y="221" font-size="15" font-weight="700" fill="#02786e" text-anchor="middle">-2.69</text>
+<text x="206" y="249" font-size="14" font-weight="600" fill="#ab4d19" text-anchor="start">UCI HAR</text>
+<line x1="375.74262364676105" x2="649.0941550260973" y1="245" y2="245" stroke="#ab4d19" stroke-width="3" />
+<line x1="375.74262364676105" x2="375.74262364676105" y1="240" y2="250" stroke="#ab4d19" stroke-width="1.5" />
+<line x1="649.0941550260973" x2="649.0941550260973" y1="240" y2="250" stroke="#ab4d19" stroke-width="1.5" />
+<circle cx="515.1680198897137" cy="245" r="4.5" fill="#ab4d19"/>
+<text x="925" y="250" font-size="15" font-weight="700" fill="#ab4d19" text-anchor="middle">-8.86</text>
+<line x1="30" x2="984" y1="272" y2="272" stroke="#d1dcd5" stroke-width="1" />
+<text x="30" y="317" font-size="18" font-weight="700" fill="#173832" text-anchor="start">C　训练人员校准</text>
+<text x="30" y="340" font-size="14" font-weight="400" fill="#526661" text-anchor="start">相对 matched LS10</text>
+<text x="206" y="314" font-size="14" font-weight="600" fill="#02786e" text-anchor="start">MotionSense</text>
+<line x1="718.4636356084359" x2="738.1517406188086" y1="310" y2="310" stroke="#02786e" stroke-width="3" />
+<line x1="718.4636356084359" x2="718.4636356084359" y1="305" y2="315" stroke="#02786e" stroke-width="1.5" />
+<line x1="738.1517406188086" x2="738.1517406188086" y1="305" y2="315" stroke="#02786e" stroke-width="1.5" />
+<circle cx="729.9766733151703" cy="310" r="4.5" fill="#02786e"/>
+<text x="925" y="315" font-size="15" font-weight="700" fill="#02786e" text-anchor="middle">-0.11</text>
+<text x="206" y="343" font-size="14" font-weight="600" fill="#ab4d19" text-anchor="start">UCI HAR</text>
+<line x1="693.5645523304362" x2="735.5146063087119" y1="339" y2="339" stroke="#ab4d19" stroke-width="3" />
+<line x1="693.5645523304362" x2="693.5645523304362" y1="334" y2="344" stroke="#ab4d19" stroke-width="1.5" />
+<line x1="735.5146063087119" x2="735.5146063087119" y1="334" y2="344" stroke="#ab4d19" stroke-width="1.5" />
+<circle cx="719.1613522364876" cy="339" r="4.5" fill="#ab4d19"/>
+<text x="925" y="344" font-size="15" font-weight="700" fill="#ab4d19" text-anchor="middle">-0.55</text>
+<text x="28" y="454" font-size="14" font-weight="400" fill="#173832" text-anchor="start">A 只评估已知属于步态的窗口；B、C 从六类中预测，仅在原冠军是步态时重排。三行回答的问题不同。</text>
+<text x="28" y="478" font-size="13" font-weight="400" fill="#526661" text-anchor="start">MotionSense 24 人；UCI 17 名开发人员。两库独立拟合；均未用于全新外部验证。</text>
+</g></svg>

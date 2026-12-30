@@ -1,0 +1,13 @@
+{
+  "zip_sha256": "50ee374b151d27acb4c17217932b5278b89b89742981a60242affeb76c08b6e8",
+  "rows": 2124,
+  "lp_checks": 119,
+  "max_lp_error": 1.6653345369377348e-16,
+  "source_members": 36,
+  "source_folds": [
+    1,
+    2,
+    3
+  ],
+  "historical_source_oof_only": true
+}

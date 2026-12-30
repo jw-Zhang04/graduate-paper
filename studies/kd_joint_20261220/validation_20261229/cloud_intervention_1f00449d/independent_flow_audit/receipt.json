@@ -1,0 +1,59 @@
+{
+  "flow": {
+    "raw_endpoints": 303048,
+    "ties": 0,
+    "replay_rows": 856,
+    "max_abs_error": 7.105427357601002e-15,
+    "physical_windows_people": {
+      "AICOS": [
+        1780,
+        16
+      ],
+      "MOT": [
+        10529,
+        18
+      ],
+      "WISDM": [
+        16017,
+        36
+      ],
+      "KU": [
+        2698,
+        13
+      ]
+    },
+    "bootstrap_seed": 812777,
+    "bootstrap_draws": 10000
+  },
+  "wisdm": {
+    "verified_windows": 16017,
+    "people": 36,
+    "pairs": 6405,
+    "max_gap_ns": 120849610,
+    "min_observations": 39,
+    "gyro_proxy_error": 8.881784197001252e-16,
+    "high_agreement": 6405,
+    "acc_distance_error": 1.5543122344752192e-15,
+    "close_agreement": 6405
+  },
+  "certificates": {
+    "records": 1328,
+    "max_abs_errors": {
+      "r": 8.881784197001252e-16,
+      "c": 8.881784197001252e-16,
+      "t": 1.7763568394002505e-15,
+      "w": 3.552713678800501e-15
+    },
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 661
+  },
+  "input_sha256": {
+    "C:\\Users\\ASUS\\Downloads\\HAR_Intervention_1f00449d.zip": "50ee374b151d27acb4c17217932b5278b89b89742981a60242affeb76c08b6e8",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\mechanism_20261222\\projection\\boundary\\matched\\folds.csv": "91145ae64ada2fe13ead7a647aecfcec4800235bccfe11f32b689cfde8b52259",
+    "D:\\Work\\毕业论文\\data\\WISDM_507.zip": "1cf32e8d3a0ecc101bd299fba22545273dcb7de1c9565e0b7844abdfbc6b1695",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\independent_20261222\\results\\train.csv": "502d22b9952fa996151aff62936f4272c15c3692aaadf2528f5a3c06e0e783b9",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\MOT\\train.csv.gz": "277909deab6eacccaa222a069473782587bfa145b439305784006a6c1e9e3d83",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\WISDM\\train.csv.gz": "0b460825a6f4870f53ddc276ac27f05727ca3469beaf84e70d33724d695f2d62",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\KU\\train.csv.gz": "2fc7a8410d8cade86bddb690feecded5b6873361687242fe05501e06efcb6146"
+  }
+}

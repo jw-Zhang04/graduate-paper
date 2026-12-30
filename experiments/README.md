@@ -30,9 +30,9 @@
 
 **重采样后的三秒钟，在原始记录的哪里？**（`recording_provenance/README.md`）从原始陀螺仪逐窗复原公开基准，量化源时段错配对辅助训练和测试时段排除的影响，并筛选了三条其他路线。
 
-**相同误报次数下的动作检出与确认时延**（`fogstar_matched/README.md`）在两批共 27 位独立测试人员的公开记录上对比五种规则，并检查时钟起点能否改变排名。**两页研究简报**（`fogstar_matched/等误报公开队列验证.docx`）
+**相同误报次数下的动作检出与确认时延**（[本机历史归档与复现说明](../archives/整理_20261229/legacy_experiments_README.md#fogstar-matched)）在两批共 27 位独立测试人员的公开记录上对比五种规则，并检查时钟起点能否改变排名。**两页研究简报**（归档内 `legacy_experiments/experiments/fogstar_matched/等误报公开队列验证.docx`）
 
-**推理频率与动作确认持续时间**（`confirmation_limits/README.md`）用 OPPORTUNITY、HAPT 和 Daphnet 的实际预测区分提频带来的额外检查机会、证据跨度变化与错误通知代价。**研究报告**（`confirmation_limits/Auto_Research_研究汇总报告.docx`）
+**推理频率与动作确认持续时间**（[本机历史归档与复现说明](../archives/整理_20261229/legacy_experiments_README.md#confirmation-limits)）用 OPPORTUNITY、HAPT 和 Daphnet 的实际预测区分提频带来的额外检查机会、证据跨度变化与错误通知代价。**研究报告**（归档内 `legacy_experiments/experiments/confirmation_limits/Auto_Research_研究汇总报告.docx`）
 
 **同等提前确认率下的漏检**（`matched_early/README.md`）在 S1–S3 选定平滑参数，在 S4 的五段日常活动记录上评价跨人表现。
 

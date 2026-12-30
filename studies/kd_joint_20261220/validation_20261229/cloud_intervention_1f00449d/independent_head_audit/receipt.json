@@ -1,0 +1,16 @@
+{
+  "source": "C:\\Users\\ASUS\\Downloads\\HAR_Intervention_1f00449d.zip",
+  "source_sha256": "50ee374b151d27acb4c17217932b5278b89b89742981a60242affeb76c08b6e8",
+  "source_bytes": 65981488,
+  "endpoints": 24,
+  "double_shadow_window_records": 124096,
+  "swapped": 23126,
+  "true_class_swaps": 2981,
+  "max_entropy_error": 2.220446049250313e-15,
+  "reported_meta_suboptimality_max": 1.0351450867802918e-09,
+  "meta_bound_conditional": "L2=.001 all coefficients including intercept, assumes saved norm is exact; no head weights/train features saved; no independent gradient replay",
+  "aggregation": "mean seeds within person, mean people within library, equal AICOS/MOT/WISDM",
+  "note": "posthoc shadow uses only P6 predicted top1; true labels evaluation only; argmax and logit multisets exact; NLL/Brier change",
+  "no_training": true,
+  "no_weights_or_logits_extracted": true
+}

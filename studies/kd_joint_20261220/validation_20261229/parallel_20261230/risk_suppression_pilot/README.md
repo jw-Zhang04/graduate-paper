@@ -1,0 +1,27 @@
+# Strict negative rival suppression — complete local GPU receipt
+2026-12-30. 18/18 all-source preflight cells passed before formal fits; 144/144 new width1 CNN train endpoints, 450×48 each, 64,800 updates, no failed fits, no h0 or additional outer/external data; 1,120 person×seed×arm rows, 1,820 paired diagnostic rows. Seeds38101/38102, source OOF caches reused (shared earlier CE seed37100). 70 people, 28,326 physical paired evaluation windows. 144 weights and targets verified via SHA; independent CPU forward replay all 144 argmax exactly unchanged, max abs logit errors AICOS 4.5299530e−6, MOT 3.8146973e−6, WISDM 2.8610230e−6. No previous weights/raw signals copied. Source 22-file hashes and exact 18 source recipe hashes retained. Original prior script imported read-only, not rerun its training main. Training input assignment is per actual presentation, not one immutable vector per raw window.
+
+## Strict intervention verification (before outcomes)
+Frozen threshold TV≥.0005 and exposure≥20% all 18 cells. Mean AICOS/MOT/WISDM full-target TV/decrement .008530/.006835/.006468; exposure74.44%/58.99%/44.09%, RMS .015253/.014310/.015279. All five intervention arms share precise template multiset and matched TV, RMS, decrement/exposure, per-group (person,y,r) row-weight equality. Maximum row sum err2.22e−16, true mass err0, weighted trueclass receiving column error7.50e−16, maximum dangerous increment0, min valid probability1.06e−5. New seed theoretical maximum weighted capacity attained min99.9964% (AICOS), 100% MOT/WISDM. Cross-person same true-class balancing relaxes old person×action marginal contract; maximum person×action mean delta, per-cell mean AICOS .0219/MOT .0146/WISDM .0177. Parent independent source audits quantify smaller actual matched-vs-shuffled alignment difference, and receiving-second-rival risk; see independent_* folders. Total suppression exposure is not actual teacher alignment support.
+
+## Frozen principal F1 contrasts (pp)
+Intervals descriptive, conditional on data, fixed training models and shared OOF caches. 10k participant bootstrap, independent within-library streams, equal library weighting.
+
+| contrast | diff | 95% interval | 98.333% sensitivity | AICOS/MOT/WISDM | seed38101/38102 | persons +/0/− |
+|---|---:|---|---|---|---|---|
+| Suppress6−P3 | +.08784 | [−.356,+.549] | [−.453,+.658] | +.096/+.303/−.136 | −.242/+.418 | 32/0/38 |
+| Suppress6−Shuffle6 | +.17566 | [−.289,+.653] | [−.398,+.759] | +.278/+.357/−.108 | +.259/+.092 | 38/0/32 |
+| Suppress6−StudentOnlyNeg | +.26587 | [−.239,+.790] | [−.373,+.900] | +.040/+.387/+.371 | −.156/+.688 | 35/0/35 |
+| Suppress6−Suppress3 | +.20673 | [−.219,+.635] | [−.305,+.742] | +.341/+.199/+.080 | +.035/+.378 |40/0/30 |
+| (S6−Shuffle6)−(S3−Shuffle3) | +.35872 | [−.286,+1.022] | [−.422,+1.173] | +1.145/+.602/−.671 | +.177/+.541 |37/0/33 |
+
+Equal-library means LS10 78.913/P3 79.199/P6 79.076/Shuffle3 79.263/Shuffle6 79.111/StudentOnlyNeg 79.021/Suppress3 79.080/Suppress6 79.286. Near-identical Shuffle3 competitor: no meaningful ranking conclusion. Predeclared extension gate in independent_check (all three principal estimates≥+.25pp and ≥2 positive libraries) fails first two; no scale-up based on these development outcomes. Suppress6−LS10 F1+.374[−.426,+1.046] and NLL−.03049[−.04541,−.01571]; Brier−.00107 interval crosses zero. Suppress6−P6 F1+.210[−.313,+.703]. Probability loss under fixed temperature not proof of meaningful recognition improvements. Suppress6−Suppress3 all library and seed point estimates positive, but interval crosses zero; NLL+.00395/Brier+.00150 likewise intervals cross zero.
+
+## Competition diagnostics
+Evaluation rival fixed from highest incorrect P3 logit, NOT the training OOF rival, so P3 baseline O state is structurally zero. Do not treat Suppress6−P3 O>0 itself as specific support for competition loss.
+* Suppress6−P3 accuracy+.01484 pp (corrected1.51922 vs damaged1.50438), binary+.14398, O+.12914[+.066,+.199], alternate strongest wrong class+6.15516 pp. NLL2−.002157, NLL_other+.003173[+.000962,+.005103], total+.001016; NLL_other is P3 reference-rival-dependent. Local probability change may be offset, no proof of causal other-class mediation.
+* Suppress6−Shuffle6 acc+.16447 pp (corrected1.86907 vs damaged1.70459), binary+.08193, O−.08254[−.18180,+.00689], NLL_other−.001259[−.003677,+.000810], total NLL−.00432[−.01188,+.00227], Brier−.00247 cross zero.
+* Suppress6−StudentOnlyNeg acc+.19030 pp (corrected1.70174 vs damaged1.51145), O−.06369[−.16474,+.03980], NLL−.001113/Brier−.002193 both cross zero. Suppress6−Suppress3 binary+.11338, acc+.16703, O−.05365; all describe differences, not established mediation. Strict danger decrement may raise other competitor logits despite matched global receiving marginals; SOURCE-only placement audits separate from terminal actual error flow.
+
+## Files
+PROTOCOL.md, risk.py and FROZEN_SHA256.csv bound before preflight; SOURCE_SHA256.csv, preflight tables, RECIPE_SHA256.csv, PREFLIGHT_PASS and 18 recipe NPZs frozen source-only. Runs contain 144 unique fit weights/logits/loss arrays, query-row indices and target/weight hashes. train stdout/stderr logs, score.py/SCORER_SHA256.csv, person_scores.csv, levels.csv, paired_diagnostics[_person].csv, seed_contrasts.csv, verify_replay.py/replay_qa.csv. Independent auditor produced additional folders independent_* not overwritten. Primary manifest tracks only my artifacts, not independent auditor directories. No posthoc retuning, no new algorithm declared.

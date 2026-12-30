@@ -1,0 +1,3 @@
+dataset,pure_endpoints_different,half_endpoints_different,difference_removed,threshold_lt_quarter,removed_of_full_disagreement_percent
+MOT,10.82335416,5.55169842,5.27165574,5.55169842,48.70630359
+UCI,11.78361677,5.60609067,6.17752610,5.60609067,52.42470307

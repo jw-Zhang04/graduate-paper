@@ -1,0 +1,10 @@
+{
+  "archive": "journal_20261226/delivery/external_validation/HAR_InclusiveHAR_28套LS_KDplus冻结源权重及联合外验合同.zip",
+  "sha256": "6891f1d27e23e8c72c8649b4c3b13dfdece81e6f9d544159bb0fceb6787897e3",
+  "manifest_members": 56,
+  "ls_weights": 12,
+  "kd_weights": 16,
+  "schema_unverified": true,
+  "history_mhealth_used": true,
+  "target_executed": false
+}

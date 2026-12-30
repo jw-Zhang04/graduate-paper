@@ -1,0 +1,36 @@
+{
+  "source_windows_people": {
+    "AICOS": [
+      1780,
+      16
+    ],
+    "MOT": [
+      10529,
+      18
+    ],
+    "WISDM": [
+      16017,
+      36
+    ],
+    "KU": [
+      2698,
+      13
+    ]
+  },
+  "close_pair_count": 6427,
+  "comparison_rows": 51416,
+  "endpoint_rows": 25708,
+  "unique_source_people": 74,
+  "tie_endpoints": 0,
+  "tie_other_seed_anchor_wrong": 0,
+  "bootstrap_seed": 30012026,
+  "bootstrap_draws": 20000,
+  "input_sha256": {
+    "C:\\Users\\ASUS\\Downloads\\HAR_Intervention_1f00449d.zip": "50ee374b151d27acb4c17217932b5278b89b89742981a60242affeb76c08b6e8",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\mechanism_20261222\\projection\\boundary\\matched\\folds.csv": "91145ae64ada2fe13ead7a647aecfcec4800235bccfe11f32b689cfde8b52259",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\independent_20261222\\results\\train.csv": "502d22b9952fa996151aff62936f4272c15c3692aaadf2528f5a3c06e0e783b9",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\MOT\\train.csv.gz": "277909deab6eacccaa222a069473782587bfa145b439305784006a6c1e9e3d83",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\WISDM\\train.csv.gz": "0b460825a6f4870f53ddc276ac27f05727ca3469beaf84e70d33724d695f2d62",
+    "D:\\Work\\毕业论文\\studies\\kd_joint_20261220\\selection\\results\\KU\\train.csv.gz": "2fc7a8410d8cade86bddb690feecded5b6873361687242fe05501e06efcb6146"
+  }
+}

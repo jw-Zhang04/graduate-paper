@@ -1,0 +1,11 @@
+{
+  "source_members": 27,
+  "groups": 1638,
+  "lp_max_abs_error": 4.440892098500626e-16,
+  "source_only": true,
+  "half_cap": 0.5,
+  "old_sampling_seeds": [
+    37101,
+    37102
+  ]
+}

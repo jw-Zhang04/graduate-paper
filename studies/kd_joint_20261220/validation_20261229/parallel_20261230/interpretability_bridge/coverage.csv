@@ -1,0 +1,17 @@
+ds,anchor_designated_strongest,anchor_correct,endpoint_rows,people
+AICOS,False,False,162,13
+AICOS,False,True,336,14
+AICOS,True,False,271,14
+AICOS,True,True,611,13
+KU,False,False,173,12
+KU,False,True,606,13
+KU,True,False,425,12
+KU,True,True,1236,13
+MOT,False,False,470,18
+MOT,False,True,2847,18
+MOT,True,False,466,18
+MOT,True,True,5597,18
+WISDM,False,False,141,22
+WISDM,False,True,387,25
+WISDM,True,False,2440,28
+WISDM,True,True,9540,29

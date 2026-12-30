@@ -1,0 +1,9 @@
+ds,close,pairs,subjects
+AICOS,False,406,16
+AICOS,True,345,14
+KU,False,551,13
+KU,True,610,13
+MOT,False,1965,16
+MOT,True,2345,18
+WISDM,False,3278,35
+WISDM,True,3127,29

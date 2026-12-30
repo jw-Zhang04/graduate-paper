@@ -1,0 +1,10 @@
+{
+  "zip_sha256": "50ee374b151d27acb4c17217932b5278b89b89742981a60242affeb76c08b6e8",
+  "source_windows": 31024,
+  "people": 83,
+  "model_endpoints": 144,
+  "paired_person_seed_contrasts": 996,
+  "max_saved_metric_error": 1.4210854715202004e-14,
+  "new_training": 0,
+  "bootstrap": 10000
+}

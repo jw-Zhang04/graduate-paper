@@ -1,0 +1,5 @@
+scope,AICOS,KU,MOT,WISDM
+close,14,13,18,29
+far,16,13,16,35
+high_minus_low_close,13,13,18,28
+near_minus_far,12,13,16,27

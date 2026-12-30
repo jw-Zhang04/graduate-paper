@@ -1,0 +1,13 @@
+ds,signal,n,people,duplicates,cross_person,cross_class,max_repeat
+AICOS,acc,1780,16,0,0,0,1
+AICOS,gyro,1780,16,0,0,0,1
+AICOS,both,1780,16,0,0,0,1
+MOT,acc,10529,18,102,0,0,2
+MOT,gyro,10529,18,102,0,0,2
+MOT,both,10529,18,102,0,0,2
+WISDM,acc,16017,36,0,0,0,1
+WISDM,gyro,16017,36,0,0,0,1
+WISDM,both,16017,36,0,0,0,1
+KU,acc,2698,13,0,0,0,1
+KU,gyro,2698,13,0,0,0,1
+KU,both,2698,13,0,0,0,1
