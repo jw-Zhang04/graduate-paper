@@ -1,0 +1,40 @@
+{
+  "physical_train_6_sha256": "bc6c762afc35b5d4363d8e741b982031e7b2066a0e8f0e7b3aa8c73e83f78961",
+  "physical_eval_3_sha256": "86081c653440a048f839a583fdbbd0bba3ac14071f09dc26bc1eb69bb2f12d78",
+  "physical_train_strides": [
+    2400,
+    4,
+    400
+  ],
+  "train_sha256": "c4266d035dac425e615a6bea137025561aad534dc93765179574210ac1b214bf",
+  "eval_sha256": "66f3328351c6a41d739293cc30e463b4fd71f0d1f0db27df7af22c1f35dd469b",
+  "ds": "MOT",
+  "source_people": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23
+  ],
+  "train_rows": 10529,
+  "eval_rows": 8072,
+  "verified_raw_archive": "bc632abddbb1e92db31daa7b740710bc8f756f90febe385e6f1dc32ff8d92285",
+  "source_ledger_hashes": {
+    "train": "4fce9b57af05b5bef53d9b1a31155371f893a1bb845ea4ed3d6eb5bdce7fee65",
+    "eval": "04dcf61f1c15911fb5e30fd800e19905a317f0e9781d566a8d1900edbdbc56fd"
+  },
+  "outer_h0_sensor_or_labels_opened": false
+}

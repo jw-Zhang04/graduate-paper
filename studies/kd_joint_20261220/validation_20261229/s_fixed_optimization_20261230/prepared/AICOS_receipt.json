@@ -1,0 +1,38 @@
+{
+  "physical_train_6_sha256": "f01d7618e06dc0d706d80e76e7d1d608a8ab99c6c30cc85b00ba3dca1d447e14",
+  "physical_eval_3_sha256": "105dbf2b69658b81f70d76cce12d5afbcf41761c404275063a55914a2c80f046",
+  "physical_train_strides": [
+    2400,
+    24,
+    4
+  ],
+  "train_sha256": "7dcaf15cb6a8d10ba4c44355a59757745a512711398cfa4622a5254341ed37d7",
+  "eval_sha256": "d416827ca008a11ac8d3fc61da838b92eaeaced1a180dacb3967760eb5f9595b",
+  "ds": "AICOS",
+  "source_people": [
+    5,
+    6,
+    7,
+    15,
+    16,
+    17,
+    20,
+    27,
+    37,
+    43,
+    44,
+    47,
+    68,
+    97,
+    101,
+    104
+  ],
+  "train_rows": 1780,
+  "eval_rows": 1807,
+  "verified_raw_archive": "ac920505f76a2bfa096c08d8a62d78a980de71d0a7caf58a9924f6c2ba644a73",
+  "source_ledger_hashes": {
+    "train": "47f0e90f0508558f1b239b30b8cfa6adccae736704eb712e012d95f0c63059db",
+    "eval": "468476dbebbbec722f13b1d73665836747b0f722623e7fc83410ebbf271a8dbf"
+  },
+  "outer_h0_sensor_or_labels_opened": false
+}

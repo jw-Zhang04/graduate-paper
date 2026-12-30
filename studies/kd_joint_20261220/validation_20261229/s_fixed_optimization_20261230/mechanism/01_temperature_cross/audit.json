@@ -1,0 +1,14 @@
+{
+  "source_sha": "dd63214e7a02156f1f70d72c1556495205e6725a4c6a4bf8013ec67ad6e0752d",
+  "fits": 0,
+  "temperatures_fit": 0,
+  "shards": 96,
+  "people": 112,
+  "unique_source_dataset_windows": 38267,
+  "seed_window_rows": 229602,
+  "reference_max_error": 4.9971138338378296e-12,
+  "checks": 5376,
+  "scores_equal_argmax": true,
+  "aligned_within_same_shard": true,
+  "bootstrap": "10000 paired people resampled within library, subject-level seed averages, equal library weighting, conditional on realized fits, no correction"
+}

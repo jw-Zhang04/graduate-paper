@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "MOT": {
+      "source_train": 10529,
+      "source_eval": 8072,
+      "gyro_eval_valid": 8072,
+      "gyro_available_reason": "matched physical rows",
+      "train_sha256": "c4266d035dac425e615a6bea137025561aad534dc93765179574210ac1b214bf",
+      "eval_sha256": "66f3328351c6a41d739293cc30e463b4fd71f0d1f0db27df7af22c1f35dd469b"
+    },
+    "KU": {
+      "source_train": 2698,
+      "source_eval": 2698,
+      "gyro_eval_valid": 0,
+      "gyro_available_reason": "KU boundary only; physical gyro cache not present, no inferential gyro arm",
+      "train_sha256": "20feed821493bff52e1435b91be4d4dfc482e243356caf007229e1b03d256522",
+      "eval_sha256": "20feed821493bff52e1435b91be4d4dfc482e243356caf007229e1b03d256522"
+    },
+    "AICOS": {
+      "source_train": 1780,
+      "source_eval": 1807,
+      "gyro_eval_valid": 1780,
+      "gyro_available_reason": "matched physical rows",
+      "train_sha256": "7dcaf15cb6a8d10ba4c44355a59757745a512711398cfa4622a5254341ed37d7",
+      "eval_sha256": "d416827ca008a11ac8d3fc61da838b92eaeaced1a180dacb3967760eb5f9595b"
+    },
+    "WISDM": {
+      "source_train": 16017,
+      "source_eval": 16054,
+      "gyro_eval_valid": 0,
+      "gyro_available_reason": "no paired eval identity",
+      "train_sha256": "60a20f3963c14fb6a8ed878dcc097eb19ca78674f30f9b7978abb8b43f953460",
+      "eval_sha256": "f690ab022f2da5fea8bc468b4276ecb419c336388d2d020166cfdbebe2bd94e1"
+    }
+  },
+  "protocol_sha256": "1b5f87944f460dc74842ba599de46f716451e7e4de3b2f0206d6c78b5188f995",
+  "pair_code_sha256": "fffe7bddf2d470d6ad73288584ad58308c968943434fa06a5597aa93da5fbb16",
+  "files": {
+    "coverage.csv": "9004adc5d9e868a57d63438ab55e8b03dfcc9bb3cc8b51d5a7552271d712ddb9",
+    "pair_ledger.csv.gz": "6e096044448778ddabcba3f122bad2b22bdc592184a00d30b2c876b1f40bcd5b",
+    "source_thresholds.csv": "7bae9db55e0a7ab33d75c4a475d8f63bfef9a47a747f2cb496ab84cb648d1fca"
+  },
+  "predictions_read": false
+}

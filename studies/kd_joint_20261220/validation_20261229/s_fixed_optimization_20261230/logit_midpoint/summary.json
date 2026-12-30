@@ -1,0 +1,70 @@
+{
+  "completed_cells": 18,
+  "expected_cells": 18,
+  "complete": true,
+  "missing_cells": [],
+  "persons": {
+    "AICOS": 16,
+    "MOT": 18,
+    "WISDM": 36
+  },
+  "equal_library": {
+    "Qhalf_minus_Zmid_F1": {
+      "mean": 0.06185564700389451,
+      "lo": -0.40201766444244214,
+      "hi": 0.549716593772776
+    },
+    "Qhalf_minus_Zmid_NLL": {
+      "mean": 0.0013405896772498887,
+      "lo": -0.004500629803617926,
+      "hi": 0.007164197281346746
+    },
+    "Zmid_inevitable_mix_NLL": {
+      "mean": -0.0037264741253851402,
+      "lo": -0.004238046407018648,
+      "hi": -0.0032574596597362716
+    },
+    "argmax_disagreement_pp": {
+      "mean": 3.3681697621679176,
+      "lo": 2.823765139231501,
+      "hi": 3.9627052711509703
+    },
+    "Qhalf_correction_pp": {
+      "mean": 1.3579155382747237,
+      "lo": 1.0177011284480366,
+      "hi": 1.7544563520261276
+    },
+    "Qhalf_damage_pp": {
+      "mean": 1.3318971490004363,
+      "lo": 1.02420540062083,
+      "hi": 1.6542715316783903
+    }
+  },
+  "by_dataset": {
+    "AICOS": {
+      "Qhalf_minus_Zmid_F1": 0.1409046822516904,
+      "Qhalf_minus_Zmid_NLL": 0.001513952857306719,
+      "Zmid_inevitable_mix_NLL": -0.007439377660848623,
+      "argmax_disagreement_pp": 6.334207819614155,
+      "Qhalf_correction_pp": 2.2836753013996343,
+      "Qhalf_damage_pp": 2.2448300032005997
+    },
+    "MOT": {
+      "Qhalf_minus_Zmid_F1": 0.34864834013057233,
+      "Qhalf_minus_Zmid_NLL": 0.0009743182381834492,
+      "Zmid_inevitable_mix_NLL": -0.001664090690064117,
+      "argmax_disagreement_pp": 1.4948009560718043,
+      "Qhalf_correction_pp": 0.8233620120159343,
+      "Qhalf_damage_pp": 0.5574255119406115
+    },
+    "WISDM": {
+      "Qhalf_minus_Zmid_F1": -0.3039860813705792,
+      "Qhalf_minus_Zmid_NLL": 0.001533497936259498,
+      "Zmid_inevitable_mix_NLL": -0.0020759540252426804,
+      "argmax_disagreement_pp": 2.2755005108177917,
+      "Qhalf_correction_pp": 0.9667093014086022,
+      "Qhalf_damage_pp": 1.193435931860098
+    }
+  },
+  "interpretation": "Zmid NLL Jensen/Bhattacharyya advantage is mathematically unavoidable, not evidence of knowledge; Qhalf\u2212Zmid residual is only nonlinearity of paired training trajectory, not gyro-specific causal evidence. Bootstrap conditional on fitted models."
+}

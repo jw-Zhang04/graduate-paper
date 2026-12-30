@@ -1,0 +1,101 @@
+{
+  "expected_cells": 18,
+  "observed_cells": 18,
+  "unique_people": 70,
+  "unique_val_windows": 25933,
+  "normalized_input_receipt": "full/input_receipts.csv",
+  "maximum_replay_abs_error": 3.81469726562e-06,
+  "max_static_ce_fd_error": 4.0141501234099995e-15,
+  "max_margin_fd_error": 8.14397438376e-11,
+  "max_real_group_weighted_mean_error": 3.48160033721e-09,
+  "max_null_mean_error": 8.08084881863e-18,
+  "max_null_energy_error": 2.71050543121e-20,
+  "minimum_null_moved_mass": 0.983466728473,
+  "max_half_head_error": 2.54903991059e-10,
+  "comparators_coverage": [
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "M3-P3",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "M6-P6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "Qhalf-M6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "S3-M3",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "S6-M6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "anchor_margin",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "Qhalf-M6",
+      "predictor": "null_avg",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "M3-P3",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "M6-P6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "Qhalf-M6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "S3-M3",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "S6-M6",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "anchor_margin",
+      "count": 140,
+      "size": 140
+    },
+    {
+      "actual": "S6-M6",
+      "predictor": "null_avg",
+      "count": 140,
+      "size": 140
+    }
+  ]
+}

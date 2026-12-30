@@ -1,0 +1,111 @@
+{
+  "complete": true,
+  "completed_cells": [
+    [
+      "AICOS",
+      "T12_V3",
+      25101
+    ],
+    [
+      "AICOS",
+      "T12_V3",
+      25102
+    ],
+    [
+      "AICOS",
+      "T13_V2",
+      25101
+    ],
+    [
+      "AICOS",
+      "T13_V2",
+      25102
+    ],
+    [
+      "AICOS",
+      "T23_V1",
+      25101
+    ],
+    [
+      "AICOS",
+      "T23_V1",
+      25102
+    ],
+    [
+      "MOT",
+      "T12_V3",
+      25101
+    ],
+    [
+      "MOT",
+      "T12_V3",
+      25102
+    ],
+    [
+      "MOT",
+      "T13_V2",
+      25101
+    ],
+    [
+      "MOT",
+      "T13_V2",
+      25102
+    ],
+    [
+      "MOT",
+      "T23_V1",
+      25101
+    ],
+    [
+      "MOT",
+      "T23_V1",
+      25102
+    ],
+    [
+      "WISDM",
+      "T12_V3",
+      25101
+    ],
+    [
+      "WISDM",
+      "T12_V3",
+      25102
+    ],
+    [
+      "WISDM",
+      "T13_V2",
+      25101
+    ],
+    [
+      "WISDM",
+      "T13_V2",
+      25102
+    ],
+    [
+      "WISDM",
+      "T23_V1",
+      25101
+    ],
+    [
+      "WISDM",
+      "T23_V1",
+      25102
+    ]
+  ],
+  "missing_cells": [],
+  "fits": 72,
+  "updates": 86400,
+  "unique_people": {
+    "AICOS": 16,
+    "MOT": 18,
+    "WISDM": 36
+  },
+  "unique_window_count": {
+    "AICOS": 1807,
+    "MOT": 8072,
+    "WISDM": 16054
+  },
+  "bootstrap": "10000 paired subject draws within dataset, conditional on fitted model and seed coverage; no multiplicity adjustment",
+  "score_tables": "comprehensive source-only paired completed-cell results",
+  "scope": "pilot only; no candidate tuning"
+}

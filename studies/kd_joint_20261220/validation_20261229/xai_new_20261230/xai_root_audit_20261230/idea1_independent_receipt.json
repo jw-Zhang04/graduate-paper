@@ -1,0 +1,8 @@
+{
+  "same_seed_cross_method_counterexample_pairs": 1735,
+  "cross_seed_same_arm_counterexample_pairs": 1489,
+  "total": 3224,
+  "primary_main3_bound_difference_pp": -0.05164785397633387,
+  "endpoint_groups": 24,
+  "validation": "exact matches every person\u00d7contrast\u00d7seed row using independent counter aggregation"
+}

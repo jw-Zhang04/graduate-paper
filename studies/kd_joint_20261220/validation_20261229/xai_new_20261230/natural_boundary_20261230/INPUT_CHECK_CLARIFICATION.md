@@ -1,0 +1,1 @@
+Pre-score implementation clarification: exact physical arrays and coordinate/record identity required. Due to historically documented MOT train/eval normalization storage layout, their normalized float32 paired versions may differ by ≤2e−6, while independently recorded train/eval array hashes and physical material remain exact. No pilot results have been read.

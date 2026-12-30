@@ -1,0 +1,17 @@
+{
+  "commit": "eb088521ff6c8e66fca0f6b0b15b7c3f4aba9294",
+  "inputs": [
+    {
+      "path": "integrated_20261230/tables/scores_person.csv.gz",
+      "url": "https://raw.githubusercontent.com/jw-Zhang04/graduate-paper/eb088521ff6c8e66fca0f6b0b15b7c3f4aba9294/studies/kd_joint_20261220/validation_20261229/integrated_20261230/tables/scores_person.csv.gz",
+      "sha256": "0edaa4d9a4c5f9d23a3f7fd182486a509e21aa7ded67e610db888d252555f3ab",
+      "bytes": 613298
+    },
+    {
+      "path": "student_check/people2027.csv",
+      "url": "https://raw.githubusercontent.com/jw-Zhang04/graduate-paper/eb088521ff6c8e66fca0f6b0b15b7c3f4aba9294/studies/kd_joint_20261220/validation_20261229/student_check/people2027.csv",
+      "sha256": "7b65f8774891a2526bb564394cd380fa0be03452fb146daf9035e0730c571b78",
+      "bytes": 19817
+    }
+  ]
+}

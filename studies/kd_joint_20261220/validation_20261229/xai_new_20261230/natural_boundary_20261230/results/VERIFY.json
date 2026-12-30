@@ -1,0 +1,9 @@
+{
+  "pairs": 48463,
+  "pair_arm_seed_rows": 678482,
+  "all_row_identifiers_match": true,
+  "exact_rank_split_reverse_both_recalc": true,
+  "all_margin_recalc": true,
+  "interaction_aggregation_recalc": true,
+  "verified_pair_score_sha256": "2455cc71e80923b042e07c3f7341405fef0a908117ff48889ef97466d093303f"
+}

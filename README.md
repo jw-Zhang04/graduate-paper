@@ -1,8 +1,12 @@
 # 轻量惯性人体活动识别与知识蒸馏
 
-**[第二轮四阶段复盘与改进建议](studies/kd_joint_20261220/validation_20261229/REVIEW_20261230.md)** · [实验方案](studies/kd_joint_20261220/validation_20261229/README.md) · [固定预算](studies/kd_joint_20261220/validation_20261229/FIXED_RESULTS.md) · [独立选参与基线比较](studies/kd_joint_20261220/validation_20261229/PERFORMANCE_RESULTS.md) · [研究索引](studies/kd_joint_20261220/README.md)
+**[当前研究框架、待验证假设与选型依据](studies/kd_joint_20261220/validation_20261229/THREE_DATASETS.md)** · [原四阶段复盘](studies/kd_joint_20261220/validation_20261229/REVIEW_20261230.md) · [实验方案](studies/kd_joint_20261220/validation_20261229/README.md) · [研究索引](studies/kd_joint_20261220/README.md)
 
-四库按人留出，112 人，学生部署时只读三轴加速度。树教师独立选参后，6.8K Prior6 和 25K SFixed6 的逐人宏 F1 分别为 **84.080%** 和 **85.066%**，比同宽低剂量 KD 高 0.527 和 0.227 个百分点。两库神经教师复核显示，逐窗监督降低了对数损失，但未稳定提高识别率。四库均参与过研发。[查看结果表与逐人指标](studies/kd_joint_20261220/validation_20261229/results/)
+[三轮研究综合](studies/kd_joint_20261220/validation_20261229/REPORT_20261230_三轮研究客观综合.md) · [独立复核与勘误](studies/kd_joint_20261220/validation_20261229/dot_review_20261230/README.md) · [近距动作配对数据](studies/kd_joint_20261220/validation_20261229/dot_review_20261230/boundary_check.csv)
+
+**主方法待定。** 研究训练时的角速度信息如何帮助仅使用加速度的轻量 CNN 识别新用户动作。MotionSense、WISDM 507、AICOS-HAR 各自按人留出，主表共 94 人。去重力的 KU-HAR 单列。6.8K 重点检验共享动作关系，25K 继续检验逐窗监督能否兼顾识别和概率质量。
+
+同宽学生的[独立选参比较](studies/kd_joint_20261220/validation_20261229/PERFORMANCE_RESULTS.md)衡量训练方案的收益，[固定预算对照](studies/kd_joint_20261220/validation_20261229/FIXED_RESULTS.md)检验收益来源。两份原始报告保留四库开发阶段口径。三库结果和新候选的源端先导分开见[当前研究框架](studies/kd_joint_20261220/validation_20261229/THREE_DATASETS.md)。
 
 ## 早期人员偏好与纠错研究
 

@@ -1,0 +1,9 @@
+{
+  "original_pairs": 48463,
+  "models": 168,
+  "scored_pair_arm_seed_rows": 678482,
+  "inputs": "archive 07/17 verified terminal logits; no model training",
+  "fixed_pair_sha256": "6e096044448778ddabcba3f122bad2b22bdc592184a00d30b2c876b1f40bcd5b",
+  "source_only": true,
+  "gyro_strata": "only MOT/AICOS"
+}

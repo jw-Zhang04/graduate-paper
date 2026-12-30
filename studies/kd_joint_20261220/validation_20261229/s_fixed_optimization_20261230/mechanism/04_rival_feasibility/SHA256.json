@@ -1,0 +1,13 @@
+{
+  "PROTOCOL.md": "a315e1b810bfa6ba6a59798944f00b0ef4a22406e5bd8c181b2a4c382a9aa949",
+  "README.md": "aae87018212993a8e1c32b424e908abe0c656ccfc66822d5b060f5aa108c0971",
+  "best_candidates.npz": "14c17dc86a105959ae68a8a98ff53f6d81cc32f0800438008ab52f37a3f1f2f8",
+  "bounds_by_cell.csv": "035456261cbd477ea7e1e6827d410e80fd00cf005ead65f9ad394ecb5e466e4a",
+  "bounds_verify.py": "4defd18a75e87e885830a5f874d8795c96b4bc91db235082e87e5e5d82aedef5",
+  "feasibility_by_branch.csv": "d386d697eab0ae252959e9eb4a80957b6115e305de0a01927a55e23b84286ab3",
+  "feasibility_by_cell.csv": "9dba9db8f83d5b6c938a9ec995ef64f3c2d451ebd58c90c8d25cb4374d7a65fd",
+  "run.log": "bc7dd4f0c67ed189c93c27838f816e8a0d0694fabf03aee3cf322eb6aecdae95",
+  "solve.py": "67633756640d2fcc4776536691140b08177eb5e9a0f38e05dfd5453c308fc5e1",
+  "sources.csv": "afcd1950adfd5f3a247c41178fe0a47cce23d52dee0c3d76a038cf0368df3b24",
+  "verification.json": "4c0af4abbe2a27132bbb7128aeff54d8f207bebb8efd8672bf328368d216f635"
+}
