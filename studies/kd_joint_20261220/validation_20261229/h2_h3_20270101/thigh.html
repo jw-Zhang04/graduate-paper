@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大腿与口袋手机 · 运动学实验台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#18323e;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1130px;margin:auto;padding:30px 20px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,4vw,32px);letter-spacing:.02em}h2{font-size:17px}
+p,small{color:#48606b}small{font-size:13px}button{background:#164958;color:white;cursor:pointer;border:0;padding:9px 16px;border-radius:7px;white-space:nowrap}
+.box{background:white;border:1px solid #dbe1dd;border-radius:14px;padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1.28fr;gap:16px}.row{display:flex;justify-content:space-between;align-items:center}
+input{accent-color:#00766d;width:100%;margin:6px 0 14px;cursor:pointer}
+output,b{font-variant-numeric:tabular-nums;color:#046f69;font-weight:650}
+svg{display:block;width:100%;overflow:visible}svg text{font-family:inherit;font-size:13px;fill:#3d5560}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.values div{background:#f0f6f5;padding:9px;border-radius:7px}.values b{display:block;font-size:20px}
+.key{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;margin:8px 0}
+.c1{color:#05756f}.c2{color:#af512c}.c3{color:#7047ab}
+footer{padding:18px 0}details{margin-top:16px}summary{cursor:pointer;font-weight:bold}
+@media(max-width:730px){.grid{grid-template-columns:1fr}.box{padding:14px}main{padding:18px 12px}.values b{font-size:17px}}
+</style>
+<main>
+<header><div><h1>大腿与口袋手机</h1><p>矢状面运动学 · 拖动相位，观察手机随大腿摆动时的信号</p></div><button id="reset">恢复示例</button></header>
+<div class="grid">
+<section class="box">
+<h2>01　从髋部到手机</h2>
+<svg viewBox="0 0 380 312" role="img" aria-label="髋部、大腿和手机位置示意，虚线为竖直参考，紫色为手机长轴">
+<path d="M155 10V295 M18 60H362" stroke="#b9c9c9" stroke-dasharray="4 5"/>
+<path d="M305 24v55m-6-8 6 8 6-8" fill="none" stroke="#48606b" stroke-width="2"/><text x="318" y="53">重力</text>
+<path id="arc" fill="none" stroke="#86b3ac" stroke-width="1.6" stroke-dasharray="3 4"/>
+<g id="thigh">
+<path d="M0 0V190" stroke="#e1eeed" stroke-width="49" stroke-linecap="round"/>
+<path d="M0 0V190" stroke="#127a72" stroke-width="4"/>
+<circle r="7" fill="#173d4a"/><circle cy="190" r="7" fill="#127a72"/>
+<g id="phone"><rect x="-14" y="-27" width="28" height="54" fill="#293849" rx="5"/>
+<rect x="-10" y="-21" width="20" height="39" rx="2" fill="#dfd3fb"/>
+<path d="M0 -37V37" stroke="#7147ae" stroke-width="2"/><circle r="3" fill="#293849"/></g></g>
+<path id="lead" stroke="#758b92" fill="none"/><g id="tags"><text id="hip" x="83">髋关节</text><text id="knee">膝方向</text><text id="sensor">手机</text></g>
+<text x="14" y="302">前进方向 →</text>
+</svg>
+<label for="phase" class="row">运动相位 <output id="now"></output></label><input id="phase" type="range" min="0" max="360" step="1" value="38">
+<small>绿色轴随大腿摆动。紫色轴允许相对转动。虚线弧为本周期的手机中心轨迹。</small>
+</section>
+<section class="box">
+<h2>02　调整运动和佩戴条件</h2><p>示例参数只用于模拟，未代入任何人的真实动作。</p>
+<div id="controls" style="margin:16px 0 0"></div>
+<small>改变髋部起伏可单独观察平移效应。把滑动与相对转角均设为零，即得到刚性固定情形。</small>
+</section>
+<section class="box">
+<h2>03　沿大腿与垂直大腿的加速度</h2>
+<div class="values"><div>切向项<b id="tan"></b></div><div>向心项<b id="cen"></b></div><div>髋竖直项<b id="hipa"></b></div></div>
+<p>单位 m/s²。切向按大腿前摆为正，向心项沿髋到膝方向取负，髋平移向上为正。</p>
+<div class="values"><div>滑动项<b id="slip"></b></div><div>科氏项<b id="cor"></b></div><div>总模长<b id="norm"></b></div></div>
+<small>各项属于不同方向，须先转换到同一坐标系做向量合成。转动中心取手机传感点，手机相对转角只改变投影与角速度。</small>
+</section>
+<section class="box">
+<h2>04　手机横轴读数 · 一个周期</h2>
+<div class="key"><strong class="c1">重力投影</strong><strong class="c2">动态读数</strong><strong class="c3">合成读数</strong></div>
+<svg id="chart" viewBox="0 0 500 215" role="img" aria-label="手机横轴在一个运动周期内的重力投影、动态与合成读数，单位为 g"></svg>
+<small id="read"></small>
+</section></div>
+<details class="box"><summary>模型假设与示例公式</summary>
+<p>角度为相对竖直向下的前摆角。q = 2πft，θ = A sin q，手机到髋部的距离 ρ = L + S sin(2q)，手机相对转角 φ = B sin(q + π/4)，髋部高度变化 h = H cos(2q)。</p>
+<p>径向加速度为 ρ″ − ρθ′²，切向加速度为 ρθ″ + 2ρ′θ′，另加髋部竖直加速度 h″。水平前方为正 x，竖直向上为正 y。按项目的手机符号约定，动态读数为 −a 在手机轴上的投影除以标准重力。</p>
+</details>
+<footer><small>本页展示可调的合成运动，不重建受试者的关节。真实留人实验与误差定义见同目录 THIGH.md。</small></footer>
+</main>
+<script>
+const el=s=>document.getElementById(s),pi=Math.PI,rad=pi/180
+const spec=[['A','大腿摆动幅度','°',0,55,1,25],['f','摆动频率','Hz',.5,1.6,.05,1],['L','参考力臂','cm',8,30,1,18],['H','髋部竖直起伏幅度','cm',0,5,.5,2],['S','沿腿滑动幅度','cm',0,3,.25,0],['B','手机相对转角幅度','°',0,25,1,0]]
+el('controls').innerHTML=spec.map(([k,label,unit,min,max,step,val])=>`<label for="${k}" class="row">${label}<output id="out${k}"></output></label><input id="${k}" type="range" min="${min}" max="${max}" step="${step}" value="${val}">`).join('')
+function state(q,{A,f,L,H,S,B}){
+ const k=2*pi*f,t=A*rad*Math.sin(q),w=k*A*rad*Math.cos(q),a=-k*k*t,r=(L+S*Math.sin(2*q))/100,b=t+B*rad*Math.sin(q+pi/4)
+ const tan=r*a,cen=-r*w*w,slip=-4*k*k*S/100*Math.sin(2*q),cor=4*k*w*S/100*Math.cos(2*q),hipa=-4*k*k*H/100*Math.cos(2*q)
+ const x=(cen+slip)*Math.sin(t)+(tan+cor)*Math.cos(t),y=hipa-(cen+slip)*Math.cos(t)+(tan+cor)*Math.sin(t)
+ const gravity=-Math.sin(b),dynamic=-(x*Math.cos(b)+y*Math.sin(b))/9.80665
+ const h=60-5*H*Math.cos(2*q)
+ return {t,w,b,r,h,tan,cen,slip,cor,hipa,norm:Math.hypot(x,y),gravity,dynamic,sum:gravity+dynamic,px:155+500*r*Math.sin(t),py:h+500*r*Math.cos(t)}
+}
+function draw(){
+ const p={}
+ for(const [k,,unit] of spec){p[k]=+el(k).value;el('out'+k).textContent=p[k]+' '+unit}
+ const q=+el('phase').value*rad,z=state(q,p),samples=Array.from({length:181},(_,i)=>state(i*2*rad,p))
+ const attr=(k,a,v)=>el(k).setAttribute(a,v)
+ el('now').textContent=Math.round(q/rad)+'° · '+(q/(2*pi*p.f)).toFixed(2)+' s'
+ attr('thigh','transform',`translate(155 ${z.h}) rotate(${-z.t/rad})`)
+ attr('phone','transform',`translate(0 ${z.r*500}) rotate(${(z.t-z.b)/rad})`)
+ attr('arc','d','M'+samples.map(s=>s.px+','+s.py).join(' L'))
+ attr('hip','y',z.h+3)
+ attr('knee','x',137+190*Math.sin(z.t));attr('knee','y',z.h+190*Math.cos(z.t)+32)
+ const left=z.px<155,lx=left?12:325,ly=Math.max(106,z.py)
+ attr('sensor','x',lx);attr('sensor','y',ly+4)
+ attr('lead','d',`M${z.px} ${z.py} L${left?44:315} ${ly}`)
+ for(const k of ['tan','cen','hipa','slip','cor','norm'])el(k).textContent=z[k].toFixed(2)
+ const keys=['gravity','dynamic','sum'],lim=Math.max(.5,Math.ceil(Math.max(...samples.flatMap(s=>keys.map(k=>Math.abs(s[k]))))*2)/2)
+ const X=i=>48+435*i/180,Y=v=>98-76*v/lim
+ let svg=''
+ for(const v of [lim,0,-lim])svg+=`<path d="M48 ${Y(v)}H483" stroke="#cedbd7"/><text x="41" text-anchor="end" y="${Y(v)+4}">${v}g</text>`
+ keys.forEach((k,i)=>{svg+=`<path d="M${samples.map((s,j)=>X(j)+','+Y(s[k])).join(' L')}" fill="none" stroke="${['#05756f','#af512c','#7047ab'][i]}" stroke-width="2.5"/>`})
+ for(const a of [0,90,180,270,360])svg+=`<text x="${X(a/2)}" y="200" text-anchor="middle">${a}°</text>`
+ el('chart').innerHTML=svg+`<path d="M${X(q/rad/2)} 14V180" stroke="#153e47" stroke-dasharray="4 3"/>`
+ el('read').textContent='当前重力 '+z.gravity.toFixed(3)+' g，动态 '+z.dynamic.toFixed(3)+' g，合成 '+z.sum.toFixed(3)+' g'
+}
+document.querySelectorAll('input').forEach(e=>e.oninput=draw)
+el('reset').onclick=()=>{document.querySelectorAll('input').forEach(e=>e.value=e.defaultValue);draw()}
+draw()
+</script></html>

@@ -1,0 +1,4 @@
+check,n,max_abs_pp_error
+inference_groups,192,4.943821352298983e-08
+separation_auc,498,4.943819931213511e-08
+physical_ba_auc,1062,4.991949253962957e-08
