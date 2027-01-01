@@ -1,5 +1,7 @@
 # 轻量惯性人体活动识别与知识蒸馏
 
+**2027-01-02 研究进展**　[三库收益来自哪些动作](studies\kd_joint_20261220\validation_20261229\h2_h3_20270101/GAIT_GAP.md) · [下楼时间结构与逐窗监督分解](studies\kd_joint_20261220\validation_20261229\h2_h3_20270101/PMS_IMPACT.md) · [人体与手机建模导航](studies\kd_joint_20261220\validation_20261229\h2_h3_20270101/README.md)
+
 **[当前研究框架、待验证假设与选型依据](studies/kd_joint_20261220/validation_20261229/THREE_DATASETS.md)** · [原四阶段复盘](studies/kd_joint_20261220/validation_20261229/REVIEW_20261230.md) · [实验方案](studies/kd_joint_20261220/validation_20261229/README.md) · [研究索引](studies/kd_joint_20261220/README.md)
 
 [三轮研究综合](studies/kd_joint_20261220/validation_20261229/REPORT_20261230_三轮研究客观综合.md) · [独立复核与勘误](studies/kd_joint_20261220/validation_20261229/dot_review_20261230/README.md) · [近距动作配对数据](studies/kd_joint_20261220/validation_20261229/dot_review_20261230/boundary_check.csv)

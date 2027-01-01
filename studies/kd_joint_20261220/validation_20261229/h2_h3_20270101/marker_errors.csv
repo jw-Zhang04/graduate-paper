@@ -1,0 +1,7 @@
+ds,action,field,n,mean,lo,hi,positive,negative
+AICOS,down,low_minus_high,22,21.4285714,10.7227408,31.8187455,18,2
+AICOS,up,low_minus_high,22,1.0777417,-2.86356872,4.77092352,9,6
+AICOS,walk,low_minus_high,22,3.06371403,-3.83675226,9.56939115,11,7
+MOT,down,low_minus_high,24,6.75079685,2.32068232,10.7165231,19,3
+MOT,up,low_minus_high,24,1.59382006,-1.33116543,4.67639001,11,9
+MOT,walk,low_minus_high,24,0.79402722,-1.02219192,2.70678561,15,8
