@@ -4,6 +4,8 @@
 
 **本轮续审（2027-01-02）**：[硬标签、竞争类和时序监督：独立结论与复现](rival_kd_20270102/RESULTS.md)。
 
+**用户近期 Idea（原话与验证状态）**：[近几天的研究想法](IDEAS.md)。
+
 ## 1. 数学方法与蒸馏
 - [三轮研究客观综合](REPORT_20261230_三轮研究客观综合.md)；[三库研究框架](THREE_DATASETS.md)。
 - [并行推进与配平容量诊断](parallel_20261230/README.md)；[单对手分配](parallel_20261230/algorithm_pilot/README.md)；[严格风险减量](parallel_20261230/risk_suppression_pilot/README.md)。同时保留正负结果、冻结合同、计分代码及独立复核。
