@@ -1,0 +1,41 @@
+{
+  "archives": 56,
+  "participant_seed_method_rows": 7616,
+  "max_absolute_error": {
+    "F1": 4.263256414560601e-14,
+    "NLL": 6.661338147750939e-16
+  },
+  "arms_per_case": 16,
+  "distinct_participants": {
+    "MOT": 24,
+    "AICOS": 22,
+    "WISDM": 48
+  },
+  "readout_counts_HDJ_minus_HDPerm": {
+    "MOT": {
+      "n": 24,
+      "Q2_up": 23,
+      "both_up": 10,
+      "Q2_up_F1_down": 13
+    },
+    "WISDM": {
+      "n": 48,
+      "Q2_up": 41,
+      "both_up": 17,
+      "Q2_up_F1_down": 24
+    },
+    "AICOS": {
+      "n": 22,
+      "Q2_up": 17,
+      "both_up": 12,
+      "Q2_up_F1_down": 5
+    },
+    "MW": {
+      "n": 72,
+      "Q2_up": 64,
+      "both_up": 27,
+      "Q2_up_F1_down": 37
+    }
+  },
+  "note": "Readout sign counts re-aggregated from existing probe outputs; not an independent Q2 refit."
+}

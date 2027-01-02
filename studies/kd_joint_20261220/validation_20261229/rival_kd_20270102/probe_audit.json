@@ -1,0 +1,12 @@
+{
+  "frozen_model_replays": 112,
+  "participant_seed_model_rows": 952,
+  "replayed_logit_max_abs_error": 0.0,
+  "refit_Q2_max_abs_error": 7.323031070427533e-13,
+  "Q2_difference_by_dataset": {
+    "AICOS": 6.70036320608948,
+    "MOT": 8.415122454301295,
+    "WISDM": 11.785901914766308
+  },
+  "MW_equal_dataset_Q2": 10.100512184533802
+}
